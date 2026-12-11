@@ -1,56 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="page-title">Calder Russell - Portfolio</title>
-    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Calder Russell studies aerospace engineering and artificial intelligence at MIT. Explore his research and engineering projects.">
+    <title>Calder Russell | Engineering Portfolio</title>
     <script>
-        (function () {
-            var savedTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-            document.documentElement.setAttribute('data-theme', savedTheme);
-            if (!localStorage.getItem('theme')) {
-                localStorage.setItem('theme', savedTheme);
+        try {
+            const theme = localStorage.getItem('theme');
+            if (theme === 'dark' || theme === 'light') {
+                document.documentElement.dataset.theme = theme;
             }
-        })();
+        } catch {
+            // The stylesheet uses the system preference when storage is unavailable.
+        }
     </script>
-    
     <link rel="stylesheet" href="style.css">
+    <script src="router.js" defer></script>
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-    <div id="blob"></div>
-    <div id="blur"></div>
-    
-    <nav class="nav">
-        <div class="nav-content">
+    <a class="skip-link" href="#content-area">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav" aria-label="Primary">
             <a href="#home" class="logo">Calder Russell</a>
             <ul class="nav-links">
                 <li><a href="#home" class="nav-link" data-page="home">Home</a></li>
                 <li><a href="#about" class="nav-link" data-page="about">About</a></li>
                 <li><a href="#projects" class="nav-link" data-page="projects">Projects</a></li>
-                <li><a href="#contact" class="nav-link" data-page="contact">Contact Me</a></li>
             </ul>
             <div class="nav-actions">
-                <button class="resume-button" onclick="openResume()">
-                    <span class="resume-icon">📄</span>
-                    Resume
-                </button>
-                <button class="theme-toggle" onclick="toggleTheme()">
-                    <span id="theme-icon">🌙</span>
+                <a class="resume-button" href="assets/Calder_s_Resume.pdf?v=summer-2027">Résumé <span>(PDF)</span></a>
+                <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+                    <span aria-hidden="true">◐</span>
                 </button>
             </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <main class="main">
-        <div id="content-area" class="page active">
-            <!-- Content will be loaded here by JavaScript -->
-            <div class="loading">Loading...</div>
-        </div>
+    <main id="content-area" class="page" tabindex="-1">
+        <p role="status">Loading portfolio…</p>
+        <noscript><p>This portfolio uses JavaScript for navigation. The résumé is available above.</p></noscript>
     </main>
-
-    <script src="router.js"></script>
-    <script src="script.js"></script>
 </body>
 </html>

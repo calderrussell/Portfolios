@@ -7,7 +7,6 @@ This portfolio project showcases my work as a developer, highlighting my skills,
 ```
 portfolio
 ├── about.html          # Contains the "About Me" section detailing background, skills, and interests.
-├── contact.html        # Includes the "Contact Me" section with a form for user inquiries.
 ├── index.html          # Main entry point for the portfolio with navigation links.
 ├── projects.html       # Lists all projects with brief descriptions and links to details.
 ├── bike.html           # Details the electric bike project, with CAD and technologies explained.
@@ -34,11 +33,11 @@ portfolio
    cd portfolio
    ```
 
-3. **Open `index.html`**: 
-   Open the `index.html` file in a web browser to view the portfolio.
+3. **Preview over HTTP**
+   From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory portfolio-1`, then open `http://127.0.0.1:8000/`.
 
 4. **Explore the Pages**: 
-   Use the navigation links to explore the "About Me," "Projects," and "Contact Me" sections, as well as individual project details.
+   Use the navigation links to explore the About and Projects sections, as well as individual project details.
 
 ## Purpose
 
