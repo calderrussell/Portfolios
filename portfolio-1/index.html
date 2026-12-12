@@ -92,7 +92,7 @@
             <div class="about-text">
                 <h2 id="about-title">About me</h2>
                 <p>I study Aerospace Engineering and Artificial Intelligence and Decision-Making at MIT. I’m interested in what happens when a design meets a real constraint, from the inertia of a paddle wheel to the limited bandwidth of a small satellite.</p>
-                <p>In my MIT undergraduate research, I use computational fluid dynamics to study how liquid-droplet radiators could reject heat in space. On MIT Rocket Team, I work with students to communicate design revisions and prepare for testing.</p>
+                <p>My MIT undergraduate research uses computational fluid dynamics to study how liquid-droplet radiators could reject heat and recover coolant for reuse in space. On MIT Rocket Team, I work with students to communicate design revisions and prepare for testing.</p>
             </div>
         </section>
 
@@ -108,13 +108,24 @@
 
         <article id="droplet-radiators" class="case-study" aria-labelledby="radiators-title" tabindex="-1">
             <header class="case-header">
-                <p class="project-context">MIT undergraduate research · Computational fluid dynamics</p>
+                <p class="project-context">MIT Nuclear Science and Engineering UROP · Computational fluid dynamics</p>
                 <h2 id="radiators-title">Liquid-droplet radiator research</h2>
-                <p class="project-intro">A liquid-droplet radiator would reject heat by sending warm fluid across an open gap as droplets, then collecting the cooled liquid for reuse. I focused on the emitter. If the jet breaks up unevenly, the collector has to handle a wider range of drop sizes and trajectories.</p>
+                <p class="project-intro">High-power spacecraft, including future nuclear-electric missions, need to shed waste heat in space. A liquid-droplet radiator sends warmed coolant across an open gap as droplets. The droplets radiate heat as they travel, then a collector recovers the liquid for reuse. My research asks how to model that cycle reliably, with an emphasis on droplet collection.</p>
             </header>
+            <div class="case-split">
+                <div class="case-copy">
+                    <h3>Modeling droplet collection</h3>
+                    <p>During the fall, our team compared simulation software and numerical approaches for modeling how incoming droplets merge with a collector film or eject smaller droplets. My role is to build benchmark cases, run simulations, and document assumptions so methods can be compared on the same problem. I look for tradeoffs in mesh sensitivity, solver behavior, and how practical each approach is to rerun.</p>
+                    <p>In OpenFOAM, I used droplet profiles from an emitter simulation as inputs to a separate impact case. That lets me ask how the predicted size, speed, and timing of incoming drops affect what happens at the collector.</p>
+                </div>
+                <figure class="project-figure">
+                    <img src="assets/evidence/water-collector.webp" width="1080" height="615" alt="OpenFOAM snapshot showing a disturbance on the liquid film after simulated water drops strike a collector surface." loading="lazy" decoding="async">
+                    <figcaption>Refined water-collection simulation at 120 µs. Emitter-derived drops strike a moving liquid film. The render shows local impact behavior in the model.</figcaption>
+                </figure>
+            </div>
             <div class="case-copy">
-                <h3>Comparing two ways to track the interface</h3>
-                <p>I set up OpenFOAM simulations of the same oil-emitter case with two volume-of-fluid solvers. <code>interFoam</code> uses algebraic interface compression, while <code>interIsoFoam</code> reconstructs the liquid–gas interface geometrically. I compared snapshots at the same elapsed time and tracked detached drops across saved frames. Checking multiple frames helped distinguish a drop traveling downstream from an apparent split that disappeared when the interface threshold changed.</p>
+                <h3>One benchmark for droplet generation</h3>
+                <p>Collection depends on the stream the emitter delivers. To see how solver choice affects that input, I set up OpenFOAM simulations of the same oil-emitter case with two volume-of-fluid solvers. <code>interFoam</code> uses algebraic interface compression, while <code>interIsoFoam</code> reconstructs the liquid–gas interface geometrically. I compared snapshots at the same elapsed time and tracked detached drops across saved frames. Checking multiple frames helped distinguish a drop traveling downstream from an apparent split that disappeared when the interface threshold changed.</p>
             </div>
             <figure class="project-figure figure-panel">
                 <div class="comparison-row">
@@ -142,8 +153,8 @@
                 </figure>
             </div>
             <div class="case-copy">
-                <h3>What the simulations support</h3>
-                <p>Solver choice and resolution both affected what I could infer about breakup. Downstream spacing and timing were easier to compare than the exact moment or location of pinch-off. The final behavior of the longer run, agreement with physical experiments, and performance of a complete radiator remain open questions.</p>
+                <h3>What comes next in IAP 2027</h3>
+                <p>My plan is to compare predicted drop spacing and speed with published experimental measurements, document a collection test that someone else can rerun, and check how mesh resolution and solver settings affect the results. I’ll use those comparisons to guide the design of an initial experiment. The figures above show simulated outcomes. Experimental agreement and the recovery efficiency of a full radiator remain open questions.</p>
             </div>
         </article>
 
@@ -156,13 +167,20 @@
             <div class="case-split">
                 <div class="case-copy">
                     <h3>My contribution</h3>
-                    <p>I built and revised CAD views for design discussions, using successive versions to show teammates what changed. I also worked with structural simulation as part of the review and helped build a shared test fixture. CAD gave us a common reference for the discussion, while the fixture gave us something physical to prepare for a comparison.</p>
+                    <p>I built and revised CAD views for design discussions, using successive versions to show teammates what changed. I also used SOLIDWORKS Simulation to run a simplified structural benchmark and review model setup before presenting results. I helped build a shared test fixture so the team could plan a physical comparison.</p>
                     <h3>What I learned</h3>
                     <p>A useful review makes the reasoning behind a revision visible. I learned to explain the assumptions that shaped a simulation and to agree with teammates on the question a test should answer before interpreting its results. My work here covered design review and test preparation. Flight performance remains unverified.</p>
                 </div>
-                <figure class="project-figure">
-                    <img src="assets/evidence/rocket-team-context.jpg" width="900" height="600" alt="MIT Rocket Team students gathered in a classroom with astronaut Woody Hoburg." loading="lazy" decoding="async">
-                    <figcaption>MIT Rocket Team at a 2023 AeroAstro Q&amp;A with astronaut Woody Hoburg. Archival photo courtesy of MIT, via <a href="https://news.mit.edu/2023/how-be-astronaut-woody-hoburg-1212">MIT News</a>, <a href="https://news.mit.edu/terms-of-use">CC BY-NC-ND</a>.</figcaption>
+                <figure class="project-figure figure-panel">
+                    <div class="comparison-row">
+                        <span>Model setup check</span>
+                        <img src="assets/evidence/rocket-model-diagnostic.webp" width="825" height="133" alt="Cropped SOLIDWORKS panel identifying the Underconstrained Bodies diagnostic." loading="lazy" decoding="async">
+                    </div>
+                    <div class="comparison-row">
+                        <span>Simplified benchmark</span>
+                        <img src="assets/evidence/rocket-benchmark-detail.webp" width="865" height="187" alt="Cropped finite-element mesh with a qualitative strain contour from a simplified benchmark." loading="lazy" decoding="async">
+                    </div>
+                    <figcaption>Two excerpts from my review workflow. The diagnostic helped me check the model setup. The contour shows a detail from a simplified benchmark with exaggerated deformation.</figcaption>
                 </figure>
             </div>
         </article>
