@@ -18,11 +18,22 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body id="home">
     <a class="skip-link" href="#content-area">Skip to content</a>
-    <header class="site-header" id="home" tabindex="-1">
+    <header class="site-header">
         <div class="header-row">
             <a href="#home" class="logo">Calder Russell</a>
+            <nav class="checkpoint-bar" aria-label="Page checkpoints">
+                <ul class="nav-links">
+                    <li><a href="#home" aria-current="location">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#droplet-radiators">Radiators</a></li>
+                    <li><a href="#rocket-team">Rocket Team</a></li>
+                    <li><a href="#cubesat">CubeSat</a></li>
+                    <li><a href="#nasa">NASA</a></li>
+                </ul>
+            </nav>
             <div class="nav-actions">
                 <a class="resume-button" href="assets/Calder_s_Resume.pdf?v=summer-2027">Résumé <span>(PDF)</span></a>
                 <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
@@ -31,17 +42,6 @@
             </div>
         </div>
     </header>
-    <nav class="checkpoint-bar" aria-label="Page checkpoints">
-        <ul class="nav-links">
-            <li><a href="#home" aria-current="location">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#droplet-radiators">Radiators</a></li>
-            <li><a href="#rocket-team">Rocket Team</a></li>
-            <li><a href="#cubesat">CubeSat</a></li>
-            <li><a href="#nasa">NASA</a></li>
-        </ul>
-    </nav>
     <main id="content-area" class="page" tabindex="-1">
         <section class="hero" aria-labelledby="hero-name">
             <h1 id="hero-name">Calder Russell</h1>

@@ -24,7 +24,8 @@ themeToggle.addEventListener('click', () => {
 systemTheme.addEventListener('change', updateThemeButton);
 updateThemeButton();
 
-const checkpointBar = document.querySelector('.checkpoint-bar');
+const siteHeader = document.querySelector('.site-header');
+const checkpointBar = siteHeader.querySelector('.checkpoint-bar');
 const checkpoints = Array.from(checkpointBar.querySelectorAll('a')).map((link) => ({
     link,
     target: document.getElementById(link.hash.slice(1))
@@ -34,7 +35,7 @@ let pendingFrame = false;
 
 function updateCheckpoint() {
     pendingFrame = false;
-    const marker = checkpointBar.offsetHeight + 32;
+    const marker = Math.max(0, siteHeader.getBoundingClientRect().bottom) + 18;
     let current = checkpoints[0];
     for (const checkpoint of checkpoints) {
         if (checkpoint.target.getBoundingClientRect().top > marker) break;
@@ -55,12 +56,12 @@ function queueCheckpointUpdate() {
 }
 
 function updateCheckpointOffset() {
-    document.documentElement.style.setProperty('--checkpoint-offset', checkpointBar.offsetHeight + 'px');
+    document.documentElement.style.setProperty('--header-height', siteHeader.offsetHeight + 'px');
     queueCheckpointUpdate();
 }
 
 updateCheckpointOffset();
-new ResizeObserver(updateCheckpointOffset).observe(checkpointBar);
+new ResizeObserver(updateCheckpointOffset).observe(siteHeader);
 window.addEventListener('scroll', queueCheckpointUpdate, { passive: true });
 window.addEventListener('resize', queueCheckpointUpdate);
 function scrollToCheckpoint() {
