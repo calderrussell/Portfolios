@@ -90,7 +90,7 @@
         <section id="about" class="about-content" aria-labelledby="about-title" tabindex="-1">
             <figure class="about-figure">
                 <img class="about-image" src="assets/ajde.webp" width="800" height="1423" alt="A small brown-and-white dog sitting on a wooden floor and looking up." loading="lazy">
-                <figcaption>Her name is Ajde.</figcaption>
+                <figcaption>this is my dog ajde</figcaption>
             </figure>
             <div class="about-text">
                 <h2 id="about-title">About me</h2>
@@ -132,27 +132,33 @@
             </div>
             <figure class="project-figure figure-panel">
                 <div class="comparison-row">
-                    <span>Geometric VOF · <code>interIsoFoam</code></span>
+                    <span>Geometric VOF · <code>interIsoFoam</code> · Detached droplets</span>
                     <img src="assets/evidence/oil-geometric.webp" width="1200" height="173" alt="Oil jet with a visible row of separated droplets toward the right." loading="lazy" decoding="async">
                 </div>
                 <div class="comparison-row">
-                    <span>Algebraic VOF · <code>interFoam</code></span>
+                    <span>Algebraic VOF · <code>interFoam</code> · Connected jet</span>
                     <img src="assets/evidence/oil-algebraic.webp" width="1200" height="173" alt="Oil jet with a thin connected filament running almost the full length." loading="lazy" decoding="async">
                 </div>
-                <figcaption>Two separate 32 mm oil simulations at the same saved time, 2.175 ms, shown at the same crop and scale. Both use a 100 µm nozzle. The geometric run shows separated drops, while the algebraic run retains a connected jet to the outlet.</figcaption>
+                <figcaption>
+                    Both simulations show oil flowing left to right from the gray emitter at 2.175 ms, at the same scale. In the lower view, a thin blue thread still connects the rounded sections of the jet. Both 32 mm cases use a 100 µm nozzle.
+                    <div class="figure-links">
+                        <a href="assets/evidence/oil-geometric-full.webp">Full geometric frame</a>
+                        <a href="assets/evidence/oil-algebraic-full.webp">Full algebraic frame</a>
+                    </div>
+                </figcaption>
             </figure>
             <div class="case-copy">
                 <h3>Checking mesh sensitivity and the longer domain</h3>
                 <p>I used a separate water run to see which measurements were sensitive to mesh refinement. The finer mesh moved the estimated breakup location upstream, while the measured interval between downstream arrivals changed much less. I also checked saved output from the longer oil domain. The frame below shows a train of detached droplets partway through the run.</p>
             </div>
-            <div class="figure-grid">
+            <div class="figure-stack wide-evidence">
                 <figure class="project-figure">
                     <img src="assets/evidence/water-fine.webp" width="1200" height="328" alt="Refined water simulation showing the jet necking and splitting into discrete droplets." loading="lazy" decoding="async">
-                    <figcaption>Fine-mesh water case at 0.575 ms. The nozzle bore is 100 µm. This is a separate run at a different display scale.</figcaption>
+                    <figcaption>Fine-mesh water case at 0.575 ms. The continuous jet breaks up into separate drops downstream. The nozzle bore is 100 µm. <a href="assets/evidence/water-fine-full.webp">Full water frame</a>.</figcaption>
                 </figure>
                 <figure class="project-figure">
                     <img src="assets/evidence/oil-long.webp" width="1200" height="142" alt="A row of detached simulated oil droplets extends partway across a longer domain." loading="lazy" decoding="async">
-                    <figcaption>Longer, 60 mm oil domain at 2.344 ms, with the same nominal 100 µm nozzle bore. Detached drops are visible in this saved frame.</figcaption>
+                    <figcaption>Longer, 60 mm oil domain at 2.344 ms, with a 100 µm nozzle bore. The blue dots are detached droplets traveling along the domain. <a href="assets/evidence/oil-long-full.webp">Full 60 mm oil frame</a>.</figcaption>
                 </figure>
             </div>
             <div class="case-copy">
@@ -174,17 +180,19 @@
                     <h3>What I learned</h3>
                     <p>A useful review makes the reasoning behind a revision visible. I learned to explain the assumptions that shaped a simulation and to agree with teammates on the question a test should answer before interpreting its results. My work here covered design review and test preparation. Flight performance remains unverified.</p>
                 </div>
-                <figure class="project-figure figure-panel">
-                    <div class="comparison-row">
-                        <span>Model setup check</span>
-                        <img src="assets/evidence/rocket-model-diagnostic.webp" width="825" height="133" alt="Cropped SOLIDWORKS panel identifying the Underconstrained Bodies diagnostic." loading="lazy" decoding="async">
-                    </div>
-                    <div class="comparison-row">
-                        <span>Simplified benchmark</span>
-                        <img src="assets/evidence/rocket-benchmark-detail.webp" width="865" height="187" alt="Cropped finite-element mesh with a qualitative strain contour from a simplified benchmark." loading="lazy" decoding="async">
-                    </div>
-                    <figcaption>Two excerpts from my review workflow. The diagnostic helped me check the model setup. The contour shows a detail from a simplified benchmark with exaggerated deformation.</figcaption>
-                </figure>
+                <div class="figure-stack">
+                    <figure class="project-figure">
+                        <img src="assets/evidence/rocket-team-context.jpg" width="900" height="600" alt="MIT Rocket Team students gathered in a classroom with astronaut Woody Hoburg." loading="lazy" decoding="async">
+                        <figcaption>MIT Rocket Team at a 2023 AeroAstro Q&amp;A with astronaut Woody Hoburg. Archival photo courtesy of MIT, via <a href="https://news.mit.edu/2023/how-be-astronaut-woody-hoburg-1212">MIT News</a>, <a href="https://news.mit.edu/terms-of-use">CC BY-NC-ND</a>.</figcaption>
+                    </figure>
+                    <figure class="project-figure figure-panel">
+                        <div class="comparison-row">
+                            <span>Close-up from my structural simulation</span>
+                            <img src="assets/evidence/rocket-benchmark-detail.webp" width="865" height="187" alt="A band of triangular mesh elements changes from green to blue along a section of the benchmark model." loading="lazy" decoding="async">
+                        </div>
+                        <figcaption>Detail of a simplified finite-element benchmark. The triangles show the simulation mesh, and the colors show relative strain within the excerpt. The displayed bend is exaggerated.</figcaption>
+                    </figure>
+                </div>
             </div>
         </article>
 
@@ -203,7 +211,7 @@
                     <span>Orthographic views</span>
                     <img src="assets/evidence/cubesat-orthographic.webp" width="800" height="273" alt="Square CAD projections showing the panel and the electronics stacked inside the CubeSat enclosure." loading="lazy" decoding="async">
                 </div>
-                <figcaption>Four views from the original CubeSat CAD. The perspective views show the enclosure and internal packaging, and the orthographic views show how the panel and electronics fit within the 1U frame.</figcaption>
+                <figcaption>Four views from the original CubeSat CAD. The perspective views show the enclosure and internal packaging, and the orthographic views show how the panel and electronics fit within the 1U frame. <a href="assets/Cubesat.jpeg">Open the full CAD image</a>.</figcaption>
             </figure>
             <div class="case-copy">
                 <h3>Designing the system within 1U</h3>
@@ -232,14 +240,14 @@
                     <figcaption>The stacked chambers made both wheels visible during the same drop.</figcaption>
                 </figure>
             </div>
-            <div class="figure-grid">
+            <div class="figure-stack wide-evidence">
                 <figure class="project-figure">
                     <img src="assets/evidence/nasa-wheel-models.webp" width="1048" height="306" alt="CAD views of the straight-blade wheel at left and the spiral wheel at right." loading="lazy" decoding="async">
-                    <figcaption>Orthographic CAD views of both wheels, from figures 1 and 2 of our report.</figcaption>
+                    <figcaption>Four CAD views of each design, with the straight-blade wheel on the left and the spiral wheel on the right. These are figures 1 and 2 of our report. <a href="assets/evidence/nasa-wheel-models.webp">Open the wheel models</a>.</figcaption>
                 </figure>
                 <figure class="project-figure">
                     <img src="assets/evidence/nasa-drop-frames.webp" width="1048" height="315" alt="Side-by-side camera frames from the start and end of the first drop in the second test." loading="lazy" decoding="async">
-                    <figcaption>Start and end frames from the first drop in the longer test, from figures 6 and 7 of our report.</figcaption>
+                    <figcaption>Start on the left and end on the right, from the first drop in the longer test. The straight-blade wheel is in the upper chamber and the spiral wheel is below. These are figures 6 and 7 of our report. <a href="assets/evidence/nasa-drop-frames.webp">Open the drop frames</a>.</figcaption>
                 </figure>
             </div>
         </article>

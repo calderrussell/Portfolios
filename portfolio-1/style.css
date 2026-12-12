@@ -382,7 +382,7 @@ main > section:not(.hero),
 }
 
 .about-figure {
-    max-width: 22rem;
+    width: min(100%, 16rem);
     margin: 0;
 }
 
@@ -390,10 +390,7 @@ main > section:not(.hero),
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 1;
     border-radius: 1.5rem;
-    object-fit: cover;
-    object-position: center 45%;
 }
 
 .about-text p {
@@ -441,17 +438,29 @@ main > section:not(.hero),
     font-size: 0.88rem;
 }
 
-.case-split,
-.figure-grid {
+.case-split {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
     align-items: start;
     gap: 1.25rem;
     margin-block: 1.5rem;
 }
 
-.case-split {
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+.figure-stack {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.wide-evidence {
+    max-width: 52rem;
+    margin-block: 1.5rem;
+}
+
+.figure-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    margin-top: 0.5rem;
 }
 
 .case-split .case-copy {
@@ -608,8 +617,7 @@ main > section:not(.hero),
 
 @media (max-width: 40rem) {
     .about-content,
-    .case-split,
-    .figure-grid {
+    .case-split {
         grid-template-columns: 1fr;
     }
 
