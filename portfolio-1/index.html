@@ -16,31 +16,214 @@
         }
     </script>
     <link rel="stylesheet" href="style.css">
-    <script src="router.js" defer></script>
     <script src="script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#content-area">Skip to content</a>
-    <header class="site-header">
-        <nav class="nav" aria-label="Primary">
+    <header class="site-header" id="home" tabindex="-1">
+        <div class="header-row">
             <a href="#home" class="logo">Calder Russell</a>
-            <ul class="nav-links">
-                <li><a href="#home" class="nav-link" data-page="home">Home</a></li>
-                <li><a href="#about" class="nav-link" data-page="about">About</a></li>
-                <li><a href="#projects" class="nav-link" data-page="projects">Projects</a></li>
-            </ul>
             <div class="nav-actions">
                 <a class="resume-button" href="assets/Calder_s_Resume.pdf?v=summer-2027">Résumé <span>(PDF)</span></a>
                 <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
                     <span aria-hidden="true">◐</span>
                 </button>
             </div>
-        </nav>
+        </div>
     </header>
-
+    <nav class="checkpoint-bar" aria-label="Page checkpoints">
+        <ul class="nav-links">
+            <li><a href="#home" aria-current="location">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#droplet-radiators">Radiators</a></li>
+            <li><a href="#rocket-team">Rocket Team</a></li>
+            <li><a href="#cubesat">CubeSat</a></li>
+            <li><a href="#nasa">NASA</a></li>
+        </ul>
+    </nav>
     <main id="content-area" class="page" tabindex="-1">
-        <p role="status">Loading portfolio…</p>
-        <noscript><p>This portfolio uses JavaScript for navigation. The résumé is available above.</p></noscript>
+        <section class="hero" aria-labelledby="hero-name">
+            <h1 id="hero-name">Calder Russell</h1>
+            <p>I study Aerospace Engineering (Course 16) and Artificial Intelligence and Decision-Making (Course 6-4) at MIT.</p>
+            <a href="#projects" class="cta-button">View projects</a>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/calder-russell-19bb03339/" class="social-link linkedin">
+                    <span class="social-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </span>
+                    <span class="social-label">LinkedIn</span>
+                </a>
+                <a href="https://github.com/calderrussell" class="social-link github">
+                    <span class="social-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </span>
+                    <span class="social-label">GitHub</span>
+                </a>
+                <a href="https://www.instagram.com/calderdoddrussell/" class="social-link instagram">
+                    <span class="social-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </span>
+                    <span class="social-label">Instagram</span>
+                </a>
+                <a href="mailto:calderr@mit.edu" class="social-link email">
+                    <span class="social-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                    </span>
+                    <span class="social-label">Email</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="about" class="about-content" aria-labelledby="about-title" tabindex="-1">
+            <img class="about-image" src="assets/Headshot.jpeg" alt="Calder Russell" loading="lazy">
+            <div class="about-text">
+                <h2 id="about-title">About me</h2>
+                <p>I study Aerospace Engineering and Artificial Intelligence and Decision-Making at MIT. I’m interested in what happens when a design meets a real constraint, from the inertia of a paddle wheel to the limited bandwidth of a small satellite.</p>
+                <p>In my MIT undergraduate research, I use computational fluid dynamics to study how liquid-droplet radiators could reject heat in space. On MIT Rocket Team, I work with students to communicate design revisions and prepare for testing.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="project-index" aria-labelledby="projects-title" tabindex="-1">
+            <h2 id="projects-title">Engineering projects</h2>
+            <ul class="project-links">
+                <li><a href="#droplet-radiators">Liquid-droplet radiator research <span aria-hidden="true">→</span></a></li>
+                <li><a href="#rocket-team">MIT Rocket Team <span aria-hidden="true">→</span></a></li>
+                <li><a href="#cubesat">Wildfire detection CubeSat <span aria-hidden="true">→</span></a></li>
+                <li><a href="#nasa">NASA Drop Tower Challenge <span aria-hidden="true">→</span></a></li>
+            </ul>
+        </section>
+
+        <article id="droplet-radiators" class="case-study" aria-labelledby="radiators-title" tabindex="-1">
+            <header class="case-header">
+                <p class="project-context">MIT undergraduate research · Computational fluid dynamics</p>
+                <h2 id="radiators-title">Liquid-droplet radiator research</h2>
+                <p class="project-intro">A liquid-droplet radiator would reject heat by sending warm fluid across an open gap as droplets, then collecting the cooled liquid for reuse. I focused on the emitter. If the jet breaks up unevenly, the collector has to handle a wider range of drop sizes and trajectories.</p>
+            </header>
+            <div class="case-copy">
+                <h3>Comparing two ways to track the interface</h3>
+                <p>I set up OpenFOAM simulations of the same oil-emitter case with two volume-of-fluid solvers. <code>interFoam</code> uses algebraic interface compression, while <code>interIsoFoam</code> reconstructs the liquid–gas interface geometrically. I compared snapshots at the same elapsed time and tracked detached drops across saved frames. Checking multiple frames helped distinguish a drop traveling downstream from an apparent split that disappeared when the interface threshold changed.</p>
+            </div>
+            <figure class="project-figure figure-panel">
+                <div class="comparison-row">
+                    <span>Geometric VOF · <code>interIsoFoam</code></span>
+                    <img src="assets/evidence/oil-geometric.webp" width="1200" height="173" alt="Oil jet with a visible row of separated droplets toward the right." loading="lazy" decoding="async">
+                </div>
+                <div class="comparison-row">
+                    <span>Algebraic VOF · <code>interFoam</code></span>
+                    <img src="assets/evidence/oil-algebraic.webp" width="1200" height="173" alt="Oil jet with a thin connected filament running almost the full length." loading="lazy" decoding="async">
+                </div>
+                <figcaption>Two separate 32 mm oil simulations at the same saved time, 2.175 ms, shown at the same crop and scale. Both use a 100 µm nozzle. The geometric run shows separated drops, while the algebraic run retains a connected jet to the outlet.</figcaption>
+            </figure>
+            <div class="case-copy">
+                <h3>Checking mesh sensitivity and the longer domain</h3>
+                <p>I used a separate water run to see which measurements were sensitive to mesh refinement. The finer mesh moved the estimated breakup location upstream, while the measured interval between downstream arrivals changed much less. I also checked saved output from the longer oil domain. The frame below shows a train of detached droplets partway through the run.</p>
+            </div>
+            <div class="figure-grid">
+                <figure class="project-figure">
+                    <img src="assets/evidence/water-fine.webp" width="1200" height="328" alt="Refined water simulation showing the jet necking and splitting into discrete droplets." loading="lazy" decoding="async">
+                    <figcaption>Fine-mesh water case at 0.575 ms. The nozzle bore is 100 µm. This is a separate run at a different display scale.</figcaption>
+                </figure>
+                <figure class="project-figure">
+                    <img src="assets/evidence/oil-long.webp" width="1200" height="142" alt="A row of detached simulated oil droplets extends partway across a longer domain." loading="lazy" decoding="async">
+                    <figcaption>Longer, 60 mm oil domain at 2.344 ms, with the same nominal 100 µm nozzle bore. Detached drops are visible in this saved frame.</figcaption>
+                </figure>
+            </div>
+            <div class="case-copy">
+                <h3>What the simulations support</h3>
+                <p>Solver choice and resolution both affected what I could infer about breakup. Downstream spacing and timing were easier to compare than the exact moment or location of pinch-off. The final behavior of the longer run, agreement with physical experiments, and performance of a complete radiator remain open questions.</p>
+            </div>
+        </article>
+
+        <article id="rocket-team" class="case-study" aria-labelledby="rocket-title" tabindex="-1">
+            <header class="case-header">
+                <p class="project-context">MIT Rocket Team · Student engineering collaboration</p>
+                <h2 id="rocket-title">Design review and test preparation</h2>
+                <p class="project-intro">On MIT Rocket Team, I worked with other students to turn competing design ideas into something the group could review together. We needed everyone to understand what had changed, what assumptions went into the comparison, and what evidence a test could supply.</p>
+            </header>
+            <div class="case-split">
+                <div class="case-copy">
+                    <h3>My contribution</h3>
+                    <p>I built and revised CAD views for design discussions, using successive versions to show teammates what changed. I also worked with structural simulation as part of the review and helped build a shared test fixture. CAD gave us a common reference for the discussion, while the fixture gave us something physical to prepare for a comparison.</p>
+                    <h3>What I learned</h3>
+                    <p>A useful review makes the reasoning behind a revision visible. I learned to explain the assumptions that shaped a simulation and to agree with teammates on the question a test should answer before interpreting its results. My work here covered design review and test preparation. Flight performance remains unverified.</p>
+                </div>
+                <figure class="project-figure">
+                    <img src="assets/evidence/rocket-team-context.jpg" width="900" height="600" alt="MIT Rocket Team students gathered in a classroom with astronaut Woody Hoburg." loading="lazy" decoding="async">
+                    <figcaption>MIT Rocket Team at a 2023 AeroAstro Q&amp;A with astronaut Woody Hoburg. Archival photo courtesy of MIT, via <a href="https://news.mit.edu/2023/how-be-astronaut-woody-hoburg-1212">MIT News</a>, <a href="https://news.mit.edu/terms-of-use">CC BY-NC-ND</a>.</figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <article id="cubesat" class="case-study" aria-labelledby="cubesat-title" tabindex="-1">
+            <header class="case-header">
+                <p class="project-context">MIT Beaver Works Summer Institute · CAD and onboard software</p>
+                <h2 id="cubesat-title">Wildfire detection CubeSat</h2>
+                <p class="project-intro">Our team designed a 1U CubeSat prototype to explore whether computer vision could flag possible wildfires before imagery was transmitted. The idea was to direct limited storage, power and downlink capacity toward images that might be useful to first responders.</p>
+            </header>
+            <figure class="project-figure figure-panel">
+                <div class="comparison-row">
+                    <span>Assembly views</span>
+                    <img src="assets/evidence/cubesat-assembly.webp" width="800" height="273" alt="Perspective CAD views of the CubeSat enclosure, exterior panel and packaged electronics." loading="lazy" decoding="async">
+                </div>
+                <div class="comparison-row">
+                    <span>Orthographic views</span>
+                    <img src="assets/evidence/cubesat-orthographic.webp" width="800" height="273" alt="Square CAD projections showing the panel and the electronics stacked inside the CubeSat enclosure." loading="lazy" decoding="async">
+                </div>
+                <figcaption>Four views from the original CubeSat CAD. The perspective views show the enclosure and internal packaging, and the orthographic views show how the panel and electronics fit within the 1U frame.</figcaption>
+            </figure>
+            <div class="case-copy">
+                <h3>Designing the system within 1U</h3>
+                <p>I helped lead the system design and presentation. We planned the electronics around a Raspberry Pi and camera module, fit them in the small enclosure, and included a solar panel in the design. Our capture workflow took images periodically, screened them for potential signs of fire and kept relevant frames for transmission. We also used sleep periods between images to limit power draw.</p>
+                <h3>Prototype outcome</h3>
+                <p>The design connected the physical packaging to decisions in software. Capture frequency affected power and storage, and screening on the spacecraft could reduce downlink demand at the risk of discarding useful imagery. Our team demonstrated the concept at the prototype level. On-orbit detection accuracy, coverage and downlink performance remain unverified.</p>
+            </div>
+        </article>
+
+        <article id="nasa" class="case-study" aria-labelledby="nasa-title" tabindex="-1">
+            <header class="case-header">
+                <p class="project-context">NASA Drop Tower Challenge · Mechanical design and experiment</p>
+                <h2 id="nasa-title">Paddle wheels in microgravity</h2>
+                <p class="project-intro">Thomas Ang and I investigated whether water interacting with a partially water-repellent wheel could generate enough torque to start and sustain rotation during free fall. I used CAD to iterate on two designs, a straight-blade wheel and a spiral wheel, and we fabricated both in PLA for drop-tower testing.</p>
+            </header>
+            <div class="case-split">
+                <div class="case-copy">
+                    <h3>From CAD to the drop tower</h3>
+                    <p>We applied a hydrophobic coating to selected surfaces and mounted each wheel on an axle in a transparent water chamber. The initial 7 m drop gave about 1.2 seconds of free fall. For the 24 m test, we stacked the chambers, added a wheel retainer after the first setup had retention problems, and recorded both wheels during about 2.2 seconds of free fall.</p>
+                    <h3>What the tests showed</h3>
+                    <p>The straight-blade wheel briefly moved by about 15° in one drop, then stalled. The spiral wheel showed no measurable rotation in the more controlled test. Our interpretation was that the available surface forces were too small to overcome friction and rotational inertia. The longer test also changed the setup, so the trials did not isolate duration or prove which loss dominated.</p>
+                    <a href="assets/PaddleWheel_ReasearchPaper.pdf">Read the experiment report (PDF)</a>
+                </div>
+                <figure class="project-figure">
+                    <img src="assets/evidence/nasa-drop-rig.webp" width="835" height="569" alt="NASA drop rig with the straight-blade wheel in the top chamber and the spiral wheel in the bottom chamber." loading="lazy" decoding="async">
+                    <figcaption>The stacked chambers made both wheels visible during the same drop.</figcaption>
+                </figure>
+            </div>
+            <div class="figure-grid">
+                <figure class="project-figure">
+                    <img src="assets/evidence/nasa-wheel-models.webp" width="1048" height="306" alt="CAD views of the straight-blade wheel at left and the spiral wheel at right." loading="lazy" decoding="async">
+                    <figcaption>Orthographic CAD views of both wheels, from figures 1 and 2 of our report.</figcaption>
+                </figure>
+                <figure class="project-figure">
+                    <img src="assets/evidence/nasa-drop-frames.webp" width="1048" height="315" alt="Side-by-side camera frames from the start and end of the first drop in the second test." loading="lazy" decoding="async">
+                    <figcaption>Start and end frames from the first drop in the longer test, from figures 6 and 7 of our report.</figcaption>
+                </figure>
+            </div>
+        </article>
+        <section id="archived-project" class="case-study" aria-label="Archived project" tabindex="-1" hidden></section>
     </main>
+    <footer class="site-footer"><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
