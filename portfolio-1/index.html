@@ -1,258 +1,442 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Calder Russell studies aerospace engineering and artificial intelligence at MIT. Explore his research and engineering projects.">
-    <title>Calder Russell | Engineering Portfolio</title>
-    <script>
-        try {
-            const theme = localStorage.getItem('theme');
-            if (theme === 'dark' || theme === 'light') {
-                document.documentElement.dataset.theme = theme;
-            }
-        } catch {
-            // The stylesheet uses the system preference when storage is unavailable.
-        }
-    </script>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calder Russell — Aerospace Engineering &amp; AI at MIT</title>
+  <meta name="description" content="Calder Russell’s engineering portfolio at MIT. Explore spacecraft cooling simulations, a Boston marathon optimizer, machine learning and microgravity experiments.">
+  <meta name="theme-color" content="#04070b">
+  <link rel="canonical" href="https://www.calderrussell.me/">
+  <meta property="og:title" content="Calder Russell — Engineering Portfolio">
+  <meta property="og:description" content="Aerospace Engineering and Artificial Intelligence and Decision-Making at MIT.">
+  <meta property="og:image" content="https://www.calderrussell.me/assets/impact/splash.webp">
+  <meta property="og:url" content="https://www.calderrussell.me/">
+  <link rel="icon" href="assets/folio/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/folio/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/folio/orbit.webp" as="image" fetchpriority="high">
+  <script>try {if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch{}</script>
+  <link rel="stylesheet" href="style.css?v=orbit-1">
+  <script src="script.js?v=orbit-1" defer></script>
 </head>
 <body id="home">
-    <a class="skip-link" href="#content-area">Skip to content</a>
-    <header class="site-header">
-        <div class="header-row">
-            <a href="#home" class="logo">Calder Russell</a>
-            <nav class="checkpoint-bar" aria-label="Page checkpoints">
-                <ul class="nav-links">
-                    <li><a href="#home" aria-current="location">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#droplet-radiators">Radiators</a></li>
-                    <li><a href="#rocket-team">Rocket Team</a></li>
-                    <li><a href="#cubesat">CubeSat</a></li>
-                    <li><a href="#nasa">NASA</a></li>
-                </ul>
-            </nav>
-            <div class="nav-actions">
-                <a class="resume-button" href="assets/Calder_s_Resume.pdf?v=summer-2027">Résumé <span>(PDF)</span></a>
-                <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
-                    <span aria-hidden="true">◐</span>
-                </button>
-            </div>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">    <symbol id="i-ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m8-8-8 8-8-8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2.3" y="2.3" width="19.4" height="19.4" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.9" cy="6.3" fill="currentColor" stroke="none" r="1.23"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 15H3V3h12v1"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 14.2A9 9 0 1 1 9.8 3.3 9 9 0 0 0 20.7 14.2Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></symbol>
+  </svg>
+  <header class="mast">
+    <div class="wrap nav">
+      <a class="logo" href="#home" aria-label="Calder Russell, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 42" fill="currentColor" role="img" aria-label="CR">
+    <path d="M39 4H24C13 4 5.5 10 3 20.5 0 32.2 5.6 38 15.8 38H29l2.1-7.3H17c-5.6 0-7.2-3-5.4-9.1 1.8-6.8 5.7-10.2 11.9-10.2h13.4Z"/>
+    <path d="M42 4h19c8.1 0 12 4.1 9.9 11.7-1.6 5.9-5.6 9.8-12.1 10.9L66.3 38h-9.9L46.1 20.4h10.5c3 0 5.2-1.6 5.9-4.6.7-2.8-.2-4.4-3.8-4.4H39.9Zm-3.5 12h8.3l-6.1 22h-8.4Z"/>
+</svg></a>
+      <nav aria-label="Main navigation" id="navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="resume" href="assets/Calder_s_Resume.pdf?v=summer-2027" target="_blank" rel="noopener">Résumé <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="sky" aria-hidden="true">
+        <img class="earth" src="assets/folio/orbit.webp" width="1920" height="819" alt="" fetchpriority="high">
+        <div class="locator">
+          <i></i><svg viewBox="0 0 81 54"><path d="M1 1 39 52H81"/></svg>
+          <div>Cambridge, MA<span>42.36° N &nbsp; 71.09° W</span></div>
         </div>
-    </header>
-    <main id="content-area" class="page" tabindex="-1">
-        <section class="hero" aria-labelledby="hero-name">
-            <h1 id="hero-name">Calder Russell</h1>
-            <p>I study Aerospace Engineering (Course 16) and Artificial Intelligence and Decision-Making (Course 6-4) at MIT.</p>
-            <a href="#projects" class="cta-button">View projects</a>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/calder-russell-19bb03339/" class="social-link linkedin">
-                    <span class="social-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                        </svg>
-                    </span>
-                    <span class="social-label">LinkedIn</span>
-                </a>
-                <a href="https://github.com/calderrussell" class="social-link github">
-                    <span class="social-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                        </svg>
-                    </span>
-                    <span class="social-label">GitHub</span>
-                </a>
-                <a href="https://www.instagram.com/calderdoddrussell/" class="social-link instagram">
-                    <span class="social-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                        </svg>
-                    </span>
-                    <span class="social-label">Instagram</span>
-                </a>
-                <a href="mailto:calderr@mit.edu" class="social-link email">
-                    <span class="social-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                        </svg>
-                    </span>
-                    <span class="social-label">Email</span>
-                </a>
-            </div>
-        </section>
+      </div>
+      <div class="wrap mast-copy">
+        <p class="availability"><i></i>Open to Summer 2027 internships</p>
+        <h1 id="name">Calder Russell</h1>
+        <p class="intro">I study <strong>Aerospace Engineering</strong> and <strong>Artificial Intelligence and Decision-Making</strong> at <strong>MIT</strong>.</p>
+        <div class="actions">
+          <a class="primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+          <div class="socials"><a href="https://github.com/calderrussell" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a><a href="https://www.linkedin.com/in/calder-russell-19bb03339/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a href="mailto:calderr@mit.edu" aria-label="Email Calder" title="Email Calder"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a><a href="https://www.instagram.com/calderdoddrussell/" aria-label="Instagram" title="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap work" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="aero" aria-pressed="false">AeroAstro</button>
+          <button data-filter="ai" aria-pressed="false">AI &amp; Decision-Making</button>
+        </div>
+      </div>
+      <span role="status" class="sr-only" id="count"></span>
+      <div class="grid">
+      <a class="card droplet-radiators" href="#droplet-radiators" data-field="aero">
+        <div class="cover"><img src="assets/impact/splash.webp" alt="" width="900" height="600" loading="lazy"></div>
+        <div class="card-body">
+          <span class="eyebrow">MIT UROP</span>
+          <h3>Liquid-droplet radiators <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
+          <p>I simulated how coolant droplets form and splash on impact to study a way of cooling spacecraft.</p>
+          <span class="tools">OpenFOAM · CFD · Heat transfer</span>
+        </div>
+      </a>
+      <a class="card marathon" href="#marathon" data-field="ai">
+        <div class="cover"><img src="assets/marathon/cover.webp" alt="" width="900" height="600" loading="lazy"></div>
+        <div class="card-body">
+          <span class="eyebrow">MIT 15.C57</span>
+          <h3>Marathon route optimization <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
+          <p>I implemented our team’s model and mapped how a street-width rule changed a 42 km loop through Boston.</p>
+          <span class="tools">Python · HiGHS · NetworkX</span>
+        </div>
+      </a>
+      <a class="card nasa" href="#nasa" data-field="aero">
+        <div class="cover"><img src="assets/folio/chambers.webp" alt="" width="900" height="600" loading="lazy"></div>
+        <div class="card-body">
+          <span class="eyebrow">NASA Drop Tower Challenge</span>
+          <h3>Microgravity paddle wheels <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
+          <p>We had 2.2 seconds of free fall to see whether surface tension could spin a 3D-printed wheel.</p>
+          <span class="tools">CAD · Prototyping · Testing</span>
+        </div>
+      </a>
+      <a class="card ml" href="#bluebikes" data-field="ai">
+        <div class="cover"><img src="assets/BlueBikesML.avif" alt="" width="900" height="600" loading="lazy"></div>
+        <div class="card-body">
+          <span class="eyebrow">Machine learning</span>
+          <h3>Bluebikes demand forecasting <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
+          <p>I compared hourly forecasts against actual rides and cut the average error in half on six days of Boston trip data.</p>
+          <span class="tools">Python · scikit-learn · Pandas</span>
+        </div>
+      </a>
+      <a class="card cubesat" href="#cubesat" data-field="aero ai">
+        <div class="cover"><img src="assets/folio/cubesat.svg" alt="" width="900" height="600" loading="lazy"></div>
+        <div class="card-body">
+          <span class="eyebrow">MIT Beaver Works</span>
+          <h3>Wildfire detection CubeSat <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
+          <p>Our 1U prototype screened camera images onboard to decide which frames were worth sending back.</p>
+          <span class="tools">OpenCV · Raspberry Pi · CAD</span>
+        </div>
+      </a>
+      <a class="card rocket-team" href="#rocket-team" data-field="aero">
+        <div class="cover"><img src="assets/folio/energy.svg" alt="" width="900" height="600" loading="lazy"></div>
+        <div class="card-body">
+          <span class="eyebrow">MIT Rocket Team</span>
+          <h3>Liquid slosh in OpenFOAM <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
+          <p>In one simulation a floating baffle reduced the liquid’s kinetic energy but increased the peak twisting load.</p>
+          <span class="tools">CFD · ParaView · SOLIDWORKS</span>
+        </div>
+      </a>
+      </div>
+      <h3 class="more">More projects</h3>
+      <div class="rows">
+      <a class="row" href="#translate-asl" data-field="ai"><span>Sign language recognition</span><span>Computer vision</span><span>MediaPipe · OpenCV</span><svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+      <a class="row" href="#motor" data-field="aero"><span>A hand-wound electric motor</span><span>Fabrication</span><span>Fusion 360 · 3D printing</span><svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+      <a class="row" href="#math-enrollment" data-field="ai"><span>Who gets into advanced math?</span><span>Statistics</span><span>Python · SciPy</span><svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+      <a class="row" href="#cave" data-field="ai"><span>Shared state at MIT CAVE Lab</span><span>Software</span><span>Django · React</span><svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+      <a class="row" href="#markov" data-field="ai"><span>Markov text generation</span><span>Probability</span><span>Python · NumPy</span><svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap split" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div>
+        <div class="position"><span class="when">Sep 2026 – Present</span>
+          <div><h3><a href="#droplet-radiators">MIT Nuclear Science and Engineering <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a></h3><span class="role">Undergraduate researcher</span><p>I build simulation benchmarks for liquid-droplet radiators, a way to cool high-power spacecraft. I’m studying whether a collector can recover the coolant after it radiates heat.</p></div>
+        </div>
+        <div class="position"><span class="when">Sep 2026 – Present</span>
+          <div><h3><a href="#rocket-team">MIT Rocket Team <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a></h3><span class="role">Student engineer</span><p>I compare fluid simulations, revise CAD for design reviews and help build a shared test fixture so the team can check our assumptions.</p></div>
+        </div>
+        <div class="position"><span class="when">Summer 2026</span>
+          <div><h3>Federation for Children with Special Needs</h3><span class="role">Technology consultant</span><p>I analyzed program data and built visualizations for successful grant applications totaling over $250,000 in awards. I also helped teams build web applications for their programs.</p></div>
+        </div>
+        <div class="position"><span class="when">Spring – Summer 2025</span>
+          <div><h3><a href="#cave">MIT CAVE Lab <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a></h3><span class="role">Backend software intern</span><p>I built a Django backend for interactive logistics demos and explored how to keep simulation results available across sessions.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap split about" id="about" aria-labelledby="about-title">
+      <div><h2 id="about-title">About me</h2><p class="location">Cambridge, MA &nbsp; / &nbsp; MIT ’30</p></div>
+      <div class="bio">
+        <div>
+          <p>I’m Calder, an MIT student studying Aerospace Engineering (Course 16) and Artificial Intelligence and Decision-Making (Course 6-4).</p>
+          <p>I ride Bluebikes around Cambridge. I started forecasting demand because I wanted to know whether I’d find a bike at the dock. My model could predict how busy the network would be, but it couldn’t answer that question about my stop.</p>
+          <p>That gap between a prediction and a useful decision is what keeps me interested in both fields. In the lab, I’m asking which parts of a droplet simulation we can trust enough to design an experiment around.</p>
+          <p>I’m looking for a summer 2027 internship in aerospace, machine learning or optimization.</p>
+          <a class="text-link" href="mailto:calderr@mit.edu">calderr@mit.edu <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+        </div>
+        <figure><img src="assets/ajde.webp" width="800" height="1423" alt="Ajde, a small brown and white dog, looking up at the camera." loading="lazy"><figcaption>this is my dog ajde</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Calder Russell</span>
+    <div class="socials"><a href="https://github.com/calderrussell" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a><a href="https://www.linkedin.com/in/calder-russell-19bb03339/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a href="mailto:calderr@mit.edu" aria-label="Email Calder" title="Email Calder"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a><a href="https://www.instagram.com/calderdoddrussell/" aria-label="Instagram" title="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></div>
+    <button class="theme" aria-label="Light mode" aria-pressed="false" title="Change page theme"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+    <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+  </footer>
+  <dialog aria-labelledby="study-title" id="reader">
+    <div class="reader-bar">
+      <span class="eyebrow" id="org"></span>
+      <button id="copy" title="Copy project link" aria-label="Copy project link"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite"></span></button>
+      <button id="dismiss" aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <article></article>
+    <a class="next" href="#projects">Next project <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+  </dialog>
 
-        <section id="about" class="about-content" aria-labelledby="about-title" tabindex="-1">
-            <figure class="about-figure">
-                <img class="about-image" src="assets/ajde.webp" width="800" height="1423" alt="A small brown-and-white dog sitting on a wooden floor and looking up." loading="lazy">
-                <figcaption>this is my dog ajde</figcaption>
-            </figure>
-            <div class="about-text">
-                <h2 id="about-title">About me</h2>
-                <p>I study Aerospace Engineering and Artificial Intelligence and Decision-Making at MIT. I’m interested in what happens when a design meets a real constraint, from the inertia of a paddle wheel to the limited bandwidth of a small satellite.</p>
-                <p>My MIT undergraduate research uses computational fluid dynamics to study how liquid-droplet radiators could reject heat and recover coolant for reuse in space. On MIT Rocket Team, I work with students to communicate design revisions and prepare for testing.</p>
-            </div>
-        </section>
+  <template data-study="droplet-radiators" data-org="MIT UROP · Spacecraft thermal systems">
+    <h2>Liquid-droplet radiators</h2>
+    <p class="lead">A spacecraft could shed waste heat by spraying warm liquid across a gap, letting the drops radiate heat, then catching them for another pass. I’m studying how much liquid splashes back out of the collector.</p>
+    <figure>
+      <div class="viewer" data-replay="impact">
+        <a href="assets/impact/splash.webp" target="_blank" rel="noopener" aria-label="Open the displayed splash frame at full size"><img src="assets/impact/335.webp" width="1200" height="800" alt="Simulated oil splashing up in a thin sheet above the collector film."></a>
+        <div class="readings"><span>Case time <output>335 µs</output></span><span>Peak height <output>763 µm</output></span></div>
+        <div class="transport">
+          <button aria-label="Play impact frames" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+          <input aria-label="Impact frame" type="range" min="0" max="7" value="6">
+        </div>
+      </div>
+      <figcaption>Eight saved instants from a 600 µm silicone-oil drop striking a 1 mm film at 16 m/s and 35°. The render shows the smoothed 50% liquid surface, shaded by speed. Height measures the highest point still connected to the film, relative to its initial surface.</figcaption>
+    </figure>
+    <h3>Deciding what counts as a splash</h3>
+    <p>As an undergraduate researcher at MIT, I build OpenFOAM benchmarks for our team to compare numerical methods. In this impact case I tracked the liquid that separated from the film and moved away from it. Even deciding when a drop separates takes a judgment call.</p>
+    <p>Each cell stores the fraction of its volume filled with liquid. When I counted cells at least 50% full as liquid, I detected outward ejection in 9 saved frames. At a 5% cutoff, I counted 27. The direction of the leading splash stayed near 10° above the surface. I have more confidence in that direction than in a single estimate of the lost volume.</p>
+    <h3>Where the droplets come from</h3>
+    <p>I also ran two versions of the same oil jet to see how the simulated emitter would feed a collector. With the nozzle, drive frequency and domain held fixed, changing the way the solver tracks the liquid surface changed whether the jet broke up.</p>
+    <figure>
+      <div class="viewer" data-replay="jets">
+        <div class="jet-label">Geometric VOF · interIsoFoam</div>
+        <div class="jet" role="img" aria-label="Geometric solver prediction for a jet flowing left to right"></div>
+        <div class="jet-label">Algebraic VOF · interFoam</div>
+        <div class="jet" role="img" aria-label="Algebraic solver prediction at the same time and scale"></div>
+        <div class="transport">
+          <button aria-label="Play paired simulations" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+          <input aria-label="Time in both jet simulations" type="range" min="0" max="23" value="23">
+          <output>2.175 ms</output>
+        </div>
+      </div>
+      <figcaption>Matched 32 mm cases with a 100 µm nozzle at 20 kHz. At 2.175 ms the upper jet has separated downstream. A thin thread connects the lower jet. Open the full <a href="assets/evidence/oil-geometric-full.webp" target="_blank" rel="noopener">geometric</a> or <a href="assets/evidence/oil-algebraic-full.webp" target="_blank" rel="noopener">algebraic</a> frame.</figcaption>
+    </figure>
+    <h3>Which predictions hold up?</h3>
+    <p>In a separate water case, refining the mesh moved the average end of the connected jet from 5.98 to 4.36 mm. The mean time between arriving drops barely moved, from 33.23 to 33.28 µs. I can compare the timing across these grids even while the breakup location remains sensitive to resolution.</p>
+    <figure>
+      <a href="assets/evidence/water-fine-full.webp" target="_blank" rel="noopener"><img src="assets/evidence/water-fine.webp" width="1200" height="328" alt="A water jet narrows and separates into droplets downstream of the nozzle."></a>
+      <figcaption>Water at 30 kHz, finer mesh, 0.575 ms. I measured the spacing of successive arrivals 6.5 mm from the nozzle.</figcaption>
+    </figure>
+    <p>For the water collection case, I passed simulated drop profiles from the emitter into a separate impact model. The large oil drop above is a separate benchmark. My next check is to compare simulated spacing and speed with physical measurements before using these results to estimate recovery efficiency.</p>
+    <figure>
+      <a href="assets/evidence/water-collector.webp" target="_blank" rel="noopener"><img src="assets/evidence/water-collector.webp" width="1080" height="615" loading="lazy" alt="Small waves on the moving water film after simulated droplets arrive."></a>
+      <figcaption>Water collection at 120 µs. The moving film carries the disturbance downstream.</figcaption>
+    </figure>
+  </template>
 
-        <section id="projects" class="project-index" aria-labelledby="projects-title" tabindex="-1">
-            <h2 id="projects-title">Engineering projects</h2>
-            <ul class="project-links">
-                <li><a href="#droplet-radiators">Liquid-droplet radiator research <span aria-hidden="true">→</span></a></li>
-                <li><a href="#rocket-team">MIT Rocket Team <span aria-hidden="true">→</span></a></li>
-                <li><a href="#cubesat">Wildfire detection CubeSat <span aria-hidden="true">→</span></a></li>
-                <li><a href="#nasa">NASA Drop Tower Challenge <span aria-hidden="true">→</span></a></li>
-            </ul>
-        </section>
+  <template data-study="marathon" data-org="MIT 15.C57 · Optimization">
+    <h2>Marathon route optimization</h2>
+    <p class="lead">Could we plan a marathon through Boston with fewer sharp turns and less climbing? I implemented our team’s mathematical formulation in Python and built the visualizations we used to explain the routes.</p>
+    <figure>
+      <iframe src="assets/marathon/index.html" title="Interactive comparison of marathon routes in Boston, Back Bay and Porter Square"></iframe>
+      <figcaption>Explore the two places where our routes split. Select a street on the route to inspect its mapped width. <a href="assets/marathon/index.html" target="_blank" rel="noopener">Open full map ↗</a></figcaption>
+    </figure>
+    <h3>Making one loop out of 56,132 street segments</h3>
+    <p>We represented each street segment as a directed edge. A turn depends on both the road you arrive on and the one you leave on, so I computed costs for pairs of edges. Our mixed-integer program penalized distance, climbing and turns sharper than 30°. The route had to finish back on Exeter Street, with a total length within 200 m of 42.195 km.</p>
+    <p>A solver can satisfy the distance requirement with several disconnected loops. After each HiGHS solve we used NetworkX to find those loops, added constraints that ruled them out, then solved again until we had one continuous course.</p>
+    <figure>
+      <video controls playsinline preload="none" poster="assets/folio/course.webp" aria-label="Silent animated explanation of turn costs, connectivity constraints and the course elevation profile" src="assets/folio/marathon.mp4"></video>
+      <figcaption>My Manim walkthrough shows how the turn costs work, replays a 5 km solve and traces an earlier 42.275 km course against its elevation profile. The interactive map above uses our final paired runs.</figcaption>
+    </figure>
+    <h3>A constraint with missing data</h3>
+    <p>For our second run I excluded roads mapped as narrower than 8 m. Throwing out every street with no recorded width would have removed more than half the remaining segments, so I kept unknown widths as a separate category.</p>
+    <p>The two courses shared 40.686 km. The filter added 656 m in Back Bay and saved 319 m at Porter Square. It left 15.213 km of unmeasured streets on the filtered route. Both loops satisfy the model, but the solver didn’t prove optimality. A race organizer would still need to check those streets in person.</p>
+    <div class="links"><a href="https://github.com/Landododo/optimization" target="_blank" rel="noopener">Explore the solver on GitHub</a></div>
+    <figure><figcaption>Street data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Water from <a href="https://www.mass.gov/info-details/massgis-data-massdep-hydrography-125000">USGS / MassDEP / MassGIS</a>. Elevation from USGS 3DEP.</figcaption></figure>
+  </template>
 
-        <article id="droplet-radiators" class="case-study" aria-labelledby="radiators-title" tabindex="-1">
-            <header class="case-header">
-                <p class="project-context">MIT Nuclear Science and Engineering UROP · Computational fluid dynamics</p>
-                <h2 id="radiators-title">Liquid-droplet radiator research</h2>
-                <p class="project-intro">High-power spacecraft, including future nuclear-electric missions, need to shed waste heat in space. A liquid-droplet radiator sends warmed coolant across an open gap as droplets. The droplets radiate heat as they travel, then a collector recovers the liquid for reuse. My research asks how to model that cycle reliably, with an emphasis on droplet collection.</p>
-            </header>
-            <div class="case-split">
-                <div class="case-copy">
-                    <h3>Modeling droplet collection</h3>
-                    <p>During the fall, our team compared simulation software and numerical approaches for modeling how incoming droplets merge with a collector film or eject smaller droplets. My role is to build benchmark cases, run simulations, and document assumptions so methods can be compared on the same problem. I look for tradeoffs in mesh sensitivity, solver behavior, and how practical each approach is to rerun.</p>
-                    <p>In OpenFOAM, I used droplet profiles from an emitter simulation as inputs to a separate impact case. That lets me ask how the predicted size, speed, and timing of incoming drops affect what happens at the collector.</p>
-                </div>
-                <figure class="project-figure">
-                    <img src="assets/evidence/water-collector.webp" width="1080" height="615" alt="OpenFOAM snapshot showing a disturbance on the liquid film after simulated water drops strike a collector surface." loading="lazy" decoding="async">
-                    <figcaption>Refined water-collection simulation at 120 µs. Emitter-derived drops strike a moving liquid film. The render shows local impact behavior in the model.</figcaption>
-                </figure>
-            </div>
-            <div class="case-copy">
-                <h3>One benchmark for droplet generation</h3>
-                <p>Collection depends on the stream the emitter delivers. To see how solver choice affects that input, I set up OpenFOAM simulations of the same oil-emitter case with two volume-of-fluid solvers. <code>interFoam</code> uses algebraic interface compression, while <code>interIsoFoam</code> reconstructs the liquid–gas interface geometrically. I compared snapshots at the same elapsed time and tracked detached drops across saved frames. Checking multiple frames helped distinguish a drop traveling downstream from an apparent split that disappeared when the interface threshold changed.</p>
-            </div>
-            <figure class="project-figure figure-panel">
-                <div class="comparison-row">
-                    <span>Geometric VOF · <code>interIsoFoam</code> · Detached droplets</span>
-                    <img src="assets/evidence/oil-geometric.webp" width="1200" height="173" alt="Oil jet with a visible row of separated droplets toward the right." loading="lazy" decoding="async">
-                </div>
-                <div class="comparison-row">
-                    <span>Algebraic VOF · <code>interFoam</code> · Connected jet</span>
-                    <img src="assets/evidence/oil-algebraic.webp" width="1200" height="173" alt="Oil jet with a thin connected filament running almost the full length." loading="lazy" decoding="async">
-                </div>
-                <figcaption>
-                    Both simulations show oil flowing left to right from the gray emitter at 2.175 ms, at the same scale. In the lower view, a thin blue thread still connects the rounded sections of the jet. Both 32 mm cases use a 100 µm nozzle.
-                    <div class="figure-links">
-                        <a href="assets/evidence/oil-geometric-full.webp">Full geometric frame</a>
-                        <a href="assets/evidence/oil-algebraic-full.webp">Full algebraic frame</a>
-                    </div>
-                </figcaption>
-            </figure>
-            <div class="case-copy">
-                <h3>Checking mesh sensitivity and the longer domain</h3>
-                <p>I used a separate water run to see which measurements were sensitive to mesh refinement. The finer mesh moved the estimated breakup location upstream, while the measured interval between downstream arrivals changed much less. I also checked saved output from the longer oil domain. The frame below shows a train of detached droplets partway through the run.</p>
-            </div>
-            <div class="figure-stack wide-evidence">
-                <figure class="project-figure">
-                    <img src="assets/evidence/water-fine.webp" width="1200" height="328" alt="Refined water simulation showing the jet necking and splitting into discrete droplets." loading="lazy" decoding="async">
-                    <figcaption>Fine-mesh water case at 0.575 ms. The continuous jet breaks up into separate drops downstream. The nozzle bore is 100 µm. <a href="assets/evidence/water-fine-full.webp">Full water frame</a>.</figcaption>
-                </figure>
-                <figure class="project-figure">
-                    <img src="assets/evidence/oil-long.webp" width="1200" height="142" alt="A row of detached simulated oil droplets extends partway across a longer domain." loading="lazy" decoding="async">
-                    <figcaption>Longer, 60 mm oil domain at 2.344 ms, with a 100 µm nozzle bore. The blue dots are detached droplets traveling along the domain. <a href="assets/evidence/oil-long-full.webp">Full 60 mm oil frame</a>.</figcaption>
-                </figure>
-            </div>
-            <div class="case-copy">
-                <h3>What comes next in IAP 2027</h3>
-                <p>My plan is to compare predicted drop spacing and speed with published experimental measurements, document a collection test that someone else can rerun, and check how mesh resolution and solver settings affect the results. I’ll use those comparisons to guide the design of an initial experiment. The figures above show simulated outcomes. Experimental agreement and the recovery efficiency of a full radiator remain open questions.</p>
-            </div>
-        </article>
+  <template data-study="nasa" data-org="NASA Drop Tower Challenge · 2025">
+    <h2>Paddle wheels in microgravity</h2>
+    <p class="lead">Thomas Ang and I wanted to know if water pulling unevenly on a partially water-repellent wheel could make it turn in free fall. We saw about 15° of motion before the wheel stopped.</p>
+    <div class="links"><a href="assets/PaddleWheel_ReasearchPaper.pdf" target="_blank" rel="noopener">Read our experiment report (PDF)</a></div>
+    <figure>
+      <a href="assets/folio/chambers.webp" target="_blank" rel="noopener"><img src="assets/evidence/nasa-drop-rig.webp" width="835" height="569" alt="Straight-blade wheel above the spiral wheel in two transparent drop-tower chambers."></a>
+      <figcaption>Our two chambers in the test rig. Stacking them let us record both wheels during the same drop.</figcaption>
+    </figure>
+    <h3>From a CAD model to a 24 m drop</h3>
+    <p>I designed straight-blade and spiral wheels in CAD. We printed them in PLA and coated selected surfaces to change how the water met each blade. Our experiment finished in the national top 20 of NASA’s 2025 Drop Tower Challenge.</p>
+    <figure>
+      <a href="assets/evidence/nasa-wheel-models.webp" target="_blank" rel="noopener"><img src="assets/evidence/nasa-wheel-models.webp" width="1048" height="306" alt="Four CAD views each of the straight and spiral wheels."></a>
+      <figcaption>Figures 1 and 2 of our report. Straight blades on the left and the spiral design on the right.</figcaption>
+    </figure>
+    <p>In the first 7 m drop we had about 1.2 seconds of free fall and trouble keeping a wheel on its axle. We added a retainer for the 24 m test, which gave us about 2.2 seconds to watch both designs.</p>
+    <figure>
+      <video controls playsinline muted preload="none" src="assets/folio/paddle.mp4" poster="assets/folio/paddle.jpg" aria-label="Early CAD motion study of a paddle wheel in the water chamber"></video>
+      <figcaption>An early CAD motion study of the wheel and chamber. The test footage looked different.</figcaption>
+    </figure>
+    <h3>What the camera caught</h3>
+    <p>The straight blades briefly turned in one drop. We couldn’t measure any rotation of the spiral wheel in the longer test. We suspected that friction and rotational inertia outweighed the torque from surface tension. Because we changed the mounting and the drop duration together, the tests couldn’t tell us which loss mattered most.</p>
+    <figure>
+      <a href="assets/evidence/nasa-drop-frames.webp" target="_blank" rel="noopener"><img src="assets/evidence/nasa-drop-frames.webp" width="1048" height="315" alt="Two camera frames with nearly identical paddle orientations at the beginning and end of free fall."></a>
+      <figcaption>Start and end frames from the first 24 m trial, reproduced from our report.</figcaption>
+    </figure>
+  </template>
 
-        <article id="rocket-team" class="case-study" aria-labelledby="rocket-title" tabindex="-1">
-            <header class="case-header">
-                <p class="project-context">MIT Rocket Team · Student engineering collaboration</p>
-                <h2 id="rocket-title">Design review and test preparation</h2>
-                <p class="project-intro">On MIT Rocket Team, I worked with other students to turn competing design ideas into something the group could review together. We needed everyone to understand what had changed, what assumptions went into the comparison, and what evidence a test could supply.</p>
-            </header>
-            <div class="case-split">
-                <div class="case-copy">
-                    <h3>My contribution</h3>
-                    <p>I built and revised CAD views for design discussions, using successive versions to show teammates what changed. I also used SOLIDWORKS Simulation to run a simplified structural benchmark and review model setup before presenting results. I helped build a shared test fixture so the team could plan a physical comparison.</p>
-                    <h3>What I learned</h3>
-                    <p>A useful review makes the reasoning behind a revision visible. I learned to explain the assumptions that shaped a simulation and to agree with teammates on the question a test should answer before interpreting its results. My work here covered design review and test preparation. Flight performance remains unverified.</p>
-                </div>
-                <div class="figure-stack">
-                    <figure class="project-figure">
-                        <img src="assets/evidence/rocket-team-context.jpg" width="900" height="600" alt="MIT Rocket Team students gathered in a classroom with astronaut Woody Hoburg." loading="lazy" decoding="async">
-                        <figcaption>MIT Rocket Team at a 2023 AeroAstro Q&amp;A with astronaut Woody Hoburg. Archival photo courtesy of MIT, via <a href="https://news.mit.edu/2023/how-be-astronaut-woody-hoburg-1212">MIT News</a>, <a href="https://news.mit.edu/terms-of-use">CC BY-NC-ND</a>.</figcaption>
-                    </figure>
-                    <figure class="project-figure figure-panel">
-                        <div class="comparison-row">
-                            <span>Close-up from my structural simulation</span>
-                            <img src="assets/evidence/rocket-benchmark-detail.webp" width="865" height="187" alt="A band of triangular mesh elements changes from green to blue along a section of the benchmark model." loading="lazy" decoding="async">
-                        </div>
-                        <figcaption>Detail of a simplified finite-element benchmark. The triangles show the simulation mesh, and the colors show relative strain within the excerpt. The displayed bend is exaggerated.</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </article>
+  <template data-study="bluebikes" data-org="Machine learning · Boston Bluebikes">
+    <h2>Bluebikes demand forecasting</h2>
+    <p class="lead">As a rider, I want to know if a bike will be waiting at my stop. I started with an easier question. How many trips will riders start across the whole network each hour?</p>
+    <figure>
+      <div class="plot" role="img" aria-label="Linear regression averaged 370.90 trips per hour of absolute error. Radius neighbors averaged 184.76.">
+        <div class="axis">Mean absolute error · trips per hour</div>
+        <p>Linear regression <b>370.90</b></p><i></i>
+        <p>Radius neighbors <b>184.76</b></p><i></i>
+      </div>
+      <figcaption>Same 144 held-out hours for both models, May 26–31, 2025. Shorter bars mean smaller errors.</figcaption>
+    </figure>
+    <h3>Training on the past</h3>
+    <p>I grouped May’s ride records by start hour in pandas and reserved the final six days for testing. The inputs were the hour, day of the week, weekend status and holiday status. The linear model missed the peaks because an extra hour in the morning doesn’t change demand the way it does at night.</p>
+    <p>I compared regressors and ran five time-ordered validation splits over 60 settings for a radius-neighbors model. The best model used a radius of five in Manhattan distance and gave closer observations more weight.</p>
+    <figure>
+      <a href="assets/BestTime.png" target="_blank" rel="noopener"><img src="assets/BestTime.png" width="1186" height="590" alt="Hourly forecasts follow the daily cycle over six days but miss weekday peaks of over 2,000 trips per hour."></a>
+      <figcaption>Blue dots show actual trip starts. Orange dots show forecasts. The model repeatedly underestimated the largest weekday spikes.</figcaption>
+    </figure>
+    <h3>What a dispatcher would need</h3>
+    <p>The average absolute error fell by about half on that week. A citywide forecast can help identify busy hours, but it cannot tell a dispatcher which dock will empty first. For that decision, I’d need to model arrivals and departures at individual stations and test across seasons.</p>
+    <div class="links"><a href="https://github.com/calderrussell/BlueBlikeML/blob/HEAD/BlueBike_Demand_model.ipynb" target="_blank" rel="noopener">Open the training notebook</a></div>
+  </template>
 
-        <article id="cubesat" class="case-study" aria-labelledby="cubesat-title" tabindex="-1">
-            <header class="case-header">
-                <p class="project-context">MIT Beaver Works Summer Institute · CAD and onboard software</p>
-                <h2 id="cubesat-title">Wildfire detection CubeSat</h2>
-                <p class="project-intro">Our team designed a 1U CubeSat prototype to explore whether computer vision could flag possible wildfires before imagery was transmitted. The idea was to direct limited storage, power and downlink capacity toward images that might be useful to first responders.</p>
-            </header>
-            <figure class="project-figure figure-panel">
-                <div class="comparison-row">
-                    <span>Assembly views</span>
-                    <img src="assets/evidence/cubesat-assembly.webp" width="800" height="273" alt="Perspective CAD views of the CubeSat enclosure, exterior panel and packaged electronics." loading="lazy" decoding="async">
-                </div>
-                <div class="comparison-row">
-                    <span>Orthographic views</span>
-                    <img src="assets/evidence/cubesat-orthographic.webp" width="800" height="273" alt="Square CAD projections showing the panel and the electronics stacked inside the CubeSat enclosure." loading="lazy" decoding="async">
-                </div>
-                <figcaption>Four views from the original CubeSat CAD. The perspective views show the enclosure and internal packaging, and the orthographic views show how the panel and electronics fit within the 1U frame. <a href="assets/Cubesat.jpeg">Open the full CAD image</a>.</figcaption>
-            </figure>
-            <div class="case-copy">
-                <h3>Designing the system within 1U</h3>
-                <p>I helped lead the system design and presentation. We planned the electronics around a Raspberry Pi and camera module, fit them in the small enclosure, and included a solar panel in the design. Our capture workflow took images periodically, screened them for potential signs of fire and kept relevant frames for transmission. We also used sleep periods between images to limit power draw.</p>
-                <h3>Prototype outcome</h3>
-                <p>The design connected the physical packaging to decisions in software. Capture frequency affected power and storage, and screening on the spacecraft could reduce downlink demand at the risk of discarding useful imagery. Our team demonstrated the concept at the prototype level. On-orbit detection accuracy, coverage and downlink performance remain unverified.</p>
-            </div>
-        </article>
+  <template data-study="cubesat" data-org="MIT Beaver Works Summer Institute">
+    <h2>Wildfire detection CubeSat</h2>
+    <p class="lead">Which pictures should a small satellite send home? Our team built a 1U prototype to screen images for possible wildfire activity before spending bandwidth on them.</p>
+    <figure>
+      <a href="assets/Cubesat.jpeg" target="_blank" rel="noopener"><img src="assets/evidence/cubesat-assembly.webp" width="800" height="273" alt="Two original CAD perspectives of the CubeSat frame with solar panel, boards and support posts."></a>
+      <figcaption>The original CAD assembly. The project cover is an illustration based on these views. <a href="assets/Cubesat.jpeg" target="_blank" rel="noopener">See all four views</a>.</figcaption>
+    </figure>
+    <h3>One enclosure, two design problems</h3>
+    <p>I helped lead the system design and presentation. We packaged the camera, Raspberry Pi and supporting electronics inside a 1U frame and included a solar panel in the design. The less power and storage we had to spare, the more important it became to decide what to do with each frame.</p>
+    <figure>
+      <img src="assets/evidence/cubesat-orthographic.webp" width="800" height="273" alt="Front and side projections of the exterior panel and stacked electronics inside the frame.">
+      <figcaption>The panel occupies one face of the enclosure. The side view shows the electronics stack and clearance.</figcaption>
+    </figure>
+    <h3>A simple first pass onboard</h3>
+    <p>Our Python prototype used OpenCV to convert camera frames to hue, saturation and value. We isolated a range of orange pixels and measured the largest connected region. That gave us a compact signal to investigate before deciding whether to send a full image.</p>
+    <p>Color alone can confuse fire with other orange objects. Our team earned the BWSI Best Design/Presentation award for the prototype. We didn’t establish detection accuracy on orbital imagery.</p>
+    <div class="links"><a href="https://github.com/calderrussell/Cube-SAT-challenge/blob/HEAD/Final_Project/CSF_Final_V2.py" target="_blank" rel="noopener">See the image processing code</a></div>
+  </template>
 
-        <article id="nasa" class="case-study" aria-labelledby="nasa-title" tabindex="-1">
-            <header class="case-header">
-                <p class="project-context">NASA Drop Tower Challenge · Mechanical design and experiment</p>
-                <h2 id="nasa-title">Paddle wheels in microgravity</h2>
-                <p class="project-intro">Thomas Ang and I investigated whether water interacting with a partially water-repellent wheel could generate enough torque to start and sustain rotation during free fall. I used CAD to iterate on two designs, a straight-blade wheel and a spiral wheel, and we fabricated both in PLA for drop-tower testing.</p>
-            </header>
-            <div class="case-split">
-                <div class="case-copy">
-                    <h3>From CAD to the drop tower</h3>
-                    <p>We applied a hydrophobic coating to selected surfaces and mounted each wheel on an axle in a transparent water chamber. The initial 7 m drop gave about 1.2 seconds of free fall. For the 24 m test, we stacked the chambers, added a wheel retainer after the first setup had retention problems, and recorded both wheels during about 2.2 seconds of free fall.</p>
-                    <h3>What the tests showed</h3>
-                    <p>The straight-blade wheel briefly moved by about 15° in one drop, then stalled. The spiral wheel showed no measurable rotation in the more controlled test. Our interpretation was that the available surface forces were too small to overcome friction and rotational inertia. The longer test also changed the setup, so the trials did not isolate duration or prove which loss dominated.</p>
-                    <a href="assets/PaddleWheel_ReasearchPaper.pdf">Read the experiment report (PDF)</a>
-                </div>
-                <figure class="project-figure">
-                    <img src="assets/evidence/nasa-drop-rig.webp" width="835" height="569" alt="NASA drop rig with the straight-blade wheel in the top chamber and the spiral wheel in the bottom chamber." loading="lazy" decoding="async">
-                    <figcaption>The stacked chambers made both wheels visible during the same drop.</figcaption>
-                </figure>
-            </div>
-            <div class="figure-stack wide-evidence">
-                <figure class="project-figure">
-                    <img src="assets/evidence/nasa-wheel-models.webp" width="1048" height="306" alt="CAD views of the straight-blade wheel at left and the spiral wheel at right." loading="lazy" decoding="async">
-                    <figcaption>Four CAD views of each design, with the straight-blade wheel on the left and the spiral wheel on the right. These are figures 1 and 2 of our report. <a href="assets/evidence/nasa-wheel-models.webp">Open the wheel models</a>.</figcaption>
-                </figure>
-                <figure class="project-figure">
-                    <img src="assets/evidence/nasa-drop-frames.webp" width="1048" height="315" alt="Side-by-side camera frames from the start and end of the first drop in the second test." loading="lazy" decoding="async">
-                    <figcaption>Start on the left and end on the right, from the first drop in the longer test. The straight-blade wheel is in the upper chamber and the spiral wheel is below. These are figures 6 and 7 of our report. <a href="assets/evidence/nasa-drop-frames.webp">Open the drop frames</a>.</figcaption>
-                </figure>
-            </div>
-        </article>
-        <section id="archived-project" class="case-study" aria-label="Archived project" tabindex="-1" hidden></section>
-    </main>
-    <footer class="site-footer"><a href="#home">Back to top ↑</a></footer>
+  <template data-study="rocket-team" data-org="MIT Rocket Team · Fluids">
+    <h2>Liquid slosh in OpenFOAM</h2>
+    <p class="lead">A liquid can look calmer and still push hard against its container. I compared paired simulations to find out which measurements told the same story after a sideways pulse.</p>
+    <figure>
+      <video controls playsinline muted preload="none" poster="assets/folio/slosh-still.webp" src="assets/folio/slosh.mp4" aria-label="Synchronized free surfaces after a one-g lateral pulse, with and without a floating baffle"></video>
+      <figcaption>Side-by-side OpenFOAM runs under a 1 g pulse. Blue shows the liquid surface. The orange ring marks the floating baffle in the right-hand case. The clock is simulation time.</figcaption>
+    </figure>
+    <h3>Choosing what to measure</h3>
+    <p>For each pair I compared the same 111 snapshots between 0.65 and 1.75 seconds. I measured the kinetic energy in the moving liquid and the pitching moment, the twisting effect of its forces on the container.</p>
+    <figure>
+      <table>
+        <thead><tr><th scope="col">Pulse</th><th scope="col">Bare</th><th scope="col">With baffle</th><th scope="col">Change</th></tr></thead>
+        <tbody><tr><th scope="row">1 g</th><td>0.663</td><td>0.199</td><td>−70%</td></tr><tr><th scope="row">5 g</th><td>0.781</td><td>0.724</td><td>−7%</td></tr></tbody>
+      </table>
+      <figcaption>Root mean square pitching moment in N·m over the same part of each simulation. Lower values indicate a smaller typical twisting load.</figcaption>
+    </figure>
+    <h3>When the averages disagree</h3>
+    <figure>
+      <a href="assets/folio/slosh-energy.svg" target="_blank" rel="noopener"><img src="assets/folio/slosh-energy.svg" width="680" height="330" alt="After the 5 g pulse, liquid kinetic energy in the bare case peaks near 2.87 J, compared with 1.23 J with the floating baffle."></a>
+      <figcaption>Liquid kinetic energy after the 5 g pulse. I plotted the same time window used for the moment comparison.</figcaption>
+    </figure>
+    <p>In the 5 g comparison, mean liquid kinetic energy fell 69% with the baffle. The root mean square pitching moment fell only 7%, and the largest absolute moment in the same window rose 31%. Reporting energy alone would have missed the higher peak.</p>
+    <figure>
+      <a href="assets/folio/slosh-5.webp" target="_blank" rel="noopener"><img src="assets/folio/slosh-5.webp" width="1360" height="680" alt="Side-by-side simulated liquid surfaces at 0.80 seconds, without and with the floating ring."></a>
+      <figcaption>Both 5 g cases at 0.80 s. The model assumes frictionless guided motion. The comparisons still need mesh, time-step and physical checks.</figcaption>
+    </figure>
+    <h3>Taking the comparison to review</h3>
+    <p>I prepared CAD views, checked a simplified structural model in SOLIDWORKS Simulation and helped build a shared test fixture. When we compare designs, I want teammates to see both the typical response and the largest load the model predicted.</p>
+    <figure>
+      <a href="assets/evidence/rocket-benchmark-detail.webp" target="_blank" rel="noopener"><img src="assets/evidence/rocket-benchmark-detail.webp" width="865" height="187" alt="Detail of a triangular finite-element mesh shaded blue to green."></a>
+      <figcaption>Detail of my separate structural benchmark. Color shows relative strain. The displayed deformation is exaggerated.</figcaption>
+    </figure>
+  </template>
+
+  <template data-study="translate-asl" data-org="TranslateASL · Computer vision">
+    <h2>Sign language recognition</h2>
+    <p class="lead">Holding a sign in front of a webcam gives a classifier dozens of chances to predict the same letter. I needed a way to turn those predictions into one character.</p>
+    <figure>
+      <svg viewBox="0 0 680 285" class="hand" role="img" aria-label="Diagram of 21 tracked hand landmarks, converted to 63 coordinates and classified to produce letter votes.">
+        <rect width="680" height="285" rx="12" fill="#080f19"/>
+        <g stroke="#91d6fe" stroke-width="3" fill="none" stroke-linejoin="round">
+          <path d="M164 239 124 218 96 186 66 169 44 147 M164 239 123 142 110 100 103 68 99 43 M123 142 161 129 162 86 164 50 166 26 M161 129 197 139 208 96 214 66 218 43 M197 139 224 156 240 128 254 104 265 86 M224 156 164 239"/>
+        </g>
+        <path d="M164 239h.1M124 218h.1M96 186h.1M66 169h.1M44 147h.1M123 142h.1M110 100h.1M103 68h.1M99 43h.1M161 129h.1M162 86h.1M164 50h.1M166 26h.1M197 139h.1M208 96h.1M214 66h.1M218 43h.1M224 156h.1M240 128h.1M254 104h.1M265 86h.1" stroke-linecap="round" stroke-width="10" stroke="#ffb86e"/>
+        <g fill="#c8e2ff" font-family="Geist,sans-serif" font-size="24">
+          <text x="330" y="80">21 hand landmarks</text><text x="330" y="130">63 coordinates</text>
+          <text x="330" y="180">2 seconds of votes</text><text x="330" y="230" fill="#ffb86e">1 letter</text>
+        </g>
+      </svg>
+      <figcaption>How my webcam script turns one hand into a stream of features. Each point has an x, y and depth coordinate.</figcaption>
+    </figure>
+    <h3>From landmarks to letters</h3>
+    <p>I used MediaPipe to track 21 landmarks. Subtracting the minimum coordinate on each axis kept the same pose recognizable as the hand moved across the frame. I experimented with a random forest for static letters. In the live OpenCV loop I collected predictions for two seconds and appended the most frequent one to the text.</p>
+    <p>That vote smooths over unstable frames at the cost of a delay. Our team explored a separate LSTM for sequences of moving signs. Both approaches recognize a limited vocabulary. Continuous ASL translation would also need context and grammar.</p>
+    <div class="links"><a href="https://github.com/calderrussell/TranslateASL/blob/HEAD/calder/real3d.py" target="_blank" rel="noopener">My webcam script</a><a href="https://github.com/calderrussell/TranslateASL" target="_blank" rel="noopener">Team repository</a></div>
+  </template>
+
+  <template data-study="motor" data-org="Independent build · Electromechanics">
+    <h2>A hand-wound electric motor</h2>
+    <p class="lead">I wanted to build a motor for a future drone, from the shape of the rotor down to the copper windings.</p>
+    <figure>
+      <a href="assets/Motor.png" target="_blank" rel="noopener"><img src="assets/folio/motor.webp" alt="Four Fusion 360 views of the cylindrical motor, including the radial layout and outer shell."></a>
+      <figcaption>My Fusion 360 model. The views let me check how the internal parts would fit before printing.</figcaption>
+    </figure>
+    <h3>From CAD to the bench</h3>
+    <p>I modeled the parts in Fusion 360, printed the housing and wound the stator by hand in a wye configuration. Working around a physical stator made the space available for the windings as important as my targets for speed and torque.</p>
+    <p>I got the motor running on the bench. I haven’t tested it under propeller load, so I can’t yet say how much usable thrust it would deliver.</p>
+  </template>
+
+  <template data-study="math-enrollment" data-org="Independent research · Statistics">
+    <h2>Who gets into advanced math?</h2>
+    <p class="lead">At Cambridge Rindge and Latin School, I studied how the racial makeup of math classes changed across college preparatory, honors and AP courses.</p>
+    <figure>
+      <a href="assets/cropped.png" target="_blank" rel="noopener"><img src="assets/cropped.png" width="2430" height="979" alt="Grouped bars compare observed and expected enrollment across demographic groups in AP and college preparatory classes."></a>
+      <figcaption>Observed enrollment alongside the counts we would expect if each level reflected schoolwide demographics.</figcaption>
+    </figure>
+    <h3>Looking across course levels</h3>
+    <p>I used Python and statistical tests to compare enrollment with a schoolwide baseline. I also analyzed student survey responses about placement, prerequisites and access to support.</p>
+    <p>The differences were most pronounced at the two ends of the course sequence. Honors classes fell between them. Those patterns describe where disparities appeared. The data alone can’t identify why an individual student enrolled in a particular class.</p>
+    <div class="links"><a href="assets/CalderGradThesis.pdf?v=2026-01" target="_blank" rel="noopener">Read the 34-page paper (PDF)</a><a href="https://github.com/calderrussell/Stat-Analysis-Racial-Breakdown" target="_blank" rel="noopener">Project repository</a></div>
+  </template>
+
+  <template data-study="cave" data-org="MIT CAVE Lab · Backend engineering">
+    <h2>Shared state at MIT CAVE Lab</h2>
+    <p class="lead">What should a second user see after the first one changes an interactive map? During my internship I used a travel game to test how data could persist across sessions.</p>
+    <figure>
+      <a href="assets/CaveLab.png" target="_blank" rel="noopener"><img src="assets/folio/cave.webp" alt="The CAVE application’s interactive country map, with country selections highlighted."></a>
+      <figcaption>My test application used country selections to update a score and a shared leaderboard.</figcaption>
+    </figure>
+    <h3>One score, multiple sessions</h3>
+    <p>I used the lab’s Django backend and a React interface to store and exchange selections as JSON. Users could mark countries they had visited. A leaderboard gave me a simple way to check whether a result from one session appeared in another.</p>
+    <p>I got the leaderboard working. Loading another user’s full map was a separate problem that I didn’t finish during the internship. A shared score needed far less state than the map that produced it.</p>
+  </template>
+
+  <template data-study="markov" data-org="Independent project · Probability">
+    <h2>Markov text generation</h2>
+    <p class="lead">After studying Markov chains, I wanted to know how far I could get with a dictionary of counts and a random number generator.</p>
+    <h3>Predicting the next character</h3>
+    <p>I wrote a Python generator using dictionaries and NumPy. For each short sequence in the training text, I counted what followed it. Dividing each count by the total gave me a distribution to sample from. The new character became part of the context for the next draw.</p>
+    <figure>
+      <div class="plot markov">
+        <div class="axis">Example training text · banana</div>
+        <p>After “a”, draw “n” <b>2 / 3</b></p><i style="width:66.67%"></i>
+        <p>After “a”, stop <b>1 / 3</b></p><i style="width:33.33%"></i>
+      </div>
+      <figcaption>A one-character example. Two of the three a’s lead to n and one ends the word.</figcaption>
+    </figure>
+    <p>On fiction, the generator picked up recognizable names and fragments of syntax. It could imitate the sound of a sentence while losing track of what the sentence was about.</p>
+  </template>
 </body>
 </html>

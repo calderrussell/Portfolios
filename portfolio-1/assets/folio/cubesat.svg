@@ -1,0 +1,1113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800" stroke-linejoin="round" stroke-linecap="round">
+<title>Wildfire monitoring CubeSat</title>
+<desc>Isometric illustration based on the prototype CAD. A solar panel covers the front face. The transparent side reveals the internal electronics and mounting hardware.</desc>
+<defs>
+<radialGradient id="sky" cx=".49" cy=".44" r=".6"><stop stop-color="#17314a"/><stop offset=".7" stop-color="#0d1927"/><stop offset="1" stop-color="#0b111b"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="1" x2="1" y2="0">
+<stop offset="0" stop-color="#56748e"/>
+<stop offset="0.25" stop-color="#8babc4"/>
+<stop offset="0.5" stop-color="#365875"/>
+<stop offset="0.75" stop-color="#537996"/>
+<stop offset="1" stop-color="#94b1c6"/>
+</linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#1f3c57"/>
+<stop offset="0.167" stop-color="#e4f5ff"/>
+<stop offset="0.333" stop-color="#b9d6ed"/>
+<stop offset="0.5" stop-color="#7092ab"/>
+<stop offset="0.667" stop-color="#40617e"/>
+<stop offset="0.833" stop-color="#10273e"/>
+<stop offset="1" stop-color="#6889a6"/>
+</linearGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#7f5024"/>
+<stop offset="0.167" stop-color="#df9953"/>
+<stop offset="0.333" stop-color="#fff4c3"/>
+<stop offset="0.5" stop-color="#e8bc68"/>
+<stop offset="0.667" stop-color="#a2672a"/>
+<stop offset="0.833" stop-color="#624022"/>
+<stop offset="1" stop-color="#cc9544"/>
+</linearGradient>
+<linearGradient id="alloy" x1="0" y1="0" x2="1" y2="0.25">
+<stop offset="0" stop-color="#274861"/>
+<stop offset="0.25" stop-color="#5f819a"/>
+<stop offset="0.5" stop-color="#314860"/>
+<stop offset="0.75" stop-color="#24405b"/>
+<stop offset="1" stop-color="#6188a7"/>
+</linearGradient>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="0.9">
+<stop offset="0" stop-color="#49657f"/>
+<stop offset="0.333" stop-color="#1e374e"/>
+<stop offset="0.667" stop-color="#152b41"/>
+<stop offset="1" stop-color="#263f5a"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#8dafcd"/>
+<stop offset="0.25" stop-color="#d9ebf8"/>
+<stop offset="0.5" stop-color="#7093b2"/>
+<stop offset="0.75" stop-color="#365573"/>
+<stop offset="1" stop-color="#95b1c9"/>
+</linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#214750"/>
+<stop offset="0.333" stop-color="#143341"/>
+<stop offset="0.667" stop-color="#0f242f"/>
+<stop offset="1" stop-color="#1c464d"/>
+</linearGradient>
+<linearGradient id="carbon" x1="0" y1="0" x2="0.6" y2="1">
+<stop offset="0" stop-color="#0a111e"/>
+<stop offset="0.333" stop-color="#0e1a28"/>
+<stop offset="0.667" stop-color="#182c40"/>
+<stop offset="1" stop-color="#0e1c2c"/>
+</linearGradient>
+<linearGradient id="topbox" x1="0.5" y1="0" x2="0.7" y2="1">
+<stop offset="0" stop-color="#415975"/>
+<stop offset="0.333" stop-color="#273c55"/>
+<stop offset="0.667" stop-color="#21354b"/>
+<stop offset="1" stop-color="#142437"/>
+</linearGradient>
+<linearGradient id="solar" x1="0" y1="1" x2="0.92" y2="0.1">
+<stop offset="0" stop-color="#112538"/>
+<stop offset="0.333" stop-color="#122e45"/>
+<stop offset="0.667" stop-color="#0a1e35"/>
+<stop offset="1" stop-color="#163855"/>
+</linearGradient>
+<linearGradient id="cell" x1="0" y1="0.5" x2="1" y2="0.5">
+<stop offset="0" stop-color="#133460"/>
+<stop offset="0.25" stop-color="#21508d"/>
+<stop offset="0.5" stop-color="#2a5fa1"/>
+<stop offset="0.75" stop-color="#184374"/>
+<stop offset="1" stop-color="#0d2342"/>
+</linearGradient>
+<linearGradient id="glaze" x1="0.55" y1="0" x2="0.25" y2="1">
+<stop offset="0" stop-color="#4f80c2" stop-opacity="0.06"/>
+<stop offset="0.22" stop-color="#75d5ff" stop-opacity="0.33"/>
+<stop offset="0.31" stop-color="#649ef2" stop-opacity="0.15"/>
+<stop offset="0.315" stop-color="#3876fe" stop-opacity="0.06"/>
+<stop offset="0.67" stop-color="#003995" stop-opacity="0.03"/>
+<stop offset="0.75" stop-color="#64bcff" stop-opacity="0.31"/>
+<stop offset="0.96" stop-color="#265588" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="window" x1="0.92" y1="0.45" x2="0.05" y2="0.68">
+<stop offset="0" stop-color="#87b0d1" stop-opacity="0.05"/>
+<stop offset="0.25" stop-color="#406081" stop-opacity="0.12"/>
+<stop offset="0.32" stop-color="#a5d4fa" stop-opacity="0.18"/>
+<stop offset="0.321" stop-color="#6699ca" stop-opacity="0.04"/>
+<stop offset="0.54" stop-color="#6798bc" stop-opacity="0.1"/>
+<stop offset="0.69" stop-color="#4c6e9c" stop-opacity="0.22"/>
+<stop offset="1" stop-color="#5189b1" stop-opacity="0.03"/>
+</linearGradient>
+<g id="bolt">
+<circle cx="0" cy="0" r="1.18" fill="#152538" stroke="#b5d7ef" stroke-width="0.2"/>
+<circle cx="-0.05" cy="-0.08" r="0.92" fill="url(#shine)" stroke="#081523" stroke-width="0.15"/>
+<path d="M0.52 0 0.26 0.45 -0.26 0.45 -0.52 0 -0.26 -0.45 0.26 -0.45Z"  fill="#182b3e" stroke="#effaff" stroke-width="0.075"/>
+</g>
+<g id="contact">
+<circle cx="0" cy="0" r="1.1" fill="#6c5626" stroke="#efc47e" stroke-width="0.22"/>
+<circle cx="0" cy="0" r="0.76" fill="#ffc674"/>
+<circle cx="0" cy="0" r="0.43" fill="#623412"/>
+</g>
+<g id="hole">
+<circle cx="0" cy="0" r="1.4" fill="#0c1729" stroke="#effaff" stroke-width="0.2"/>
+<path d="M-1.1 .5 A1.25 1.25 0 0 1 1.1 -.5"  fill="none" stroke="#5f7e95" stroke-width="0.36"/>
+</g>
+<g id="tick">
+<path d="M-5 0L5 0"  fill="none" stroke="#b5d7ef" stroke-width="1.4" opacity="0.6"/>
+<path d="M0 -5L0 5"  fill="none" stroke="#b5d7ef" stroke-width="1.4" opacity="0.6"/>
+</g>
+<g id="micro">
+<rect x="0" y="0" width="2.05" height="1.04" rx="0.12" fill="#bd8f55" stroke="#efdbb2" stroke-width="0.12"/>
+<rect x="0.29" y="-0.02" width="1.46" height="1.08" rx="0.14" fill="#5a4231"/>
+</g>
+<g id="chip">
+<rect x="1.5" y="-1" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="1.5" y="8.6" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="-1" y="1.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="8.6" y="1.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="2.5" y="-1" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="2.5" y="8.6" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="-1" y="2.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="8.6" y="2.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="3.5" y="-1" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="3.5" y="8.6" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="-1" y="3.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="8.6" y="3.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="4.5" y="-1" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="4.5" y="8.6" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="-1" y="4.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="8.6" y="4.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="5.5" y="-1" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="5.5" y="8.6" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="-1" y="5.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="8.6" y="5.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="6.5" y="-1" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="6.5" y="8.6" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="-1" y="6.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="8.6" y="6.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="7.5" y="-1" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="7.5" y="8.6" width="0.4" height="1.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="-1" y="7.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="8.6" y="7.5" width="1.4" height="0.4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.12"/>
+<rect x="0" y="0" width="9" height="9" rx="0.7" fill="#0b111b" stroke="#8eb5cc" stroke-width="0.25"/>
+<rect x="1.2" y="1.2" width="6.6" height="6.6" rx="0.3" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.1"/>
+<circle cx="0.9" cy="0.9" r="0.28" fill="#efc47e"/>
+</g>
+<g id="solarcell">
+<path d="M0 0.9 0.9 0 38.4 0 39.3 0.9 39.3 6.1 38.4 7 0.9 7 0 6.1Z"  fill="url(#cell)" stroke="#8bb5dd" stroke-width="0.22"/>
+<path d="M0.52 1.18L38.8 1.18"  fill="none" stroke="#5da5ec" stroke-width="0.14" opacity="0.8"/>
+<path d="M0.52 2.36L38.8 2.36"  fill="none" stroke="#5da5ec" stroke-width="0.14" opacity="0.8"/>
+<path d="M0.52 3.54L38.8 3.54"  fill="none" stroke="#5da5ec" stroke-width="0.14" opacity="0.8"/>
+<path d="M0.52 4.72L38.8 4.72"  fill="none" stroke="#5da5ec" stroke-width="0.14" opacity="0.8"/>
+<path d="M0.52 5.9L38.8 5.9"  fill="none" stroke="#5da5ec" stroke-width="0.14" opacity="0.8"/>
+<path d="M1.31 0.2L1.31 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M2.62 0.2L2.62 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M3.93 0.2L3.93 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M5.24 0.2L5.24 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M6.55 0.2L6.55 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M7.86 0.2L7.86 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M9.17 0.2L9.17 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M10.48 0.2L10.48 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M11.79 0.2L11.79 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M13.1 0.2L13.1 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M14.41 0.2L14.41 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M15.72 0.2L15.72 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M17.03 0.2L17.03 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M18.34 0.2L18.34 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M19.65 0.2L19.65 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M20.96 0.2L20.96 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M22.27 0.2L22.27 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M23.58 0.2L23.58 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M24.89 0.2L24.89 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M26.2 0.2L26.2 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M27.51 0.2L27.51 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M28.82 0.2L28.82 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M30.13 0.2L30.13 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M31.44 0.2L31.44 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M32.75 0.2L32.75 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M34.06 0.2L34.06 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M35.37 0.2L35.37 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M36.68 0.2L36.68 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M37.99 0.2L37.99 6.8"  fill="none" stroke="#7ebcf0" stroke-width="0.08" opacity="0.57"/>
+<path d="M7 0.1L7 6.9"  fill="none" stroke="#d2b273" stroke-width="0.32" opacity="0.89"/>
+<rect x="6.4" y="-0.18" width="1.2" height="0.46" fill="#efc47e"/>
+<rect x="6.4" y="6.7" width="1.2" height="0.46" fill="#efc47e"/>
+<path d="M19.65 0.1L19.65 6.9"  fill="none" stroke="#d2b273" stroke-width="0.32" opacity="0.89"/>
+<rect x="19.05" y="-0.18" width="1.2" height="0.46" fill="#efc47e"/>
+<rect x="19.05" y="6.7" width="1.2" height="0.46" fill="#efc47e"/>
+<path d="M32.3 0.1L32.3 6.9"  fill="none" stroke="#d2b273" stroke-width="0.32" opacity="0.89"/>
+<rect x="31.7" y="-0.18" width="1.2" height="0.46" fill="#efc47e"/>
+<rect x="31.7" y="6.7" width="1.2" height="0.46" fill="#efc47e"/>
+</g>
+<pattern id="grid" patternUnits="userSpaceOnUse" width="72" height="38">
+<path fill="none" stroke="#5b92be" stroke-width=".8" opacity=".19" d="M0 0 72 38M72 0 0 38"/></pattern>
+<pattern id="major" patternUnits="userSpaceOnUse" width="360" height="190"><path fill="none" stroke="#5b92be" stroke-width="1" opacity=".19" d="M0 0 360 190M360 0 0 190"/></pattern>
+</defs>
+<rect x="0" y="0" width="1200" height="800" fill="url(#sky)"/>
+<rect x="0" y="0" width="1200" height="800" fill="url(#grid)" opacity="0.68"/>
+<rect x="0" y="0" width="1200" height="800" fill="url(#major)" opacity="0.64"/>
+<path d="M189.28 482.15L719.92 762.05" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M189.28 606.55L719.92 326.65" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M307.2 616.038L307.2 173.962" stroke-dasharray="20 6 3 6" fill="none" stroke="#8eb9df" stroke-width="0.85" opacity="0.44"/>
+<path d="M189.28 183.45L719.92 463.35" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M189.28 307.85L719.92 27.95" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M602 460.538L602 18.462" stroke-dasharray="20 6 3 6" fill="none" stroke="#8eb9df" stroke-width="0.85" opacity="0.44"/>
+<path d="M484.08 326.65L1014.72 606.55" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M484.08 762.05L1014.72 482.15" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M602 771.538L602 329.462" stroke-dasharray="20 6 3 6" fill="none" stroke="#8eb9df" stroke-width="0.85" opacity="0.44"/>
+<path d="M484.08 27.95L1014.72 307.85" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M484.08 463.35L1014.72 183.45" stroke-dasharray="22 6 3 6" fill="none" stroke="#7aabd8" stroke-width="0.76" opacity="0.6"/>
+<path d="M896.8 616.038L896.8 173.962" stroke-dasharray="20 6 3 6" fill="none" stroke="#8eb9df" stroke-width="0.85" opacity="0.44"/>
+<use xlink:href="#tick" transform="translate(122 120) scale(1.4)"/>
+<use xlink:href="#tick" transform="translate(1078 680) scale(1.4)"/>
+<use xlink:href="#tick" transform="translate(122 680) scale(1.4)"/>
+<use xlink:href="#tick" transform="translate(1078 120) scale(1.4)"/>
+<use xlink:href="#tick" transform="translate(602 53) scale(1.4)"/>
+<use xlink:href="#tick" transform="translate(602 737) scale(1.4)"/>
+<use xlink:href="#tick" x="202" y="395"/>
+<use xlink:href="#tick" x="1002" y="395"/>
+<path d="M908.86 544.35L977.2 544.35"  fill="none" stroke="#b5d7ef" stroke-width="0.76" opacity="0.55"/>
+<path d="M908.86 245.65L977.2 245.65"  fill="none" stroke="#b5d7ef" stroke-width="0.76" opacity="0.55"/>
+<path d="M963.8 544.35L963.8 245.65"  fill="none" stroke="#8fc2ea" stroke-width="0.83" opacity="0.78"/>
+<path d="M959.8 548.35L967.8 540.35"  fill="none" stroke="#effaff" stroke-width="1.2" opacity="0.94"/>
+<circle cx="963.8" cy="544.35" r="2.3" fill="#b5d7ef"/>
+<path d="M959.8 249.65L967.8 241.65"  fill="none" stroke="#effaff" stroke-width="1.2" opacity="0.94"/>
+<circle cx="963.8" cy="245.65" r="2.3" fill="#b5d7ef"/>
+<path d="M300.72 553.71L264 606.75"  fill="none" stroke="#b5d7ef" stroke-width="0.76" opacity="0.55"/>
+<path d="M595.52 709.21L558.8 762.25"  fill="none" stroke="#b5d7ef" stroke-width="0.76" opacity="0.55"/>
+<path d="M271.2 596.35L566 751.85"  fill="none" stroke="#8fc2ea" stroke-width="0.83" opacity="0.78"/>
+<path d="M267.2 600.35L275.2 592.35"  fill="none" stroke="#effaff" stroke-width="1.2" opacity="0.94"/>
+<circle cx="271.2" cy="596.35" r="2.3" fill="#b5d7ef"/>
+<path d="M562 755.85L570 747.85"  fill="none" stroke="#effaff" stroke-width="1.2" opacity="0.94"/>
+<circle cx="566" cy="751.85" r="2.3" fill="#b5d7ef"/>
+<path d="M608.84 81.51L647.6 32.55"  fill="none" stroke="#b5d7ef" stroke-width="0.76" opacity="0.55"/>
+<path d="M903.64 237.01L942.4 188.05"  fill="none" stroke="#b5d7ef" stroke-width="0.76" opacity="0.55"/>
+<path d="M640 42.15L934.8 197.65"  fill="none" stroke="#8fc2ea" stroke-width="0.83" opacity="0.78"/>
+<path d="M636 46.15L644 38.15"  fill="none" stroke="#effaff" stroke-width="1.2" opacity="0.94"/>
+<circle cx="640" cy="42.15" r="2.3" fill="#b5d7ef"/>
+<path d="M930.8 201.65L938.8 193.65"  fill="none" stroke="#effaff" stroke-width="1.2" opacity="0.94"/>
+<circle cx="934.8" cy="197.65" r="2.3" fill="#b5d7ef"/>
+<g transform="matrix(2.948 1.555 0 2.987 602 90.15)">
+<rect x="0" y="0" width="100" height="100" fill="#182a40" stroke="#b5d7ef" stroke-width="0.45" opacity="0.8"/>
+<rect x="2" y="2" width="96" height="96" fill="url(#window)" stroke="#8eb5cc" stroke-width="0.24" opacity="0.8"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 307.2 245.65)">
+<rect x="0" y="0" width="100" height="100" fill="#163048" stroke="#b5d7ef" stroke-width="0.43" opacity="0.76"/>
+<rect x="1.75" y="1.75" width="96.5" height="96.5" fill="url(#window)" stroke="#b5d7ef" stroke-width="0.22"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 538.376)">
+<rect x="0" y="0" width="100" height="2" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.38"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 693.876)">
+<rect x="0" y="0" width="100" height="2" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.38"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 382.876)">
+<rect x="0" y="0" width="100" height="100" fill="url(#plate)" stroke="#b5d7ef" stroke-width="0.38"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 382.876)">
+<rect x="3" y="3" width="94" height="94" rx="1.3" fill="url(#carbon)" stroke="#8eb5cc" stroke-width="0.33"/>
+<path d="M4 17L96 17"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M4 33L96 33"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M4 49L96 49"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M4 65L96 65"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M4 81L96 81"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M17 4L17 96"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M33 4L33 96"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M49 4L49 96"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M65 4L65 96"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<path d="M81 4L81 96"  fill="none" stroke="#8eb5cc" stroke-width="0.19" opacity="0.46"/>
+<use xlink:href="#bolt" transform="translate(6 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(21 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 21) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(38 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 38) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(54 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 54) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(70 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 70) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(86 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 86) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(6 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 6) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(21 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 21) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(38 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 38) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(54 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 54) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(70 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 70) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(86 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 86) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 94) scale(0.86)"/>
+<use xlink:href="#bolt" transform="translate(94 94) scale(0.86)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 590.208 359.226)">
+<rect x="0" y="0" width="100" height="10" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 885.008 514.726)">
+<rect x="0" y="0" width="4" height="10" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 353.006)">
+<rect x="0" y="0" width="100" height="4" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 508.506)">
+<rect x="0" y="0" width="4" height="10" fill="url(#plate)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 318.992 514.726)">
+<rect x="0" y="0" width="96" height="10" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 590.208 359.226)">
+<rect x="0" y="0" width="4" height="96" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 590.208 359.226)">
+<use xlink:href="#bolt" x="8" y="4"/>
+<use xlink:href="#bolt" x="21" y="4"/>
+<use xlink:href="#bolt" x="29" y="4"/>
+<use xlink:href="#bolt" x="50" y="4"/>
+<use xlink:href="#bolt" x="71" y="4"/>
+<use xlink:href="#bolt" x="79" y="4"/>
+<use xlink:href="#bolt" x="92" y="4"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 318.992 514.726)">
+<use xlink:href="#bolt" x="8" y="4"/>
+<use xlink:href="#bolt" x="21" y="4"/>
+<use xlink:href="#bolt" x="29" y="4"/>
+<use xlink:href="#bolt" x="50" y="4"/>
+<use xlink:href="#bolt" x="71" y="4"/>
+<use xlink:href="#bolt" x="79" y="4"/>
+<use xlink:href="#bolt" x="92" y="4"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 590.208 102.344)">
+<rect x="0" y="0" width="100" height="10" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 885.008 257.844)">
+<rect x="0" y="0" width="4" height="10" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 96.124)">
+<rect x="0" y="0" width="100" height="4" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 251.624)">
+<rect x="0" y="0" width="4" height="10" fill="url(#plate)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 318.992 257.844)">
+<rect x="0" y="0" width="96" height="10" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 590.208 102.344)">
+<rect x="0" y="0" width="4" height="96" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 590.208 102.344)">
+<use xlink:href="#bolt" x="8" y="4"/>
+<use xlink:href="#bolt" x="21" y="4"/>
+<use xlink:href="#bolt" x="29" y="4"/>
+<use xlink:href="#bolt" x="50" y="4"/>
+<use xlink:href="#bolt" x="71" y="4"/>
+<use xlink:href="#bolt" x="79" y="4"/>
+<use xlink:href="#bolt" x="92" y="4"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 318.992 257.844)">
+<use xlink:href="#bolt" x="8" y="4"/>
+<use xlink:href="#bolt" x="21" y="4"/>
+<use xlink:href="#bolt" x="29" y="4"/>
+<use xlink:href="#bolt" x="50" y="4"/>
+<use xlink:href="#bolt" x="71" y="4"/>
+<use xlink:href="#bolt" x="79" y="4"/>
+<use xlink:href="#bolt" x="92" y="4"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 873.216 281.793)">
+<rect x="0" y="0" width="4" height="75.9" fill="url(#plate)" stroke="#b5d7ef" stroke-width="0.4"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 885.008 288.013)">
+<rect x="0" y="0" width="4" height="75.9" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.4"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 885.008 275.573)">
+<rect x="0" y="0" width="4" height="4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.4"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 281.793)">
+<rect x="0" y="0" width="4" height="75.9" fill="url(#plate)" stroke="#b5d7ef" stroke-width="0.4"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 318.992 288.013)">
+<rect x="0" y="0" width="4" height="75.9" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.4"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 318.992 275.573)">
+<rect x="0" y="0" width="4" height="4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.4"/>
+</g>
+<path d="M420.174 529.292v5.974a10.842 5.72 0 0 0 21.684 0v-5.974Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 431.016 529.292)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2.261)"/>
+</g>
+<path d="M424.219 463.578v65.714a6.797 3.586 0 0 0 13.594 0v-65.714Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 431.016 463.578)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.417)"/>
+</g>
+<path d="M422.009 459.396v4.182a9.007 4.752 0 0 0 18.014 0v-4.182Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 431.016 459.396)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.878)"/>
+</g>
+<path d="M600.002 434.437v5.974a10.842 5.72 0 0 0 21.684 0v-5.974Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 610.844 434.437)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2.261)"/>
+</g>
+<path d="M604.047 368.723v65.714a6.797 3.586 0 0 0 13.594 0v-65.714Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 610.844 368.723)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.417)"/>
+</g>
+<path d="M601.837 364.541v4.182a9.007 4.752 0 0 0 18.014 0v-4.182Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 610.844 364.541)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.878)"/>
+</g>
+<path d="M564.626 605.487v5.974a10.842 5.72 0 0 0 21.684 0v-5.974Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 575.468 605.487)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2.261)"/>
+</g>
+<path d="M568.671 539.773v65.714a6.797 3.586 0 0 0 13.594 0v-65.714Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 575.468 539.773)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.417)"/>
+</g>
+<path d="M566.461 535.591v4.182a9.007 4.752 0 0 0 18.014 0v-4.182Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 575.468 535.591)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.878)"/>
+</g>
+<path d="M744.454 510.632v5.974a10.842 5.72 0 0 0 21.684 0v-5.974Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 755.296 510.632)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2.261)"/>
+</g>
+<path d="M748.499 444.918v65.714a6.797 3.586 0 0 0 13.594 0v-65.714Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 755.296 444.918)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.417)"/>
+</g>
+<path d="M746.289 440.736v4.182a9.007 4.752 0 0 0 18.014 0v-4.182Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 755.296 440.736)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.878)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 401.536 453.422)">
+<rect x="0" y="0" width="66" height="2" fill="#274751" stroke="#b5d7ef" stroke-width="0.28"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 596.104 556.052)">
+<rect x="0" y="0" width="71" height="2" fill="#346076" stroke="#b5d7ef" stroke-width="0.28"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 610.844 343.017)">
+<rect x="0" y="0" width="66" height="71" fill="url(#board)" stroke="#b5d7ef" stroke-width="0.28"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 610.844 343.017)">
+<rect x="1" y="1" width="64" height="69" rx="1.2" fill="none" stroke="#b58c49" stroke-width="0.18"/>
+<use xlink:href="#bolt" transform="translate(5 5) scale(1.27)"/>
+<use xlink:href="#bolt" transform="translate(5 66) scale(1.27)"/>
+<use xlink:href="#bolt" transform="translate(54 5) scale(1.27)"/>
+<use xlink:href="#bolt" transform="translate(54 66) scale(1.27)"/>
+<path d="M8.0 8v10.0l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M9.7 8v10.3l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M11.4 8v10.6l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M13.1 8v10.9l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M14.8 8v11.2l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M16.5 8v11.5l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M18.2 8v11.8l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M19.9 8v12.1l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M21.6 8v12.4l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M23.299999999999997 8v12.7l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M25.0 8v13.0l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M26.7 8v13.3l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M28.4 8v13.6l8 8h6"  fill="none" stroke="#88ac95" stroke-width="0.17" opacity="0.77"/>
+<path d="M55.0 50v-5.0l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M53.8 50v-5.3l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M52.6 50v-5.6l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M51.4 50v-5.9l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M50.2 50v-6.2l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M49.0 50v-6.5l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M47.8 50v-6.8l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M46.6 50v-7.1l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<path d="M45.4 50v-7.4l-6 -6h-8"  fill="none" stroke="#cda863" stroke-width="0.15" opacity="0.7"/>
+<use xlink:href="#micro" x="5" y="57"/>
+<use xlink:href="#micro" x="5" y="53"/>
+<use xlink:href="#micro" x="55" y="9"/>
+<use xlink:href="#micro" x="8.22" y="57"/>
+<use xlink:href="#micro" x="8.22" y="53"/>
+<use xlink:href="#micro" x="55" y="11"/>
+<use xlink:href="#micro" x="11.44" y="57"/>
+<use xlink:href="#micro" x="11.44" y="53"/>
+<use xlink:href="#micro" x="55" y="13"/>
+<use xlink:href="#micro" x="14.66" y="57"/>
+<use xlink:href="#micro" x="14.66" y="53"/>
+<use xlink:href="#micro" x="55" y="15"/>
+<use xlink:href="#micro" x="17.88" y="57"/>
+<use xlink:href="#micro" x="17.88" y="53"/>
+<use xlink:href="#micro" x="55" y="17"/>
+<use xlink:href="#micro" x="21.1" y="57"/>
+<use xlink:href="#micro" x="21.1" y="53"/>
+<use xlink:href="#micro" x="55" y="19"/>
+<use xlink:href="#micro" x="24.32" y="57"/>
+<use xlink:href="#micro" x="24.32" y="53"/>
+<use xlink:href="#micro" x="55" y="21"/>
+<use xlink:href="#micro" x="27.54" y="57"/>
+<use xlink:href="#micro" x="27.54" y="53"/>
+<use xlink:href="#micro" x="55" y="23"/>
+<use xlink:href="#micro" x="30.76" y="57"/>
+<use xlink:href="#micro" x="30.76" y="53"/>
+<use xlink:href="#micro" x="55" y="25"/>
+<use xlink:href="#micro" x="33.98" y="57"/>
+<use xlink:href="#micro" x="33.98" y="53"/>
+<use xlink:href="#micro" x="55" y="27"/>
+<use xlink:href="#micro" x="37.2" y="57"/>
+<use xlink:href="#micro" x="37.2" y="53"/>
+<use xlink:href="#micro" x="55" y="29"/>
+<use xlink:href="#micro" x="40.42" y="57"/>
+<use xlink:href="#micro" x="40.42" y="53"/>
+<use xlink:href="#micro" x="55" y="31"/>
+<use xlink:href="#chip" transform="translate(30 27) scale(2.2)"/>
+<use xlink:href="#chip" transform="translate(10 29) scale(1.35)"/>
+<use xlink:href="#chip" transform="translate(42 5) scale(0.98)"/>
+</g>
+<path d="M424.552 344.397v109.026a6.463 3.41 0 0 0 12.927 0v-109.026Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 431.016 344.397)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.348)"/>
+</g>
+<path d="M421.425 344.397v4.481a9.591 5.06 0 0 0 19.182 0v-4.481Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 431.016 344.397)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2)"/>
+</g>
+<path d="M604.381 249.542v109.026a6.463 3.41 0 0 0 12.927 0v-109.026Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 610.844 249.542)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.348)"/>
+</g>
+<path d="M601.253 249.542v4.481a9.591 5.06 0 0 0 19.182 0v-4.481Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 610.844 249.542)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2)"/>
+</g>
+<path d="M569.005 420.592v109.026a6.463 3.41 0 0 0 12.927 0v-109.026Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 575.468 420.592)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.348)"/>
+</g>
+<path d="M565.877 420.592v4.481a9.591 5.06 0 0 0 19.182 0v-4.481Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 575.468 420.592)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2)"/>
+</g>
+<path d="M748.833 325.737v109.026a6.463 3.41 0 0 0 12.927 0v-109.026Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 755.296 325.737)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(1.348)"/>
+</g>
+<path d="M745.705 325.737v4.481a9.591 5.06 0 0 0 19.182 0v-4.481Z"  fill="url(#silver)" stroke="#b5d7ef" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 755.296 325.737)">
+<use xlink:href="#bolt" transform="translate(0 0) scale(2)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 457.548 448.529)">
+<rect x="0" y="0" width="41" height="3.2" fill="url(#carbon)" stroke="#8eb5cc" stroke-width="0.22"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 578.416 512.284)">
+<rect x="0" y="0" width="4" height="3.2" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.22"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 469.34 442.309)">
+<rect x="0" y="0" width="41" height="4" fill="url(#carbon)" stroke="#8eb5cc" stroke-width="0.22"/>
+</g>
+<path d="M463.584 438.852v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 464.918 438.852)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M469.48 435.742v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 470.814 435.742)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M469.48 441.962v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 470.814 441.962)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M475.376 438.852v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 476.71 438.852)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M475.376 445.072v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 476.71 445.072)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M481.272 441.962v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 482.606 441.962)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M481.272 448.182v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 482.606 448.182)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M487.168 445.072v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 488.502 445.072)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M487.168 451.292v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 488.502 451.292)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M493.064 448.182v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 494.398 448.182)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M493.064 454.402v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 494.398 454.402)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M498.96 451.292v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 500.294 451.292)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M498.96 457.512v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 500.294 457.512)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M504.856 454.402v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 506.19 454.402)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M504.856 460.622v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 506.19 460.622)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M510.752 457.512v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 512.086 457.512)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M510.752 463.732v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 512.086 463.732)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M516.648 460.622v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 517.982 460.622)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M516.648 466.842v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 517.982 466.842)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M522.544 463.732v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 523.878 463.732)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M522.544 469.952v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 523.878 469.952)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M528.44 466.842v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 529.774 466.842)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M528.44 473.062v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 529.774 473.062)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M534.336 469.952v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 535.67 469.952)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M534.336 476.172v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 535.67 476.172)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M540.232 473.062v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 541.566 473.062)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M540.232 479.282v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 541.566 479.282)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M546.128 476.172v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 547.462 476.172)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M546.128 482.392v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 547.462 482.392)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M552.024 479.282v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 553.358 479.282)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M552.024 485.502v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 553.358 485.502)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M557.92 482.392v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 559.254 482.392)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M557.92 488.612v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 559.254 488.612)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M563.816 485.502v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 565.15 485.502)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M563.816 491.722v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 565.15 491.722)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M569.712 488.612v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 571.046 488.612)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M569.712 494.832v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 571.046 494.832)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M575.608 491.722v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 576.942 491.722)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M575.608 497.942v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 576.942 497.942)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<path d="M581.504 494.832v10.454a1.334 0.704 0 0 0 2.669 0v-10.454Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 582.838 494.832)">
+<use xlink:href="#contact" transform="translate(0 0) scale(0.278)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 731.712 423.552)">
+<rect x="0" y="0" width="19" height="10" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 787.724 453.097)">
+<rect x="0" y="0" width="12" height="10" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 767.088 404.892)">
+<rect x="0" y="0" width="19" height="12" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 787.724 453.097)">
+<rect x="0.72" y="0.86" width="10.56" height="8.29" rx="0.6" fill="#06111d" stroke="#b5d7ef" stroke-width="0.26"/>
+<rect x="1.3" y="4.8" width="9.4" height="2.5" fill="#284980" stroke="#53759a" stroke-width="0.2"/>
+<rect x="1.63" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="3.14" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="4.65" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="6.16" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="7.67" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="9.18" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 684.544 448.432)">
+<rect x="0" y="0" width="19" height="10" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 740.556 477.977)">
+<rect x="0" y="0" width="12" height="10" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 719.92 429.772)">
+<rect x="0" y="0" width="19" height="12" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 740.556 477.977)">
+<rect x="0.72" y="0.86" width="10.56" height="8.29" rx="0.6" fill="#06111d" stroke="#b5d7ef" stroke-width="0.26"/>
+<rect x="1.3" y="4.8" width="9.4" height="2.5" fill="#284980" stroke="#53759a" stroke-width="0.2"/>
+<rect x="1.63" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="3.14" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="4.65" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="6.16" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="7.67" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+<rect x="9.18" y="4.83" width="0.86" height="0.94" fill="#efc47e"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 649.168 482.748)">
+<rect x="0" y="0" width="15" height="5.8" fill="url(#plate)" stroke="#b5d7ef" stroke-width="0.23"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 693.388 506.073)">
+<rect x="0" y="0" width="10" height="5.8" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.23"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 678.648 467.198)">
+<rect x="0" y="0" width="15" height="10" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.23"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 693.388 506.073)">
+<rect x="0.8" y="0.9" width="8.4" height="4" rx="1.1" fill="#0f1929" stroke="#b5d7ef" stroke-width="0.23"/>
+<rect x="1.8" y="2" width="6.4" height="1.5" fill="url(#metal)"/>
+</g>
+<path d="M586.386 587.894v50.779a5.296 2.794 0 0 0 10.592 0v-50.779Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 591.682 587.894)">
+<use xlink:href="#contact" transform="translate(0 0) scale(1.104)"/>
+</g>
+<path d="M654.19 552.13v50.779a5.296 2.794 0 0 0 10.592 0v-50.779Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 659.486 552.13)">
+<use xlink:href="#contact" transform="translate(0 0) scale(1.104)"/>
+</g>
+<path d="M624.415 607.954v50.779a5.296 2.794 0 0 0 10.592 0v-50.779Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 629.711 607.954)">
+<use xlink:href="#contact" transform="translate(0 0) scale(1.104)"/>
+</g>
+<path d="M692.219 572.189v50.779a5.296 2.794 0 0 0 10.592 0v-50.779Z"  fill="url(#brass)" stroke="#efc47e" stroke-width="0.5"/>
+<g transform="matrix(2.948 1.555 -2.948 1.555 697.515 572.189)">
+<use xlink:href="#contact" transform="translate(0 0) scale(1.104)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 575.468 584.192)">
+<rect x="0" y="0" width="18" height="1.5" fill="#214446" stroke="#b5d7ef" stroke-width="0.23"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 628.532 612.182)">
+<rect x="0" y="0" width="29" height="1.5" fill="#31665f" stroke="#b5d7ef" stroke-width="0.23"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 660.96 539.096)">
+<rect x="0" y="0" width="18" height="29" fill="url(#board)" stroke="#b5d7ef" stroke-width="0.23"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 660.96 539.096)">
+<rect x="0.7" y="0.7" width="16.6" height="27.6" rx="0.6" fill="none" stroke="#efc47e" stroke-width="0.17"/>
+<path d="M2.0 5v5l2 2v6l3 3v5"  fill="none" stroke="#8dae8e" stroke-width="0.2"/>
+<use xlink:href="#micro" x="13.5" y="6"/>
+<path d="M3.0300000000000002 5v5l2 2v6l3 3v5"  fill="none" stroke="#8dae8e" stroke-width="0.2"/>
+<use xlink:href="#micro" x="13.5" y="9.7"/>
+<path d="M4.0600000000000005 5v5l2 2v6l3 3v5"  fill="none" stroke="#8dae8e" stroke-width="0.2"/>
+<use xlink:href="#micro" x="13.5" y="13.4"/>
+<path d="M5.09 5v5l2 2v6l3 3v5"  fill="none" stroke="#8dae8e" stroke-width="0.2"/>
+<use xlink:href="#micro" x="13.5" y="17.1"/>
+<path d="M6.12 5v5l2 2v6l3 3v5"  fill="none" stroke="#8dae8e" stroke-width="0.2"/>
+<use xlink:href="#micro" x="13.5" y="20.8"/>
+<use xlink:href="#chip" x="3.6" y="9"/>
+<use xlink:href="#contact" transform="translate(2.5 3) scale(0.96)"/>
+<use xlink:href="#contact" transform="translate(2.5 26) scale(0.96)"/>
+<use xlink:href="#contact" transform="translate(15.4 3) scale(0.96)"/>
+<use xlink:href="#contact" transform="translate(15.4 26) scale(0.96)"/>
+<use xlink:href="#contact" transform="translate(4.2 22) scale(0.56)"/>
+<use xlink:href="#contact" transform="translate(6.1 22) scale(0.56)"/>
+<use xlink:href="#contact" transform="translate(8 22) scale(0.56)"/>
+<use xlink:href="#contact" transform="translate(9.9 22) scale(0.56)"/>
+<use xlink:href="#contact" transform="translate(11.8 22) scale(0.56)"/>
+<use xlink:href="#contact" transform="translate(13.7 22) scale(0.56)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 336.68 338.124)">
+<rect x="0" y="0" width="92" height="2" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.2"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 607.896 481.184)">
+<rect x="0" y="0" width="88" height="2" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.2"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 596.104 201.284)">
+<rect x="0" y="0" width="92" height="88" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.2"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 185.734)">
+<rect x="4.2" y="4.2" width="91.6" height="91.6" rx="6" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.18"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 182.747)">
+<rect x="4.2" y="4.2" width="91.6" height="91.6" rx="6" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.18"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 179.76)">
+<rect x="4.2" y="4.2" width="91.6" height="91.6" rx="6" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.18"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 176.773)">
+<rect x="4.2" y="4.2" width="91.6" height="91.6" rx="6" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.18"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 173.786)">
+<rect x="4.2" y="4.2" width="91.6" height="91.6" rx="6" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.18"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 331.963 287.468)">
+<rect x="0" y="0" width="91.6" height="15" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.27"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 429.906)">
+<rect x="0" y="0" width="91.6" height="15" fill="url(#carbon)" stroke="#8eb5cc" stroke-width="0.27"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 145.03)">
+<rect x="0" y="0" width="91.6" height="91.6" fill="url(#topbox)" stroke="#8eb5cc" stroke-width="0.27"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 429.906)">
+<rect x="0.9" y="1.1" width="89.8" height="12.7" rx="1.6" fill="url(#carbon)" stroke="#415a71" stroke-width="0.23"/>
+<path d="M2 12.5L89.6 12.5"  fill="none" stroke="#172d3c" stroke-width="0.6"/>
+<use xlink:href="#bolt" transform="translate(4 7) scale(0.84)"/>
+<use xlink:href="#bolt" transform="translate(31 7) scale(0.84)"/>
+<use xlink:href="#bolt" transform="translate(60 7) scale(0.84)"/>
+<use xlink:href="#bolt" transform="translate(87 7) scale(0.84)"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 131.371)">
+<rect x="4.2" y="4.2" width="91.6" height="91.6" rx="3" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.28"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 129.429)">
+<rect x="4.75" y="4.75" width="90.5" height="90.5" rx="3" fill="url(#topbox)" stroke="#7998ae" stroke-width="0.28"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 127.786)">
+<rect x="5.3" y="5.3" width="89.4" height="89.4" rx="2.75" fill="url(#topbox)" stroke="#94b1ca" stroke-width="0.28"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 127.786)">
+<rect x="6.3" y="6.3" width="87.4" height="87.4" rx="2.6" fill="none" stroke="#1d384e" stroke-width="0.32"/>
+<use xlink:href="#bolt" transform="translate(14 14) scale(1.02)"/>
+<use xlink:href="#bolt" transform="translate(14 86) scale(1.02)"/>
+<use xlink:href="#bolt" transform="translate(86 14) scale(1.02)"/>
+<use xlink:href="#bolt" transform="translate(86 86) scale(1.02)"/>
+<use xlink:href="#bolt" transform="translate(27 26) scale(0.91)"/>
+<use xlink:href="#bolt" transform="translate(27 74) scale(0.91)"/>
+<use xlink:href="#bolt" transform="translate(73 26) scale(0.91)"/>
+<use xlink:href="#bolt" transform="translate(73 74) scale(0.91)"/>
+<rect x="15" y="7.4" width="31" height="21" rx="1.5" fill="url(#plate)" stroke="#627e98" stroke-width="0.37"/>
+<rect x="16" y="8.4" width="29" height="19" rx="1.4" fill="#07111e" stroke="#b5d7ef" stroke-width="0.19"/>
+<rect x="17" y="10" width="27" height="16" rx="0.95" fill="url(#carbon)" stroke="#8eb5cc" stroke-width="0.15"/>
+<path d="M18 11L42 11"  fill="none" stroke="#2f4558" stroke-width="0.19" opacity="0.6"/>
+<path d="M18 13.6L42 13.6"  fill="none" stroke="#2f4558" stroke-width="0.19" opacity="0.6"/>
+<path d="M18 16.2L42 16.2"  fill="none" stroke="#2f4558" stroke-width="0.19" opacity="0.6"/>
+<path d="M18 18.8L42 18.8"  fill="none" stroke="#2f4558" stroke-width="0.19" opacity="0.6"/>
+<path d="M18 21.4L42 21.4"  fill="none" stroke="#2f4558" stroke-width="0.19" opacity="0.6"/>
+<path d="M18 24L42 24"  fill="none" stroke="#2f4558" stroke-width="0.19" opacity="0.6"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 563.676 187.781)">
+<rect x="0" y="0" width="31" height="2.3" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.19"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 655.064 235.986)">
+<rect x="0" y="0" width="1.25" height="2.3" fill="url(#alloy)" stroke="#8eb5cc" stroke-width="0.19"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 567.361 185.837)">
+<rect x="0" y="0" width="31" height="1.25" fill="url(#metal)" stroke="#8eb5cc" stroke-width="0.19"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 654.474 232.565)">
+<rect x="0" y="0" width="1.2" height="2.3" fill="url(#plate)" stroke="#8eb5cc" stroke-width="0.19"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 658.012 234.431)">
+<rect x="0" y="0" width="19" height="2.3" fill="url(#alloy)" stroke="#8eb5cc" stroke-width="0.19"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 710.486 203.02)">
+<rect x="0" y="0" width="1.2" height="19" fill="url(#metal)" stroke="#8eb5cc" stroke-width="0.19"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 590.208 430.774)">
+<rect x="0" y="0" width="4" height="76" fill="url(#plate)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 436.994)">
+<rect x="0" y="0" width="4" height="76" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 424.554)">
+<rect x="0" y="0" width="4" height="4" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 401.15)">
+<rect x="0" y="0" width="100" height="100" fill="url(#window)" stroke="#b5d7ef" stroke-width="0.36"/>
+<rect x="1.45" y="1.45" width="97.1" height="97.1" fill="none" stroke="#b5d7ef" stroke-width="0.17" opacity="0.66"/>
+<use xlink:href="#bolt" transform="translate(2.7 16) scale(0.68)"/>
+<use xlink:href="#bolt" transform="translate(2.7 50) scale(0.68)"/>
+<use xlink:href="#bolt" transform="translate(2.7 84) scale(0.68)"/>
+<use xlink:href="#bolt" transform="translate(97.3 16) scale(0.68)"/>
+<use xlink:href="#bolt" transform="translate(97.3 50) scale(0.68)"/>
+<use xlink:href="#bolt" transform="translate(97.3 84) scale(0.68)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 508.506)">
+<rect x="0" y="0" width="100" height="12" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 664.006)">
+<rect x="0" y="0" width="3.2" height="12" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 316.634 503.53)">
+<rect x="0" y="0" width="100" height="3.2" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 602 654.054)">
+<rect x="0" y="0" width="3.2" height="12" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 611.434 659.03)">
+<rect x="0" y="0" width="96.8" height="12" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 887.366 503.53)">
+<rect x="0" y="0" width="3.2" height="96.8" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 508.506)">
+<rect x="0" y="0" width="100" height="12" fill="url(#window)" stroke="#b5d7ef" stroke-width="0.42"/>
+<path d="M0 0.91L100 0.91"  fill="none" stroke="#effaff" stroke-width="0.27"/>
+<path d="M0 10.9L100 10.9"  fill="none" stroke="#26415a" stroke-width="0.37"/>
+<use xlink:href="#bolt" transform="translate(3.6 6) scale(1.19)"/>
+<use xlink:href="#bolt" transform="translate(96.4 6) scale(1.19)"/>
+<use xlink:href="#hole" transform="translate(19 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(30 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(50 6) scale(1.14)"/>
+<use xlink:href="#hole" transform="translate(70 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(81 6) scale(0.78)"/>
+<path d="M11.3 1L11.3 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+<path d="M88.7 1L88.7 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 664.006)">
+<rect x="0" y="0" width="100" height="12" fill="url(#window)" stroke="#b5d7ef" stroke-width="0.42"/>
+<path d="M0 0.91L100 0.91"  fill="none" stroke="#effaff" stroke-width="0.27"/>
+<path d="M0 10.9L100 10.9"  fill="none" stroke="#26415a" stroke-width="0.37"/>
+<use xlink:href="#bolt" transform="translate(3.6 6) scale(1.19)"/>
+<use xlink:href="#bolt" transform="translate(96.4 6) scale(1.19)"/>
+<use xlink:href="#hole" transform="translate(19 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(30 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(50 6) scale(1.14)"/>
+<use xlink:href="#hole" transform="translate(70 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(81 6) scale(0.78)"/>
+<path d="M11.3 1L11.3 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+<path d="M88.7 1L88.7 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 245.65)">
+<rect x="0" y="0" width="100" height="12" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 401.15)">
+<rect x="0" y="0" width="3.2" height="12" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 316.634 240.674)">
+<rect x="0" y="0" width="100" height="3.2" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 602 391.198)">
+<rect x="0" y="0" width="3.2" height="12" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 611.434 396.174)">
+<rect x="0" y="0" width="96.8" height="12" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 887.366 240.674)">
+<rect x="0" y="0" width="3.2" height="96.8" fill="url(#shine)" stroke="#b5d7ef" stroke-width="0.31"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 307.2 245.65)">
+<rect x="0" y="0" width="100" height="12" fill="url(#window)" stroke="#b5d7ef" stroke-width="0.42"/>
+<path d="M0 0.91L100 0.91"  fill="none" stroke="#effaff" stroke-width="0.27"/>
+<path d="M0 10.9L100 10.9"  fill="none" stroke="#26415a" stroke-width="0.37"/>
+<use xlink:href="#bolt" transform="translate(3.6 6) scale(1.19)"/>
+<use xlink:href="#bolt" transform="translate(96.4 6) scale(1.19)"/>
+<use xlink:href="#hole" transform="translate(19 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(30 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(50 6) scale(1.14)"/>
+<use xlink:href="#hole" transform="translate(70 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(81 6) scale(0.78)"/>
+<path d="M11.3 1L11.3 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+<path d="M88.7 1L88.7 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 602 401.15)">
+<rect x="0" y="0" width="100" height="12" fill="url(#window)" stroke="#b5d7ef" stroke-width="0.42"/>
+<path d="M0 0.91L100 0.91"  fill="none" stroke="#effaff" stroke-width="0.27"/>
+<path d="M0 10.9L100 10.9"  fill="none" stroke="#26415a" stroke-width="0.37"/>
+<use xlink:href="#bolt" transform="translate(3.6 6) scale(1.19)"/>
+<use xlink:href="#bolt" transform="translate(96.4 6) scale(1.19)"/>
+<use xlink:href="#hole" transform="translate(19 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(30 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(50 6) scale(1.14)"/>
+<use xlink:href="#hole" transform="translate(70 6) scale(0.78)"/>
+<use xlink:href="#hole" transform="translate(81 6) scale(0.78)"/>
+<path d="M11.3 1L11.3 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+<path d="M88.7 1L88.7 11"  fill="none" stroke="#b5d7ef" stroke-width="0.21"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 602 90.15)">
+<rect x="0" y="0" width="100" height="100" fill="url(#window)" stroke="#effaff" stroke-width="0.44"/>
+<rect x="3.2" y="3.2" width="93.6" height="93.6" fill="none" stroke="#b5d7ef" stroke-width="0.35"/>
+<use xlink:href="#bolt" transform="translate(9 1.58) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(1.58 9) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(9 98.42) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(98.42 9) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(26 1.58) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(1.58 26) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(26 98.42) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(98.42 26) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(50 1.58) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(1.58 50) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(50 98.42) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(98.42 50) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(74 1.58) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(1.58 74) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(74 98.42) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(98.42 74) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(91 1.58) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(1.58 91) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(91 98.42) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(98.42 91) scale(0.83)"/>
+<use xlink:href="#bolt" transform="translate(1.6 1.6) scale(0.95)"/>
+<use xlink:href="#bolt" transform="translate(1.6 98.4) scale(0.95)"/>
+<use xlink:href="#bolt" transform="translate(98.4 1.6) scale(0.95)"/>
+<use xlink:href="#bolt" transform="translate(98.4 98.4) scale(0.95)"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 313.096 258.09)">
+<rect x="0" y="0" width="90" height="100" fill="url(#carbon)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 578.416 398.04)">
+<rect x="0" y="0" width="3" height="100" fill="url(#metal)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 -2.948 1.555 321.94 253.425)">
+<rect x="0" y="0" width="90" height="3" fill="url(#alloy)" stroke="#b5d7ef" stroke-width="0.32"/>
+</g>
+<g transform="matrix(2.948 1.555 0 2.987 313.096 258.09)">
+<rect x="0.88" y="0.87" width="88.24" height="98.26" fill="url(#solar)" stroke="#b5d7ef" stroke-width="0.24"/>
+<path d="M1.7 2L1.7 98"  fill="none" stroke="#efc47e" stroke-width="0.46" opacity="0.92"/>
+<path d="M45 2L45 98"  fill="none" stroke="#efc47e" stroke-width="0.46" opacity="0.92"/>
+<path d="M88.3 2L88.3 98"  fill="none" stroke="#efc47e" stroke-width="0.46" opacity="0.92"/>
+<path d="M2.35 2L2.35 98"  fill="none" stroke="#8598a4" stroke-width="0.17" opacity="0.8"/>
+<path d="M44.4 2L44.4 98"  fill="none" stroke="#8598a4" stroke-width="0.17" opacity="0.8"/>
+<path d="M45.6 2L45.6 98"  fill="none" stroke="#8598a4" stroke-width="0.17" opacity="0.8"/>
+<path d="M87.65 2L87.65 98"  fill="none" stroke="#8598a4" stroke-width="0.17" opacity="0.8"/>
+<use xlink:href="#solarcell" x="3.55" y="2.81"/>
+<use xlink:href="#solarcell" x="47.15" y="2.81"/>
+<use xlink:href="#solarcell" x="3.55" y="10.75"/>
+<use xlink:href="#solarcell" x="47.15" y="10.75"/>
+<use xlink:href="#solarcell" x="3.55" y="18.69"/>
+<use xlink:href="#solarcell" x="47.15" y="18.69"/>
+<use xlink:href="#solarcell" x="3.55" y="26.63"/>
+<use xlink:href="#solarcell" x="47.15" y="26.63"/>
+<use xlink:href="#solarcell" x="3.55" y="34.57"/>
+<use xlink:href="#solarcell" x="47.15" y="34.57"/>
+<use xlink:href="#solarcell" x="3.55" y="42.51"/>
+<use xlink:href="#solarcell" x="47.15" y="42.51"/>
+<use xlink:href="#solarcell" x="3.55" y="50.45"/>
+<use xlink:href="#solarcell" x="47.15" y="50.45"/>
+<use xlink:href="#solarcell" x="3.55" y="58.39"/>
+<use xlink:href="#solarcell" x="47.15" y="58.39"/>
+<use xlink:href="#solarcell" x="3.55" y="66.33"/>
+<use xlink:href="#solarcell" x="47.15" y="66.33"/>
+<use xlink:href="#solarcell" x="3.55" y="74.27"/>
+<use xlink:href="#solarcell" x="47.15" y="74.27"/>
+<use xlink:href="#solarcell" x="3.55" y="82.21"/>
+<use xlink:href="#solarcell" x="47.15" y="82.21"/>
+<use xlink:href="#solarcell" x="3.55" y="90.15"/>
+<use xlink:href="#solarcell" x="47.15" y="90.15"/>
+<rect x="1" y="1" width="88" height="98" fill="url(#glaze)"/>
+<use xlink:href="#bolt" transform="translate(1.72 1.8) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(1.72 50) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(1.72 98.2) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(45 1.8) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(45 50) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(45 98.2) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(88.28 1.8) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(88.28 50) scale(0.93)"/>
+<use xlink:href="#bolt" transform="translate(88.28 98.2) scale(0.93)"/>
+</g>
+<g transform="matrix(2.948 -1.555 0 2.987 578.416 398.04)">
+<use xlink:href="#bolt" transform="translate(1.5 8) scale(0.65)"/>
+<use xlink:href="#bolt" transform="translate(1.5 14) scale(0.65)"/>
+<use xlink:href="#bolt" transform="translate(1.5 86) scale(0.65)"/>
+<use xlink:href="#bolt" transform="translate(1.5 92) scale(0.65)"/>
+</g>
+<path d="M602 90.15L896.8 245.65"  fill="none" stroke="#effaff" stroke-width="1.38" opacity="0.94"/>
+<path d="M602 401.15L896.8 245.65"  fill="none" stroke="#effaff" stroke-width="1.38" opacity="0.94"/>
+<path d="M602 699.85L602 401.15"  fill="none" stroke="#effaff" stroke-width="1.38" opacity="0.94"/>
+<path d="M313.096 258.09L578.416 398.04"  fill="none" stroke="#effaff" stroke-width="1.38" opacity="0.94"/>
+</svg>

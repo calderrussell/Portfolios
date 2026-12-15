@@ -1,15 +1,11 @@
 # Calder Russell’s engineering portfolio
 
-The public site is at [calderrussell.me](https://calderrussell.me/). The Vercel deployment serves the static files in `portfolio-1/` from `main`.
+Vercel serves the static files in [portfolio-1/](portfolio-1/) from the main branch at [calderrussell.me](https://calderrussell.me/). The site has a filterable project index, shareable case studies, experience and an about section.
 
-The homepage and current projects are in `portfolio-1/index.html`. Use the page checkpoints to navigate to each project. Older projects in `portfolio-1/content/projects/` remain available through their original fragment links.
-
-## Local preview
-
-From the repository root, run:
+From the repository root run the following command and open the [local preview](http://127.0.0.1:8000/).
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1 --directory portfolio-1
 ```
 
-Open [the local preview](http://127.0.0.1:8000/). No build step is required.
+See [the site notes](portfolio-1/README.md) for the filter URLs, media sources and editing details. Before publishing, check deep links, browser history, keyboard navigation, simulation playback, the Boston map and the three linked PDFs on desktop and mobile.
