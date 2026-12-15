@@ -9,14 +9,14 @@
   <link rel="canonical" href="https://www.calderrussell.me/">
   <meta property="og:title" content="Calder Russell — Engineering Portfolio">
   <meta property="og:description" content="Aerospace Engineering and Artificial Intelligence and Decision-Making at MIT.">
-  <meta property="og:image" content="https://www.calderrussell.me/assets/impact/splash.webp">
+  <meta property="og:image" content="https://www.calderrussell.me/assets/diagrams/emitter.webp">
   <meta property="og:url" content="https://www.calderrussell.me/">
   <link rel="icon" href="assets/folio/mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/folio/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/folio/orbit.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/diagrams/globe.webp" as="image" fetchpriority="high">
   <script>try {if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch{}</script>
-  <link rel="stylesheet" href="style.css?v=orbit-1">
-  <script src="script.js?v=orbit-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=emitter-2">
+  <script src="script.js?v=emitter-2" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#projects">Skip to projects</a>
@@ -52,10 +52,10 @@
       <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
     </div>
   </header>
-  <main>
+  <main id="landing">
     <section class="hero" aria-labelledby="name">
       <div class="sky" aria-hidden="true">
-        <img class="earth" src="assets/folio/orbit.webp" width="1920" height="819" alt="" fetchpriority="high">
+        <img class="earth" src="assets/diagrams/globe.webp" width="2560" height="1092" alt="" fetchpriority="high">
         <div class="locator">
           <i></i><svg viewBox="0 0 81 54"><path d="M1 1 39 52H81"/></svg>
           <div>Cambridge, MA<span>42.36° N &nbsp; 71.09° W</span></div>
@@ -70,6 +70,7 @@
           <div class="socials"><a href="https://github.com/calderrussell" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a><a href="https://www.linkedin.com/in/calder-russell-19bb03339/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a href="mailto:calderr@mit.edu" aria-label="Email Calder" title="Email Calder"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a><a href="https://www.instagram.com/calderdoddrussell/" aria-label="Instagram" title="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></div>
         </div>
       </div>
+      <details class="making art-note"><summary>ⓘ How this was made</summary><p>Python projects Natural Earth coastlines onto a sphere. NumPy and SciPy shade the atmosphere and place the grid. The city lights and orbital paths are illustrative. <a href="assets/diagrams/globe.py" download>Globe source</a></p></details>
     </section>
     <section class="wrap work" id="projects" aria-labelledby="projects-title">
       <div class="section-head">
@@ -82,15 +83,19 @@
       </div>
       <span role="status" class="sr-only" id="count"></span>
       <div class="grid">
+      <div class="card-wrap">
       <a class="card droplet-radiators" href="#droplet-radiators" data-field="aero">
-        <div class="cover"><img src="assets/impact/splash.webp" alt="" width="900" height="600" loading="lazy"></div>
+        <div class="cover"><img src="assets/diagrams/emitter.webp" alt="" width="900" height="600" loading="lazy"></div>
         <div class="card-body">
           <span class="eyebrow">MIT UROP</span>
           <h3>Liquid-droplet radiators <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
-          <p>I simulated how coolant droplets form and splash on impact to study a way of cooling spacecraft.</p>
-          <span class="tools">OpenFOAM · CFD · Heat transfer</span>
+          <p>I compared two OpenFOAM solvers to find out when a silicone-oil jet breaks into evenly spaced drops.</p>
+          <span class="tools">OpenFOAM · Python · ParaView</span>
         </div>
       </a>
+        <details class="making cover-note"><summary>ⓘ How this was made</summary><p>Python reconstructs the 2.4 ms oil jet from the radii of simulated cross sections. A ray tracer shades the surfaces of revolution. Smoothing preserves each component’s volume. Lighting and focus are illustrative. <a href="assets/diagrams/emitter.py" download>Emitter source</a></p></details>
+      </div>
+      <div class="card-wrap">
       <a class="card marathon" href="#marathon" data-field="ai">
         <div class="cover"><img src="assets/marathon/cover.webp" alt="" width="900" height="600" loading="lazy"></div>
         <div class="card-body">
@@ -100,6 +105,8 @@
           <span class="tools">Python · HiGHS · NetworkX</span>
         </div>
       </a>
+        <details class="making cover-note"><summary>ⓘ How this was made</summary><p>SVG traces the two final solver routes on a projected street network. Cyan marks the filtered course and amber marks alternative branches. Street geometry © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Water from USGS, MassDEP and MassGIS.</p></details>
+      </div>
       <a class="card nasa" href="#nasa" data-field="aero">
         <div class="cover"><img src="assets/folio/chambers.webp" alt="" width="900" height="600" loading="lazy"></div>
         <div class="card-body">
@@ -118,6 +125,7 @@
           <span class="tools">Python · scikit-learn · Pandas</span>
         </div>
       </a>
+      <div class="card-wrap">
       <a class="card cubesat" href="#cubesat" data-field="aero ai">
         <div class="cover"><img src="assets/folio/cubesat.svg" alt="" width="900" height="600" loading="lazy"></div>
         <div class="card-body">
@@ -127,6 +135,9 @@
           <span class="tools">OpenCV · Raspberry Pi · CAD</span>
         </div>
       </a>
+        <details class="making cover-note"><summary>ⓘ How this was made</summary><p>Python projects the original CAD views into an isometric SVG drawing. The electronics, materials and fasteners are illustrative. <a href="assets/diagrams/cubesat.py" download>Drawing source</a></p></details>
+      </div>
+      <div class="card-wrap">
       <a class="card rocket-team" href="#rocket-team" data-field="aero">
         <div class="cover"><img src="assets/folio/energy.svg" alt="" width="900" height="600" loading="lazy"></div>
         <div class="card-body">
@@ -136,6 +147,8 @@
           <span class="tools">CFD · ParaView · SOLIDWORKS</span>
         </div>
       </a>
+        <details class="making cover-note"><summary>ⓘ How this was made</summary><p>Python plots 111 pairs of OpenFOAM liquid energy samples between 0.65 and 1.75 s after a 5 g pulse. Blue shows the bare case and orange shows the baffle case. The two curves share a scale. <a href="assets/folio/energy.svg" download>Chart source</a></p></details>
+      </div>
       </div>
       <h3 class="more">More projects</h3>
       <div class="rows">
@@ -150,7 +163,7 @@
       <h2 id="experience-title">Experience</h2>
       <div>
         <div class="position"><span class="when">Sep 2026 – Present</span>
-          <div><h3><a href="#droplet-radiators">MIT Nuclear Science and Engineering <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a></h3><span class="role">Undergraduate researcher</span><p>I build simulation benchmarks for liquid-droplet radiators, a way to cool high-power spacecraft. I’m studying whether a collector can recover the coolant after it radiates heat.</p></div>
+          <div><h3><a href="#droplet-radiators">MIT Nuclear Science and Engineering <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a></h3><span class="role">Undergraduate researcher</span><p>I model the emitter in a liquid-droplet radiator for spacecraft. I use Python to track individual drops and check how solver and mesh choices affect their size and spacing.</p></div>
         </div>
         <div class="position"><span class="when">Sep 2026 – Present</span>
           <div><h3><a href="#rocket-team">MIT Rocket Team <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a></h3><span class="role">Student engineer</span><p>I compare fluid simulations, revise CAD for design reviews and help build a shared test fixture so the team can check our assumptions.</p></div>
@@ -177,83 +190,153 @@
       </div>
     </section>
   </main>
+  <main id="reader" class="wrap" hidden>
+    <div class="reader-bar">
+      <a href="#projects" class="return"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg>Back to projects</a>
+      <button id="copy" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy link</span></button>
+    </div>
+    <article aria-labelledby="study-title"></article>
+    <nav class="end-links" aria-label="Project navigation">
+      <a href="#projects" class="return"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg>Back to projects</a>
+      <a class="next" href="#projects">Next project <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+    </nav>
+  </main>
+
   <footer class="wrap">
     <span>© 2026 Calder Russell</span>
     <div class="socials"><a href="https://github.com/calderrussell" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a><a href="https://www.linkedin.com/in/calder-russell-19bb03339/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a href="mailto:calderr@mit.edu" aria-label="Email Calder" title="Email Calder"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a><a href="https://www.instagram.com/calderdoddrussell/" aria-label="Instagram" title="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></div>
     <button class="theme" aria-label="Light mode" aria-pressed="false" title="Change page theme"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg></button>
     <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
   </footer>
-  <dialog aria-labelledby="study-title" id="reader">
-    <div class="reader-bar">
-      <span class="eyebrow" id="org"></span>
-      <button id="copy" title="Copy project link" aria-label="Copy project link"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite"></span></button>
-      <button id="dismiss" aria-label="Close project" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-    </div>
-    <article></article>
-    <a class="next" href="#projects">Next project <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
-  </dialog>
-
   <template data-study="droplet-radiators" data-org="MIT UROP · Spacecraft thermal systems">
-    <h2>Liquid-droplet radiators</h2>
-    <p class="lead">A spacecraft could shed waste heat by spraying warm liquid across a gap, letting the drops radiate heat, then catching them for another pass. I’m studying how much liquid splashes back out of the collector.</p>
-    <figure>
-      <div class="viewer" data-replay="impact">
-        <a href="assets/impact/splash.webp" target="_blank" rel="noopener" aria-label="Open the displayed splash frame at full size"><img src="assets/impact/335.webp" width="1200" height="800" alt="Simulated oil splashing up in a thin sheet above the collector film."></a>
-        <div class="readings"><span>Case time <output>335 µs</output></span><span>Peak height <output>763 µm</output></span></div>
-        <div class="transport">
-          <button aria-label="Play impact frames" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
-          <input aria-label="Impact frame" type="range" min="0" max="7" value="6">
-        </div>
-      </div>
-      <figcaption>Eight saved instants from a 600 µm silicone-oil drop striking a 1 mm film at 16 m/s and 35°. The render shows the smoothed 50% liquid surface, shaded by speed. Height measures the highest point still connected to the film, relative to its initial surface.</figcaption>
-    </figure>
-    <h3>Deciding what counts as a splash</h3>
-    <p>As an undergraduate researcher at MIT, I build OpenFOAM benchmarks for our team to compare numerical methods. In this impact case I tracked the liquid that separated from the film and moved away from it. Even deciding when a drop separates takes a judgment call.</p>
-    <p>Each cell stores the fraction of its volume filled with liquid. When I counted cells at least 50% full as liquid, I detected outward ejection in 9 saved frames. At a 5% cutoff, I counted 27. The direction of the leading splash stayed near 10° above the surface. I have more confidence in that direction than in a single estimate of the lost volume.</p>
-    <h3>Where the droplets come from</h3>
-    <p>I also ran two versions of the same oil jet to see how the simulated emitter would feed a collector. With the nozzle, drive frequency and domain held fixed, changing the way the solver tracks the liquid surface changed whether the jet broke up.</p>
-    <figure>
+    <h1>Liquid-droplet radiators</h1>
+    <p class="lead">When does a liquid jet break into a regular train of drops? I ran the same oil emitter with two OpenFOAM solvers. At 2.175 ms, one predicted separate drops and the other still showed a continuous thread.</p>
+    <figure class="wide comparison">
       <div class="viewer" data-replay="jets">
-        <div class="jet-label">Geometric VOF · interIsoFoam</div>
-        <div class="jet" role="img" aria-label="Geometric solver prediction for a jet flowing left to right"></div>
-        <div class="jet-label">Algebraic VOF · interFoam</div>
-        <div class="jet" role="img" aria-label="Algebraic solver prediction at the same time and scale"></div>
+        <div class="compare-heading"><span>20 kHz silicone oil</span>
+          <div class="switch" role="group" aria-label="Compare both oil jets at the same scale">
+            <button type="button" data-zoom="full" aria-pressed="true">Full jet</button>
+            <button type="button" data-zoom="end" aria-pressed="false">Outlet detail</button>
+          </div>
+        </div>
+        <div class="jet-label">Geometric VOF <span>interIsoFoam</span></div>
+        <div class="strip"><div class="jet" role="img" aria-label="Geometric volume of fluid simulation of the oil jet"></div></div>
+        <div class="jet-label">Algebraic VOF <span>interFoam</span></div>
+        <div class="strip"><div class="jet" role="img" aria-label="Algebraic volume of fluid simulation of the oil jet"></div></div>
         <div class="transport">
-          <button aria-label="Play paired simulations" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
-          <input aria-label="Time in both jet simulations" type="range" min="0" max="23" value="23">
+          <button aria-label="Play both simulations" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+          <input aria-label="Time in both simulations" type="range" min="0" max="23" value="23">
           <output>2.175 ms</output>
         </div>
       </div>
-      <figcaption>Matched 32 mm cases with a 100 µm nozzle at 20 kHz. At 2.175 ms the upper jet has separated downstream. A thin thread connects the lower jet. Open the full <a href="assets/evidence/oil-geometric-full.webp" target="_blank" rel="noopener">geometric</a> or <a href="assets/evidence/oil-algebraic-full.webp" target="_blank" rel="noopener">algebraic</a> frame.</figcaption>
+      <figcaption>Two separate 32 mm simulations at the same time, scale and 50% liquid fraction. At the last frame, use Outlet detail to see the thin thread between the bulges in the lower jet. The interpolated surface can hide thinner connections. See the full <a href="assets/evidence/oil-geometric-full.webp" target="_blank" rel="noopener">geometric</a> and <a href="assets/evidence/oil-algebraic-full.webp" target="_blank" rel="noopener">algebraic</a> frames.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary><p>ParaView reconstructed each surface by rotating its 0.50 liquid-fraction contour around the jet axis. I used matching crops of 24 exported frames from each run. The slider advances both by 37.5 µs per step. Outlet detail enlarges the same downstream region in both views. The length measurements below use the saved cell data. <a href="assets/diagrams/compare.py" download>Frame preparation script</a></p></details>
     </figure>
-    <h3>Which predictions hold up?</h3>
-    <p>In a separate water case, refining the mesh moved the average end of the connected jet from 5.98 to 4.36 mm. The mean time between arriving drops barely moved, from 33.23 to 33.28 µs. I can compare the timing across these grids even while the breakup location remains sensitive to resolution.</p>
+
+    <h2>What the emitter has to do</h2>
+    <p>A liquid-droplet radiator cools a spacecraft by sending warm coolant across a gap. The drops radiate heat as they travel. A collector catches the liquid so it can circulate again.</p>
+    <p>My part of the research is the <strong>emitter</strong>. I need to predict where the stream separates and how large, fast and evenly spaced the drops are. A teammate works on the collector. My results give them the incoming drop size, speed and spacing to test.</p>
+    <h2>Starting with water</h2>
+    <p>I modeled a chamber, a moving disk and a 100 µm nozzle. The disk oscillates to introduce a regular disturbance into the flow. Instead of meshing the entire cylinder, I used a 5° wedge and assumed the flow looked the same around the axis. That saves computation but rules out sideways motion that breaks the symmetry.</p>
+    <p>I started with water at 30 kHz. The jet separated within a few millimeters, which let me test my measurement code and compare two mesh resolutions before moving to more viscous silicone oil.</p>
     <figure>
-      <a href="assets/evidence/water-fine-full.webp" target="_blank" rel="noopener"><img src="assets/evidence/water-fine.webp" width="1200" height="328" alt="A water jet narrows and separates into droplets downstream of the nozzle."></a>
-      <figcaption>Water at 30 kHz, finer mesh, 0.575 ms. I measured the spacing of successive arrivals 6.5 mm from the nozzle.</figcaption>
+      <a href="assets/evidence/water-fine-full.webp" target="_blank" rel="noopener"><img src="assets/evidence/water-fine.webp" width="1200" height="328" alt="A water jet narrows and separates into drops downstream of the nozzle."></a>
+      <figcaption>Water at 0.575 ms on the finer mesh. I measured arrivals 6.5 mm downstream of the nozzle.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary><p>ParaView extracted the 50% liquid contour from the fine-grid water run, revolved it around the axis and shaded the resulting surface blue. Select the image for the full frame.</p></details>
     </figure>
-    <p>For the water collection case, I passed simulated drop profiles from the emitter into a separate impact model. The large oil drop above is a separate benchmark. My next check is to compare simulated spacing and speed with physical measurements before using these results to estimate recovery efficiency.</p>
-    <figure>
-      <a href="assets/evidence/water-collector.webp" target="_blank" rel="noopener"><img src="assets/evidence/water-collector.webp" width="1080" height="615" loading="lazy" alt="Small waves on the moving water film after simulated droplets arrive."></a>
-      <figcaption>Water collection at 120 µs. The moving film carries the disturbance downstream.</figcaption>
+    <p>Refining the mesh from 31,725 to 56,392 cells moved the mean end of the connected jet from <strong>5.98 to 4.36 mm</strong> at the 50% cutoff. The mean time between arrivals changed only from 33.23 to 33.28 µs. Timing was much more stable than the predicted breakup location.</p>
+
+    <h2>Why the oil jet looked unbroken</h2>
+    <p>In my first short oil case, the jet was still connected when it left the 6.4 mm domain. That run only told me the jet extended beyond the outlet. I needed a longer view.</p>
+    <p>At 32 mm I compared two ways of tracking the oil–air boundary. In the volume of fluid method (VOF), each cell stores how much of it is liquid. A value of zero means air, one means oil and a value in between places the interface inside the cell.</p>
+    <p><code>interFoam</code> transports that fraction and uses a compression term to keep the boundary sharp. <code>interIsoFoam</code> reconstructs the boundary inside partially filled cells and uses its geometry to calculate how much liquid crosses each face.</p>
+    <p>At 2.175 ms the algebraic jet still reached the outlet. The geometric jet stayed connected for <strong>26.32 mm</strong> at a 0.50 cutoff, or <strong>28.01 mm</strong> at 0.05. Both cutoffs showed detached drops farther downstream. I could now measure a regular train, although the exact point of separation depended on how I defined the surface.</p>
+
+    <h2>Counting a drop only once</h2>
+    <figure class="profile">
+      <a href="assets/diagrams/emitter.webp" target="_blank" rel="noopener"><img src="assets/diagrams/emitter.webp" width="1500" height="1000" alt="A profile reconstruction showing long thin tails and a smaller satellite between larger oil drops."></a>
+      <figcaption>Geometric oil case at 2.4 ms. The long tails make it hard to judge from a picture alone where one drop ends and the next begins.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary><p>Python reconstructed the radius of each cross section from the simulated liquid volume. I revolved these profiles around the axis, preserving each component’s volume during smoothing. The renderer adds illustrative lighting and depth of field. <a href="assets/diagrams/emitter.py" download>Rendering script</a></p></details>
     </figure>
+    <p>My Python analysis separates the liquid connected to the nozzle from detached regions that reach the centerline. I exclude off-axis fragments and startup drops, then match each remaining drop across saved frames using its size, speed and expected displacement.</p>
+    <p>A thin tail can disappear at 50% liquid and reappear at 5%. Repeating the connectivity check at both cutoffs helps distinguish a temporary gap from a drop that travels independently. I counted <strong>10 regular crossings</strong> at 29.5 mm in the geometric oil run. Their mean arrival interval was 49.14 µs, close to the 50 µs drive period.</p>
+    <figure class="measurements">
+      <table>
+        <caption>20 kHz oil stream at 29.5 mm</caption>
+        <thead><tr><th scope="col">Mean quantity</th><th scope="col">50% cutoff</th><th scope="col">5% cutoff</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Equivalent diameter</th><td>216.1 µm</td><td>220.5 µm</td></tr>
+          <tr><th scope="row">Center-to-center pitch</th><td>792 µm</td><td>795 µm</td></tr>
+          <tr><th scope="row">Pitch minus diameter</th><td>576 µm</td><td>575 µm</td></tr>
+          <tr><th scope="row">Axial surface gap</th><td>114 µm</td><td>42 µm</td></tr>
+        </tbody>
+      </table>
+      <figcaption>Including more of each drop’s tail shrank the actual space between surfaces. The spacing between centers barely changed.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary><p>Python summed liquid volume over each connected region, scaled the wedge to a full revolution and found the diameter of a sphere of equal volume. I interpolated the time and axial speed as each center crossed the station. For pairs straddling the station, I measured pitch between centers and the axial surface gap between the nearest ends of their profiles.</p></details>
+    </figure>
+
+    <h2>Checking against experiments</h2>
+    <p>The speed looked promising. The diameter told me more. Compared with the 20 kHz measurement in Totani and colleagues’ paper, my oil drops flew within 1% of the published speed but were about 12–14% smaller.</p>
+    <figure class="measurements">
+      <table>
+        <caption>Simulation and published measurements</caption>
+        <thead><tr><th scope="col">Quantity</th><th scope="col">Simulated</th><th scope="col">Published</th></tr></thead>
+        <tbody>
+          <tr class="group"><th colspan="3" scope="colgroup">30 kHz · Water model vs. oil experiment · Fig. 7(b)</th></tr>
+          <tr><th scope="row">Diameter</th><td>196–200 µm</td><td>200 µm</td></tr>
+          <tr><th scope="row">Gap¹</th><td>386–393 µm</td><td>400 µm</td></tr>
+          <tr><th scope="row">Pitch</th><td>586–588 µm</td><td>600 µm†</td></tr>
+          <tr class="group"><th colspan="3" scope="colgroup">20 kHz · Oil model vs. oil experiment · Fig. 8(d)</th></tr>
+          <tr><th scope="row">Flight speed</th><td>16.14 m/s</td><td>16 m/s</td></tr>
+          <tr><th scope="row">Diameter</th><td>216–221 µm</td><td>250 µm</td></tr>
+        </tbody>
+      </table>
+      <figcaption>¹ The simulation uses pitch minus equivalent diameter. The experiment measured the gap directly.<br>† I inferred the experimental pitch by adding the 200 µm diameter and 400 µm gap. See <a href="https://doi.org/10.1007/BF02872070" target="_blank" rel="noopener">Totani et al. (2002)</a>.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary><p>These are rounded means from the paired water windows and the regular oil crossings. The water ranges span both grids and both cutoffs. Oil ranges span the two cutoffs. They describe sensitivity to modeling choices, not statistical confidence intervals. The experimental values come from two separate figures in the same paper.</p></details>
+    </figure>
+    <p>The water comparison checks the scale of the stream across different fluids and environments. Even in the oil comparison, the flow rates matter. At one drop per cycle, my modeled nozzle supplies enough oil for a 221 µm sphere. A 250 µm drop every cycle would require about 45% more flow. Matching flight speed alone can’t resolve that difference.</p>
+    <details class="method"><summary>Flow calculation and independent evidence</summary><p>A 100 µm bore with a mean liquid speed of 14.32 m/s supplies 112.5 µL/s. Dividing by 20,000 cycles per second gives the volume available to each drop. Producing one 250 µm sphere per cycle would take 163.6 µL/s. The bore speed and the downstream flight speed describe different locations.</p><p><a href="https://doi.org/10.2322/jjsass1969.39.551" target="_blank" rel="noopener">Hosokawa et al. (1991)</a> ran a separate vacuum experiment using a DC-704-equivalent oil. Their downstream measurements provide another check on drop formation but don’t locate recurring pinch-off relative to the nozzle.</p></details>
+
+    <h2>How far should the jet travel?</h2>
+    <p>I tried a linear theory for a cylindrical jet in vacuum. The prediction depends on an input I don’t yet know, the size of the initial ripple on the jet surface. The disk’s motion inside the chamber doesn’t directly tell me that amplitude.</p>
+    <figure class="theory">
+      <div class="formula">
+        <label for="ripple">Assumed ripple as a fraction of jet radius</label>
+        <output for="ripple" id="amplitude">1.0%</output>
+        <input type="range" id="ripple" min="1" max="20" value="10" step="1">
+        <div class="estimate"><span>Water</span><i><b></b></i><output id="water-length">8.93 mm</output></div>
+        <div class="estimate"><span>Oil</span><i><b></b></i><output id="oil-length">59.71 mm</output></div>
+      </div>
+      <figcaption>Model predictions for assumed ripple amplitudes. At 1%, the theory predicts roughly 9 mm for water and 60 mm for oil. Both exceed the breakup distances in the simulations.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary><p>JavaScript evaluates <a href="https://doi.org/10.1016/0300-9467(74)80021-3" target="_blank" rel="noopener">McCarthy and Molloy (1974), equation 22</a>. Breakup length equals a fluid-dependent coefficient times the natural log of radius divided by ripple amplitude. The modeled conditions give 1.940 mm for water and 12.966 mm for oil. Both bars share a 0–90 mm scale. The equation omits the surrounding air and assumes a small disturbance. <a href="script.js" download>View calculation source</a></p></details>
+    </figure>
+    <h2>What I’d test next</h2>
+    <p>I extended the oil domain to 60 mm and the run reached 3.8 ms. A train is visible in the 2.344 ms snapshot. I still need to compare repeated crossings across both domains. The oil breakup distance remains unverified on a finer mesh.</p>
+    <figure class="wide">
+      <a href="assets/evidence/oil-long-full.webp" target="_blank" rel="noopener"><img src="assets/evidence/oil-long.webp" width="1200" height="142" alt="Simulated oil droplets travel partway across the longer 60 millimeter domain."></a>
+      <figcaption>The 60 mm geometric simulation at 2.344 ms. The unused space on the right shows how far the stream still has to travel.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary><p>This ParaView export uses the 50% liquid surface in the longer 20 kHz case. The axial view preserves the whole downstream domain. Select the image for the untrimmed checkpoint.</p></details>
+    </figure>
+    <p>My next comparisons would measure the radial ripple at the nozzle and repeat the oil runs at 10 and 30 kHz. Finer grids should also help determine whether the long tails are a physical feature or an artifact of interface tracking.</p>
   </template>
 
   <template data-study="marathon" data-org="MIT 15.C57 · Optimization">
-    <h2>Marathon route optimization</h2>
+    <h1>Marathon route optimization</h1>
     <p class="lead">Could we plan a marathon through Boston with fewer sharp turns and less climbing? I implemented our team’s mathematical formulation in Python and built the visualizations we used to explain the routes.</p>
     <figure>
       <iframe src="assets/marathon/index.html" title="Interactive comparison of marathon routes in Boston, Back Bay and Porter Square"></iframe>
-      <figcaption>Explore the two places where our routes split. Select a street on the route to inspect its mapped width. <a href="assets/marathon/index.html" target="_blank" rel="noopener">Open full map ↗</a></figcaption>
+      <figcaption>Explore the two places where our routes split. Select a street on the route to inspect its mapped width. <a href="assets/marathon/index.html" target="_blank" rel="noopener">Open full map ↗</a> · <a href="assets/marathon/cover.webp" target="_blank" rel="noopener">Static map</a></figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>The map uses inline SVG and JavaScript. It projects both route exports onto the same street geometry, matches shared segments and uses the recorded width for each segment. The two neighborhood views zoom in on the routes’ differences. <a href="assets/marathon/index.html" download>Interactive map source</a></p></details>
     </figure>
-    <h3>Making one loop out of 56,132 street segments</h3>
+    <h2>Making one loop out of 56,132 street segments</h2>
     <p>We represented each street segment as a directed edge. A turn depends on both the road you arrive on and the one you leave on, so I computed costs for pairs of edges. Our mixed-integer program penalized distance, climbing and turns sharper than 30°. The route had to finish back on Exeter Street, with a total length within 200 m of 42.195 km.</p>
     <p>A solver can satisfy the distance requirement with several disconnected loops. After each HiGHS solve we used NetworkX to find those loops, added constraints that ruled them out, then solved again until we had one continuous course.</p>
     <figure>
       <video controls playsinline preload="none" poster="assets/folio/course.webp" aria-label="Silent animated explanation of turn costs, connectivity constraints and the course elevation profile" src="assets/folio/marathon.mp4"></video>
       <figcaption>My Manim walkthrough shows how the turn costs work, replays a 5 km solve and traces an earlier 42.275 km course against its elevation profile. The interactive map above uses our final paired runs.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>Manim draws the directed streets, route choices and elevation profile from our solver exports and USGS terrain samples. The 5 km replay and the longer course use different runs. <a href="https://github.com/Landododo/optimization/tree/HEAD/animation">Animation code</a>.</p></details>
     </figure>
-    <h3>A constraint with missing data</h3>
+    <h2>A constraint with missing data</h2>
     <p>For our second run I excluded roads mapped as narrower than 8 m. Throwing out every street with no recorded width would have removed more than half the remaining segments, so I kept unknown widths as a separate category.</p>
     <p>The two courses shared 40.686 km. The filter added 656 m in Back Bay and saved 319 m at Porter Square. It left 15.213 km of unmeasured streets on the filtered route. Both loops satisfy the model, but the solver didn’t prove optimality. A race organizer would still need to check those streets in person.</p>
     <div class="links"><a href="https://github.com/Landododo/optimization" target="_blank" rel="noopener">Explore the solver on GitHub</a></div>
@@ -261,14 +344,14 @@
   </template>
 
   <template data-study="nasa" data-org="NASA Drop Tower Challenge · 2025">
-    <h2>Paddle wheels in microgravity</h2>
+    <h1>Paddle wheels in microgravity</h1>
     <p class="lead">Thomas Ang and I wanted to know if water pulling unevenly on a partially water-repellent wheel could make it turn in free fall. We saw about 15° of motion before the wheel stopped.</p>
     <div class="links"><a href="assets/PaddleWheel_ReasearchPaper.pdf" target="_blank" rel="noopener">Read our experiment report (PDF)</a></div>
     <figure>
       <a href="assets/folio/chambers.webp" target="_blank" rel="noopener"><img src="assets/evidence/nasa-drop-rig.webp" width="835" height="569" alt="Straight-blade wheel above the spiral wheel in two transparent drop-tower chambers."></a>
       <figcaption>Our two chambers in the test rig. Stacking them let us record both wheels during the same drop.</figcaption>
     </figure>
-    <h3>From a CAD model to a 24 m drop</h3>
+    <h2>From a CAD model to a 24 m drop</h2>
     <p>I designed straight-blade and spiral wheels in CAD. We printed them in PLA and coated selected surfaces to change how the water met each blade. Our experiment finished in the national top 20 of NASA’s 2025 Drop Tower Challenge.</p>
     <figure>
       <a href="assets/evidence/nasa-wheel-models.webp" target="_blank" rel="noopener"><img src="assets/evidence/nasa-wheel-models.webp" width="1048" height="306" alt="Four CAD views each of the straight and spiral wheels."></a>
@@ -278,8 +361,9 @@
     <figure>
       <video controls playsinline muted preload="none" src="assets/folio/paddle.mp4" poster="assets/folio/paddle.jpg" aria-label="Early CAD motion study of a paddle wheel in the water chamber"></video>
       <figcaption>An early CAD motion study of the wheel and chamber. The test footage looked different.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>The original CAD motion study shows the wheel and the transparent chamber. It illustrates the intended motion. The experimental observations appear in the camera frames below.</p></details>
     </figure>
-    <h3>What the camera caught</h3>
+    <h2>What the camera caught</h2>
     <p>The straight blades briefly turned in one drop. We couldn’t measure any rotation of the spiral wheel in the longer test. We suspected that friction and rotational inertia outweighed the torque from surface tension. Because we changed the mounting and the drop duration together, the tests couldn’t tell us which loss mattered most.</p>
     <figure>
       <a href="assets/evidence/nasa-drop-frames.webp" target="_blank" rel="noopener"><img src="assets/evidence/nasa-drop-frames.webp" width="1048" height="315" alt="Two camera frames with nearly identical paddle orientations at the beginning and end of free fall."></a>
@@ -288,7 +372,7 @@
   </template>
 
   <template data-study="bluebikes" data-org="Machine learning · Boston Bluebikes">
-    <h2>Bluebikes demand forecasting</h2>
+    <h1>Bluebikes demand forecasting</h1>
     <p class="lead">As a rider, I want to know if a bike will be waiting at my stop. I started with an easier question. How many trips will riders start across the whole network each hour?</p>
     <figure>
       <div class="plot" role="img" aria-label="Linear regression averaged 370.90 trips per hour of absolute error. Radius neighbors averaged 184.76.">
@@ -297,46 +381,49 @@
         <p>Radius neighbors <b>184.76</b></p><i></i>
       </div>
       <figcaption>Same 144 held-out hours for both models, May 26–31, 2025. Shorter bars mean smaller errors.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>The bars use CSS widths proportional to mean absolute error in the held-out section of the <a href="https://github.com/calderrussell/BlueBlikeML/blob/HEAD/BlueBike_Demand_model.ipynb">Bluebikes notebook</a>. Both begin at zero.</p></details>
     </figure>
-    <h3>Training on the past</h3>
+    <h2>Training on the past</h2>
     <p>I grouped May’s ride records by start hour in pandas and reserved the final six days for testing. The inputs were the hour, day of the week, weekend status and holiday status. The linear model missed the peaks because an extra hour in the morning doesn’t change demand the way it does at night.</p>
     <p>I compared regressors and ran five time-ordered validation splits over 60 settings for a radius-neighbors model. The best model used a radius of five in Manhattan distance and gave closer observations more weight.</p>
     <figure>
       <a href="assets/BestTime.png" target="_blank" rel="noopener"><img src="assets/BestTime.png" width="1186" height="590" alt="Hourly forecasts follow the daily cycle over six days but miss weekday peaks of over 2,000 trips per hour."></a>
       <figcaption>Blue dots show actual trip starts. Orange dots show forecasts. The model repeatedly underestimated the largest weekday spikes.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>Matplotlib plots the observed and predicted counts at the same hourly timestamps in the last six days of May. <a href="https://github.com/calderrussell/BlueBlikeML/blob/HEAD/BlueBike_Demand_model.ipynb">Training notebook</a>.</p></details>
     </figure>
-    <h3>What a dispatcher would need</h3>
+    <h2>What a dispatcher would need</h2>
     <p>The average absolute error fell by about half on that week. A citywide forecast can help identify busy hours, but it cannot tell a dispatcher which dock will empty first. For that decision, I’d need to model arrivals and departures at individual stations and test across seasons.</p>
     <div class="links"><a href="https://github.com/calderrussell/BlueBlikeML/blob/HEAD/BlueBike_Demand_model.ipynb" target="_blank" rel="noopener">Open the training notebook</a></div>
   </template>
 
   <template data-study="cubesat" data-org="MIT Beaver Works Summer Institute">
-    <h2>Wildfire detection CubeSat</h2>
+    <h1>Wildfire detection CubeSat</h1>
     <p class="lead">Which pictures should a small satellite send home? Our team built a 1U prototype to screen images for possible wildfire activity before spending bandwidth on them.</p>
     <figure>
       <a href="assets/Cubesat.jpeg" target="_blank" rel="noopener"><img src="assets/evidence/cubesat-assembly.webp" width="800" height="273" alt="Two original CAD perspectives of the CubeSat frame with solar panel, boards and support posts."></a>
       <figcaption>The original CAD assembly. The project cover is an illustration based on these views. <a href="assets/Cubesat.jpeg" target="_blank" rel="noopener">See all four views</a>.</figcaption>
     </figure>
-    <h3>One enclosure, two design problems</h3>
+    <h2>One enclosure, two design problems</h2>
     <p>I helped lead the system design and presentation. We packaged the camera, Raspberry Pi and supporting electronics inside a 1U frame and included a solar panel in the design. The less power and storage we had to spare, the more important it became to decide what to do with each frame.</p>
     <figure>
       <img src="assets/evidence/cubesat-orthographic.webp" width="800" height="273" alt="Front and side projections of the exterior panel and stacked electronics inside the frame.">
       <figcaption>The panel occupies one face of the enclosure. The side view shows the electronics stack and clearance.</figcaption>
     </figure>
-    <h3>A simple first pass onboard</h3>
+    <h2>A simple first pass onboard</h2>
     <p>Our Python prototype used OpenCV to convert camera frames to hue, saturation and value. We isolated a range of orange pixels and measured the largest connected region. That gave us a compact signal to investigate before deciding whether to send a full image.</p>
     <p>Color alone can confuse fire with other orange objects. Our team earned the BWSI Best Design/Presentation award for the prototype. We didn’t establish detection accuracy on orbital imagery.</p>
     <div class="links"><a href="https://github.com/calderrussell/Cube-SAT-challenge/blob/HEAD/Final_Project/CSF_Final_V2.py" target="_blank" rel="noopener">See the image processing code</a></div>
   </template>
 
   <template data-study="rocket-team" data-org="MIT Rocket Team · Fluids">
-    <h2>Liquid slosh in OpenFOAM</h2>
+    <h1>Liquid slosh in OpenFOAM</h1>
     <p class="lead">A liquid can look calmer and still push hard against its container. I compared paired simulations to find out which measurements told the same story after a sideways pulse.</p>
     <figure>
       <video controls playsinline muted preload="none" poster="assets/folio/slosh-still.webp" src="assets/folio/slosh.mp4" aria-label="Synchronized free surfaces after a one-g lateral pulse, with and without a floating baffle"></video>
       <figcaption>Side-by-side OpenFOAM runs under a 1 g pulse. Blue shows the liquid surface. The orange ring marks the floating baffle in the right-hand case. The clock is simulation time.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>ParaView shows the two OpenFOAM runs on a common simulation clock. The exported comparison frames were encoded as a silent MP4. The poster preserves a single frame.</p></details>
     </figure>
-    <h3>Choosing what to measure</h3>
+    <h2>Choosing what to measure</h2>
     <p>For each pair I compared the same 111 snapshots between 0.65 and 1.75 seconds. I measured the kinetic energy in the moving liquid and the pitching moment, the twisting effect of its forces on the container.</p>
     <figure>
       <table>
@@ -345,17 +432,19 @@
       </table>
       <figcaption>Root mean square pitching moment in N·m over the same part of each simulation. Lower values indicate a smaller typical twisting load.</figcaption>
     </figure>
-    <h3>When the averages disagree</h3>
+    <h2>When the averages disagree</h2>
     <figure>
       <a href="assets/folio/slosh-energy.svg" target="_blank" rel="noopener"><img src="assets/folio/slosh-energy.svg" width="680" height="330" alt="After the 5 g pulse, liquid kinetic energy in the bare case peaks near 2.87 J, compared with 1.23 J with the floating baffle."></a>
       <figcaption>Liquid kinetic energy after the 5 g pulse. I plotted the same time window used for the moment comparison.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>Python plots 111 pairs of OpenFOAM liquid energy samples between 0.65 and 1.75 s after a 5 g pulse. Blue shows the bare case and orange shows the baffle case. The two curves share a scale. <a href="assets/folio/slosh-energy.svg" download>Chart source</a></p></details>
     </figure>
     <p>In the 5 g comparison, mean liquid kinetic energy fell 69% with the baffle. The root mean square pitching moment fell only 7%, and the largest absolute moment in the same window rose 31%. Reporting energy alone would have missed the higher peak.</p>
     <figure>
       <a href="assets/folio/slosh-5.webp" target="_blank" rel="noopener"><img src="assets/folio/slosh-5.webp" width="1360" height="680" alt="Side-by-side simulated liquid surfaces at 0.80 seconds, without and with the floating ring."></a>
       <figcaption>Both 5 g cases at 0.80 s. The model assumes frictionless guided motion. The comparisons still need mesh, time-step and physical checks.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>ParaView renders the same saved instant from the two 5 g OpenFOAM cases. The blue surface is the liquid boundary. Orange marks the floating ring.</p></details>
     </figure>
-    <h3>Taking the comparison to review</h3>
+    <h2>Taking the comparison to review</h2>
     <p>I prepared CAD views, checked a simplified structural model in SOLIDWORKS Simulation and helped build a shared test fixture. When we compare designs, I want teammates to see both the typical response and the largest load the model predicted.</p>
     <figure>
       <a href="assets/evidence/rocket-benchmark-detail.webp" target="_blank" rel="noopener"><img src="assets/evidence/rocket-benchmark-detail.webp" width="865" height="187" alt="Detail of a triangular finite-element mesh shaded blue to green."></a>
@@ -364,7 +453,7 @@
   </template>
 
   <template data-study="translate-asl" data-org="TranslateASL · Computer vision">
-    <h2>Sign language recognition</h2>
+    <h1>Sign language recognition</h1>
     <p class="lead">Holding a sign in front of a webcam gives a classifier dozens of chances to predict the same letter. I needed a way to turn those predictions into one character.</p>
     <figure>
       <svg viewBox="0 0 680 285" class="hand" role="img" aria-label="Diagram of 21 tracked hand landmarks, converted to 63 coordinates and classified to produce letter votes.">
@@ -379,54 +468,57 @@
         </g>
       </svg>
       <figcaption>How my webcam script turns one hand into a stream of features. Each point has an x, y and depth coordinate.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>This hand-drawn SVG follows the MediaPipe landmark layout. Each point represents a joint or fingertip in the 21-point tracking scheme. It illustrates the feature pipeline without using webcam footage.</p></details>
     </figure>
-    <h3>From landmarks to letters</h3>
+    <h2>From landmarks to letters</h2>
     <p>I used MediaPipe to track 21 landmarks. Subtracting the minimum coordinate on each axis kept the same pose recognizable as the hand moved across the frame. I experimented with a random forest for static letters. In the live OpenCV loop I collected predictions for two seconds and appended the most frequent one to the text.</p>
     <p>That vote smooths over unstable frames at the cost of a delay. Our team explored a separate LSTM for sequences of moving signs. Both approaches recognize a limited vocabulary. Continuous ASL translation would also need context and grammar.</p>
     <div class="links"><a href="https://github.com/calderrussell/TranslateASL/blob/HEAD/calder/real3d.py" target="_blank" rel="noopener">My webcam script</a><a href="https://github.com/calderrussell/TranslateASL" target="_blank" rel="noopener">Team repository</a></div>
   </template>
 
   <template data-study="motor" data-org="Independent build · Electromechanics">
-    <h2>A hand-wound electric motor</h2>
+    <h1>A hand-wound electric motor</h1>
     <p class="lead">I wanted to build a motor for a future drone, from the shape of the rotor down to the copper windings.</p>
     <figure>
       <a href="assets/Motor.png" target="_blank" rel="noopener"><img src="assets/folio/motor.webp" alt="Four Fusion 360 views of the cylindrical motor, including the radial layout and outer shell."></a>
       <figcaption>My Fusion 360 model. The views let me check how the internal parts would fit before printing.</figcaption>
     </figure>
-    <h3>From CAD to the bench</h3>
+    <h2>From CAD to the bench</h2>
     <p>I modeled the parts in Fusion 360, printed the housing and wound the stator by hand in a wye configuration. Working around a physical stator made the space available for the windings as important as my targets for speed and torque.</p>
     <p>I got the motor running on the bench. I haven’t tested it under propeller load, so I can’t yet say how much usable thrust it would deliver.</p>
   </template>
 
   <template data-study="math-enrollment" data-org="Independent research · Statistics">
-    <h2>Who gets into advanced math?</h2>
+    <h1>Who gets into advanced math?</h1>
     <p class="lead">At Cambridge Rindge and Latin School, I studied how the racial makeup of math classes changed across college preparatory, honors and AP courses.</p>
     <figure>
       <a href="assets/cropped.png" target="_blank" rel="noopener"><img src="assets/cropped.png" width="2430" height="979" alt="Grouped bars compare observed and expected enrollment across demographic groups in AP and college preparatory classes."></a>
       <figcaption>Observed enrollment alongside the counts we would expect if each level reflected schoolwide demographics.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>Python groups course enrollment counts and compares them with schoolwide demographic proportions. Each pair of bars uses the same category and course level. <a href="https://github.com/calderrussell/Stat-Analysis-Racial-Breakdown">Analysis repository</a>.</p></details>
     </figure>
-    <h3>Looking across course levels</h3>
+    <h2>Looking across course levels</h2>
     <p>I used Python and statistical tests to compare enrollment with a schoolwide baseline. I also analyzed student survey responses about placement, prerequisites and access to support.</p>
     <p>The differences were most pronounced at the two ends of the course sequence. Honors classes fell between them. Those patterns describe where disparities appeared. The data alone can’t identify why an individual student enrolled in a particular class.</p>
     <div class="links"><a href="assets/CalderGradThesis.pdf?v=2026-01" target="_blank" rel="noopener">Read the 34-page paper (PDF)</a><a href="https://github.com/calderrussell/Stat-Analysis-Racial-Breakdown" target="_blank" rel="noopener">Project repository</a></div>
   </template>
 
   <template data-study="cave" data-org="MIT CAVE Lab · Backend engineering">
-    <h2>Shared state at MIT CAVE Lab</h2>
+    <h1>Shared state at MIT CAVE Lab</h1>
     <p class="lead">What should a second user see after the first one changes an interactive map? During my internship I used a travel game to test how data could persist across sessions.</p>
     <figure>
       <a href="assets/CaveLab.png" target="_blank" rel="noopener"><img src="assets/folio/cave.webp" alt="The CAVE application’s interactive country map, with country selections highlighted."></a>
       <figcaption>My test application used country selections to update a score and a shared leaderboard.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>A React application built with the MIT CAVE framework uses stored country selections to color a map. This view captures the working interface.</p></details>
     </figure>
-    <h3>One score, multiple sessions</h3>
+    <h2>One score, multiple sessions</h2>
     <p>I used the lab’s Django backend and a React interface to store and exchange selections as JSON. Users could mark countries they had visited. A leaderboard gave me a simple way to check whether a result from one session appeared in another.</p>
     <p>I got the leaderboard working. Loading another user’s full map was a separate problem that I didn’t finish during the internship. A shared score needed far less state than the map that produced it.</p>
   </template>
 
   <template data-study="markov" data-org="Independent project · Probability">
-    <h2>Markov text generation</h2>
+    <h1>Markov text generation</h1>
     <p class="lead">After studying Markov chains, I wanted to know how far I could get with a dictionary of counts and a random number generator.</p>
-    <h3>Predicting the next character</h3>
+    <h2>Predicting the next character</h2>
     <p>I wrote a Python generator using dictionaries and NumPy. For each short sequence in the training text, I counted what followed it. Dividing each count by the total gave me a distribution to sample from. The new character became part of the context for the next draw.</p>
     <figure>
       <div class="plot markov">
@@ -435,6 +527,7 @@
         <p>After “a”, stop <b>1 / 3</b></p><i style="width:33.33%"></i>
       </div>
       <figcaption>A one-character example. Two of the three a’s lead to n and one ends the word.</figcaption>
+    <details class="making"><summary>ⓘ How this was made</summary><p>HTML and CSS turn counts into proportional bar lengths. For this small example the three transitions after “a” have two possible outcomes.</p></details>
     </figure>
     <p>On fiction, the generator picked up recognizable names and fragments of syntax. It could imitate the sound of a sentence while losing track of what the sentence was about.</p>
   </template>
