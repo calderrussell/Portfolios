@@ -129,6 +129,26 @@ function initComparison(viewer, signal) {
     render();
 }
 
+function initWalkthrough(figure) {
+    const video = figure.querySelector('video');
+    const chapters = [...figure.querySelectorAll('[data-seconds]')];
+    const highlight = () => {
+        const active = chapters.findLast(button => Number(button.dataset.seconds) <= video.currentTime);
+        for (const button of chapters) {
+            if (button === active) button.setAttribute('aria-current', 'time');
+            else button.removeAttribute('aria-current');
+        }
+    };
+    for (const button of chapters) {
+        button.addEventListener('click', () => {
+            video.currentTime = Number(button.dataset.seconds);
+            video.play().catch(() => video.focus({preventScroll:true}));
+        });
+    }
+    video.addEventListener('timeupdate', highlight);
+    video.addEventListener('seeked', highlight);
+}
+
 function initTheory(panel) {
     const slider = panel.querySelector('input');
     const bars = panel.querySelectorAll('.estimate');
@@ -187,6 +207,8 @@ function loadProject(study, hash) {
     if (comparison) initComparison(comparison,controller.signal);
     const theory = article.querySelector('.theory');
     if (theory) initTheory(theory);
+    const film = article.querySelector('.walkthrough');
+    if (film) initWalkthrough(film);
     const choices = projects.filter(p => !p.hidden || p.hash === hash);
     const index = choices.findIndex(p => p.hash === hash);
     const following = choices[(index+1)%choices.length];

@@ -15,8 +15,8 @@
   <link rel="preload" href="assets/folio/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/diagrams/globe.webp" as="image" fetchpriority="high">
   <script>try {if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch{}</script>
-  <link rel="stylesheet" href="style.css?v=emitter-2">
-  <script src="script.js?v=emitter-2" defer></script>
+  <link rel="stylesheet" href="style.css?v=marathon-1">
+  <script src="script.js?v=marathon-1" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#projects">Skip to projects</a>
@@ -101,8 +101,8 @@
         <div class="card-body">
           <span class="eyebrow">MIT 15.C57</span>
           <h3>Marathon route optimization <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></h3>
-          <p>I implemented our team’s model and mapped how a street-width rule changed a 42 km loop through Boston.</p>
-          <span class="tools">Python · HiGHS · NetworkX</span>
+          <p>I coded our team’s route optimizer and visualized how a change in scoring cut the climb by 54%.</p>
+          <span class="tools">Python · HiGHS · NetworkX · Manim</span>
         </div>
       </a>
         <details class="making cover-note"><summary>ⓘ How this was made</summary><p>SVG traces the two final solver routes on a projected street network. Cyan marks the filtered course and amber marks alternative branches. Street geometry © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Water from USGS, MassDEP and MassGIS.</p></details>
@@ -322,25 +322,113 @@
 
   <template data-study="marathon" data-org="MIT 15.C57 · Optimization">
     <h1>Marathon route optimization</h1>
-    <p class="lead">Could we plan a marathon through Boston with fewer sharp turns and less climbing? I implemented our team’s mathematical formulation in Python and built the visualizations we used to explain the routes.</p>
-    <figure>
-      <iframe src="assets/marathon/index.html" title="Interactive comparison of marathon routes in Boston, Back Bay and Porter Square"></iframe>
-      <figcaption>Explore the two places where our routes split. Select a street on the route to inspect its mapped width. <a href="assets/marathon/index.html" target="_blank" rel="noopener">Open full map ↗</a> · <a href="assets/marathon/cover.webp" target="_blank" rel="noopener">Static map</a></figcaption>
-    <details class="making"><summary>ⓘ How this was made</summary><p>The map uses inline SVG and JavaScript. It projects both route exports onto the same street geometry, matches shared segments and uses the recorded width for each segment. The two neighborhood views zoom in on the routes’ differences. <a href="assets/marathon/index.html" download>Interactive map source</a></p></details>
+    <p class="lead">I led the Python implementation of our team’s mixed-integer program and built the maps and animations for our final presentation. When we optimized for ascent alone, we found a Boston loop with <strong>54% less climbing</strong>.</p>
+    <div class="links">
+      <a href="assets/marathon/marathon-optimization.pdf" target="_blank" rel="noopener">Read our paper (PDF)</a>
+      <a href="https://github.com/Landododo/optimization" target="_blank" rel="noopener">Explore the code</a>
+    </div>
+    <figure class="terrain">
+      <iframe src="assets/marathon/profile.html" title="Compare the original and ascent-only loops on a map and elevation chart. Use the arrow keys to move along both routes."></iframe>
+      <figcaption>Drag across the elevation chart to follow both routes. At 17.5 km, the original course is at 47 m and the revised course is at 9 m. Both courses exclude streets mapped below 8 m wide.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary>
+        <p>I matched each course to USGS 3DEP terrain samples at most 25 m apart. Python projects the route geometry into meters and draws the street map. JavaScript moves both markers in 50 m steps from the start. The plot shows elevation at each point. Total ascent sums the uphill changes after smoothing the samples along each street.</p>
+        <p>Streets © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Water from <a href="https://www.mass.gov/info-details/massgis-data-massdep-hydrography-125000">USGS / MassDEP / MassGIS</a>. <a href="assets/marathon/profiles.py" download>Profile generator</a> · <a href="assets/marathon/profile.html" download>Viewer source</a></p>
+      </details>
     </figure>
-    <h2>Making one loop out of 56,132 street segments</h2>
-    <p>We represented each street segment as a directed edge. A turn depends on both the road you arrive on and the one you leave on, so I computed costs for pairs of edges. Our mixed-integer program penalized distance, climbing and turns sharper than 30°. The route had to finish back on Exeter Street, with a total length within 200 m of 42.195 km.</p>
-    <p>A solver can satisfy the distance requirement with several disconnected loops. After each HiGHS solve we used NetworkX to find those loops, added constraints that ruled them out, then solved again until we had one continuous course.</p>
+
+    <h2>What was a right turn worth?</h2>
+    <p>Landon Hering, Gael Medina and I wanted a fast, single-loop marathon through Boston. Our course had to return to the start, stay within 200 m of 42.195 km and never reuse a street. We could measure distance, climbing and changes in direction. The hard part was deciding how much each should count.</p>
+    <p>Our first model charged one point per meter of distance, half a point per meter of ascent and nothing for descending. After the first 30° of a turn, the cost rose with the square of the remaining angle. A right turn cost <strong>720 points</strong>. All 306 m of climbing on the original filtered loop cost just <strong>153 points</strong>.</p>
+    <p>A tight corner and a sweeping bend can both change your heading by 90°. Our graph treated them alike. To isolate the effect of climbing, we kept the distance and width constraints and scored ascent alone. We found a 42.055 km route with 141 m of ascent. The elevation profiles show where it avoids the original climbs near kilometers 17 and 25. We didn’t measure race times.</p>
+
+    <h2>Translating the formulation into Python</h2>
+    <p>I used PuLP to build our mixed-integer linear program (MILP) and HiGHS to solve it. We started with 56,132 directed street segments from OpenStreetMap. Each direction along a street segment gets a binary choice. At a visited intersection, exactly one selected street must enter and one must leave. Pairing opposite directions also lets me rule out running back along the same street.</p>
+    <p>A turn takes two streets to describe. I used the heading at the end of the incoming street and the heading at the start of the outgoing one. That let me calculate every possible turn cost before solving and keep the optimization linear.</p>
+    <details class="method"><summary>How I encoded a turn</summary>
+      <p>For a turn from A through B to C, the street choices are <code>x_AB</code> and <code>x_BC</code>. A third variable <code>z</code> lies between zero and one. The constraint <code>z ≥ x_AB + x_BC − 1</code> forces it to one when both streets are selected. Otherwise, minimizing a positive turn cost drives it to zero.</p>
+      <p>I only needed these variables for turns above 30°. Each costs <code>0.2 × (angle − 30)²</code> in our original runs. After inserting the start, the 8 m model had 52,507 street choices and 60,316 turn variables. <a href="https://github.com/Landododo/optimization/blob/779a4a6b670e904ba51c71aa241979677036993d/src/route_opt/solve_milp.py#L114-L166" target="_blank" rel="noopener">See the PuLP constraints</a>.</p>
+    </details>
+
+    <details class="method"><summary>Which streets could I skip before solving?</summary>
+      <p>I used Dijkstra’s algorithm twice, once from the start and once on the reversed graph. For each street, I added the shortest distance to its entrance, the street’s length and the shortest return from its exit. Even the best possible loop through that street has to cover at least that distance.</p>
+      <p>With a cutoff of 110% of the target, this reduced a 5 km test from 56,133 directed segments to 6,444. At marathon distance, almost the entire graph was within reach.</p>
+    </details>
+
+    <h2>Why the solver chose 24 loops</h2>
+    <p>In the first round of a 5 km test, HiGHS picked 4.827 km of streets. That was within our 200 m tolerance. A runner starting at the white dot could only cover 1.403 km before returning to the start. The remaining streets formed 23 separate loops.</p>
+    <figure class="rounds">
+      <iframe src="assets/marathon/rounds.html" loading="lazy" title="Replay seven recorded HiGHS rounds from a separate 5 km Boston solve"></iframe>
+      <figcaption>Step through the seven solves. Cyan marks the loop a runner could reach. The orange loops disappear and reappear elsewhere until round seven gives one 5.055 km circuit.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary>
+        <p>I added a callback that records the selected edges after each solve, before adding the next constraints. NetworkX groups them by connectivity. This SVG replay uses the same seven sets of street paths I exported for the 5 km scene in Manim. The final view zooms in on the connected route. <a href="assets/marathon/rounds.py" download>Replay generator</a> · <a href="assets/marathon/rounds.html" download>Standalone replay</a></p>
+      </details>
+    </figure>
+    <p>Each disconnected loop satisfied the intersection rules on its own. I used NetworkX to find every group of streets separated from the start. For each group, I picked one intersection and added a rule. If the solver uses that intersection again, it must select a street leaving the group.</p>
+    <p>These rules are called <strong>subtour cuts</strong>. The solver can connect a loop, reroute it or drop it. A cut rules out one arrangement, so the number of detached loops can still rise. It went from nine in round two to 25 in round three. I also added a way to start HiGHS with a complete candidate course so we could keep a feasible route while searching for a better one.</p>
+
+    <h2>Which streets could carry a marathon?</h2>
+    <p>I wrote a <a href="https://github.com/Landododo/optimization/blob/779a4a6b670e904ba51c71aa241979677036993d/src/route_opt/width.py#L22-L58" target="_blank" rel="noopener">parser for OpenStreetMap widths</a> in metric and imperial units. When the map combined several roads and only one had a known width, I left the combined segment unmeasured. Removing every unknown width would have isolated our start on Exeter Street, about 84 m from the requested finish on Boylston.</p>
+    <p>We compared two full-distance runs. One allowed all widths. The other excluded streets mapped below 8 m and kept unknowns. Both used our original scoring rule and the same start.</p>
+    <details class="method"><summary>Why I filtered roads before choosing the shortest one</summary>
+      <p>Two streets can join the same intersections. In my test, the shorter one was 6 m wide and its alternative was 9 m wide. Keeping the shortest street first and then applying the 8 m filter would erase both options. I applied the filter first so the wider road remained available. <a href="https://github.com/Landododo/optimization/blob/779a4a6b670e904ba51c71aa241979677036993d/tests/test_boston_pipeline.py#L78-L158" target="_blank" rel="noopener">Read the tests</a>.</p>
+    </details>
     <figure>
+      <iframe src="assets/marathon/index.html" loading="lazy" title="Compare Boston routes with and without the 8 meter street-width filter"></iframe>
+      <figcaption>The routes shared 40.686 km. Select Back Bay to see where the filter added 656 m, then Porter Square to see where it saved 319 m. Select a street to inspect its width. <a href="assets/marathon/index.html" target="_blank" rel="noopener">Open full map ↗</a> · <a href="assets/marathon/cover.webp" target="_blank" rel="noopener">Static map</a></figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary>
+        <p>I matched the two routes by street endpoints and checked the overlap against their projected centerlines. The map draws the 675 shared segments once. The orange and cyan branches show where the routes differ. JavaScript switches between the full route and two neighborhood views. <a href="assets/marathon/index.html" download>Interactive map source</a></p>
+      </details>
+    </figure>
+    <p>On the filtered course, we eliminated every street known to be too narrow. We still had <strong>15.213 km of unknown widths</strong> to check in person. Without those measurements, we couldn’t say whether the whole route could fit a marathon field.</p>
+
+    <h2>How close were we to the best route?</h2>
+    <figure class="measurements">
+      <table>
+        <caption>Original scoring rule · Boston marathon runs</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">No minimum</th><th scope="col">8 m filter</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Length</th><td>42.004 km</td><td>42.341 km</td></tr>
+          <tr><th scope="row">Total ascent</th><td>306.70 m</td><td>306.31 m</td></tr>
+          <tr><th scope="row">Turns above 30°</th><td>45</td><td>48</td></tr>
+          <tr><th scope="row">Solve rounds</th><td>11</td><td>2</td></tr>
+          <tr><th scope="row">Subtour cuts</th><td>135</td><td>59</td></tr>
+          <tr><th scope="row">Route score</th><td>55,146.29</td><td>56,840.81</td></tr>
+          <tr><th scope="row">Lower bound</th><td>43,009.71</td><td>43,768.41</td></tr>
+          <tr><th scope="row">Optimality gap</th><td>22.01%</td><td>23.00%</td></tr>
+        </tbody>
+      </table>
+      <figcaption>Lower scores are better. The gap measures how far the connected route’s score sits above the solver’s lower bound, as a fraction of the route score.</figcaption>
+      <details class="making"><summary>ⓘ How this was made</summary>
+        <p>I checked each ordered route for closure, repeated streets and distance, then recomputed the score including the last turn back onto the starting street. The solve logs give the lower bounds and the number of cuts. The ascent-only run uses different units, so its score belongs outside this comparison. <a href="assets/marathon/marathon-optimization.pdf#page=5" target="_blank" rel="noopener">Table 1 in our paper</a>.</p>
+      </details>
+    </figure>
+    <p>Each solve had a 75-second limit. We gave the filtered case an hour to see if we could close the gap to 5%. HiGHS returned the same route and improved the gap from 23.00% to 22.95%. We had two continuous courses, but we couldn’t say how much the width rule would cost on an optimal route.</p>
+
+    <h2>Animating the solver for our presentation</h2>
+    <p>I built the film in Manim so we could follow a decision from a single junction to an entire course. I drew the streets in running order and synchronized the route with its elevation profile. The final scene uses an earlier 42.275 km loop.</p>
+    <figure class="walkthrough">
       <video controls playsinline preload="none" poster="assets/folio/course.webp" aria-label="Silent animated explanation of turn costs, connectivity constraints and the course elevation profile" src="assets/folio/marathon.mp4"></video>
-      <figcaption>My Manim walkthrough shows how the turn costs work, replays a 5 km solve and traces an earlier 42.275 km course against its elevation profile. The interactive map above uses our final paired runs.</figcaption>
-    <details class="making"><summary>ⓘ How this was made</summary><p>Manim draws the directed streets, route choices and elevation profile from our solver exports and USGS terrain samples. The 5 km replay and the longer course use different runs. <a href="https://github.com/Landododo/optimization/tree/HEAD/animation">Animation code</a>.</p></details>
+      <div class="chapters" role="group" aria-label="Play a chapter of the walkthrough">
+        <button type="button" data-seconds="0"><span>0:00</span> Street network</button>
+        <button type="button" data-seconds="12.5"><span>0:13</span> Turn costs</button>
+        <button type="button" data-seconds="45.334"><span>0:45</span> The model</button>
+        <button type="button" data-seconds="84.632"><span>1:25</span> 5 km solve</button>
+        <button type="button" data-seconds="107.895"><span>1:48</span> Full course</button>
+      </div>
+      <details class="making"><summary>ⓘ How this was made</summary>
+        <p>My <a href="https://github.com/Landododo/optimization/blob/779a4a6b670e904ba51c71aa241979677036993d/animation/build_animation_data.py#L174-L253" target="_blank" rel="noopener">Python exporter</a> converts street geometry, the solver’s selected edges and USGS terrain samples into paths for Manim. It records the distance along each course so the map and profile advance together. The 5 km scene replays a separate solve. <a href="https://github.com/Landododo/optimization/tree/HEAD/animation" target="_blank" rel="noopener">Animation code</a>.</p>
+      </details>
     </figure>
-    <h2>A constraint with missing data</h2>
-    <p>For our second run I excluded roads mapped as narrower than 8 m. Throwing out every street with no recorded width would have removed more than half the remaining segments, so I kept unknown widths as a separate category.</p>
-    <p>The two courses shared 40.686 km. The filter added 656 m in Back Bay and saved 319 m at Porter Square. It left 15.213 km of unmeasured streets on the filtered route. Both loops satisfy the model, but the solver didn’t prove optimality. A race organizer would still need to check those streets in person.</p>
-    <div class="links"><a href="https://github.com/Landododo/optimization" target="_blank" rel="noopener">Explore the solver on GitHub</a></div>
-    <figure><figcaption>Street data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Water from <a href="https://www.mass.gov/info-details/massgis-data-massdep-hydrography-125000">USGS / MassDEP / MassGIS</a>. Elevation from USGS 3DEP.</figcaption></figure>
+
+    <section class="team-paper" aria-labelledby="paper-title">
+      <a class="paper-cover" href="assets/marathon/marathon-optimization.pdf" aria-label="Open the marathon paper (PDF)" target="_blank" rel="noopener"><img loading="lazy" src="assets/marathon/paper.png" width="410" height="530" alt=""></a>
+      <div>
+        <p class="eyebrow">MIT 15.C57 · Fall 2026</p>
+        <h2 id="paper-title">Mixed-Integer Linear Programming for Closed-Loop Marathon Route Optimization</h2>
+        <p>Landon Hering, Calder Russell and Gael Medina</p>
+        <div class="links"><a href="assets/marathon/marathon-optimization.pdf" target="_blank" rel="noopener">Read the full paper (PDF, 6 pages)</a></div>
+      </div>
+    </section>
   </template>
 
   <template data-study="nasa" data-org="NASA Drop Tower Challenge · 2025">

@@ -8,4 +8,4 @@ From the repository root run the following command and open the [local preview](
 python3 -m http.server 8000 --bind 127.0.0.1 --directory portfolio-1
 ```
 
-See [the site notes](portfolio-1/README.md) for the filter URLs, media sources and editing details. Before publishing, check deep links, browser history, keyboard navigation, simulation playback, the Boston map and the three linked PDFs on desktop and mobile.
+See [the site notes](portfolio-1/README.md) for the filter URLs, media sources and editing details. Before publishing, check deep links, browser history, keyboard navigation, simulation playback, the Boston maps and the four linked PDFs on desktop and mobile. To test video chapter seeking, use a static server with HTTP byte range support.

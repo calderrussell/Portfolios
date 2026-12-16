@@ -420,3 +420,36 @@ article .profile{width:var(--prose)}
   .measurements .group th{white-space:normal}
   .theory .estimate output{min-width:69px}
 }
+
+/* Boston route study. Match the chart's stacked layout to its frame width. */
+article .terrain{container-type:inline-size}
+article .terrain iframe{aspect-ratio:auto;min-height:0;height:clamp(398px,41cqw,505px)}
+@container (max-width:759px){
+  article .terrain iframe{height:clamp(574px,calc(80cqw + 335px),737px)}
+}
+article figure.rounds{width:var(--figure)}
+article .rounds iframe{height:clamp(480px,44vw,530px);aspect-ratio:auto}
+article .terrain iframe,article .rounds iframe{outline:1px solid var(--edge)}
+.chapters{display:flex;justify-content:space-between;gap:0 16px;flex-wrap:wrap;padding:9px 0 15px;max-width:950px;margin:0 auto}
+.chapters button{font-size:15px;display:flex;align-items:center;gap:8px;color:var(--body);min-height:44px}
+.chapters span{font:13px Mono,monospace;color:var(--blue)}
+.chapters button:hover,.chapters button[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--blue)}
+.team-paper{border-top:1px solid var(--edge);display:grid;grid-template-columns:23% 1fr;gap:6%;align-items:center;padding-top:36px;margin-top:56px}
+.team-paper img{border-radius:4px;outline:1px solid var(--edge)}
+.team-paper h2{font-size:clamp(22px,2.1vw,27px);margin:0 0 12px;letter-spacing:-.03em;line-height:1.2}
+.team-paper p:not(.eyebrow){font-size:16px}
+.team-paper .eyebrow{margin-bottom:9px}
+.team-paper .links{margin-top:15px}
+@media(max-width:760px){
+  .chapters{justify-content:start;column-gap:22px}
+  .chapters button{font-size:14px}
+  .chapters span{font-size:12px}
+}
+@media(max-width:560px){
+  .team-paper{display:block;padding-top:25px;margin-top:34px}
+  .team-paper .paper-cover{display:none}
+  .team-paper p:not(.eyebrow){font-size:15px}
+  .chapters{gap:0 10px}
+  .chapters button{width:calc(50% - 5px);font-size:13px;gap:6px}
+  .chapters span{font-size:11px}
+}
